@@ -8,7 +8,7 @@
  },
  "note": "src/badas_autonomy/__init__.py inserts the directory two levels above it into sys.path so that upstream's legacy top-level modules import; nothing on the DCA path uses that. scripts/dca_bench_plans.py needs the badas3 package and a GPU and is run only by the dca eval task.",
  "files": {
-  "scripts/dca_bench_plans.py": "92ef9ae6ae6cdf377bee18dbb28f0cbd00b3c787e0c1f7cef5ab04a5106fffb5",
+  "scripts/dca_bench_plans.py": "0c8a3c3dacb0686dfe05e6f178cba29542c203aa6cb4619f8f7c96bc579f9443",
   "scripts/dca_bench_sampled_rows.py": "6cfc3f31a68e3b8238f8091809eb2e7c9d7f8cd7f2d7d9a1d40b507e82548137",
   "scripts/dca_bench_score.py": "9333c92ae3b72cb414b85eac9f3b2ea2eaf025e88fbf99a2d0d3c5cd504d36c8",
   "scripts/dump_predictions_alpamayo_ncap.py": "7d05f2cc92a36fabe7e62451b035ecc81ebbe313a30f2d3f14b3733e967925d9",
@@ -38,6 +38,6 @@
   "src/badas_autonomy/viz/adapters.py": "c12dd4ec8fc5de503f09409ae04181c3d75faaea9b0bf009394ab41af28e19cb",
   "src/badas_autonomy/viz/canonical.py": "be58225b0ae43844c3cb23182e3b937c4ac888ef3f837c12e03b7d0ada8ebb46"
  },
- "modified_from_upstream": "Comment-only edits for the public release: a person's name removed from three comments (ncap_bench_twins.py, ncap_bench_score.py, dca_bench.py), and the badas3 version in the module docstring of scripts/dca_bench_plans.py set to the release tag. No executable line changed; the sha256 values here are of the edited files. 3.14.0: the four package markers above emptied, and a person's name removed from two docstring lines of core/models/adapters/qwen_drive.py; no executable line of a vendored module changed.",
+ "modified_from_upstream": "Comment-only edits for the public release: a person's name removed from three comments (ncap_bench_twins.py, ncap_bench_score.py, dca_bench.py), and the badas3 version in the module docstring of scripts/dca_bench_plans.py set to the release tag. No executable line changed; the sha256 values here are of the edited files. 3.14.0: the four package markers above emptied, and a person's name removed from two docstring lines of core/models/adapters/qwen_drive.py; no executable line of a vendored module changed. 3.14.14: that docstring names the public repository, empiric-earth/badas3; no executable line changed.",
  "external_planners": "scripts/dump_predictions_{alpamayo,qwen_drive,simwam}_ncap.py with the adapters they load (core/models/adapters/*, core/models/registry.py, viz/adapters.py, viz/canonical.py), added for the DCA-Bench re-runs from the public clips (badas3 3.14.0). The four package markers core/__init__.py, core/models/__init__.py, core/models/adapters/__init__.py and viz/__init__.py are empty here: upstream they import the model factory, the backbones, the heads and the plotting modules, none of which the dump scripts call; with them empty the scripts load 9 to 13 upstream modules. Verified to import in the four planner environments of benchmarks/dca/external/env/."
 }

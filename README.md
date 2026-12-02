@@ -44,7 +44,7 @@ extra_gated_button_content: "Submit"
 
 [**Try BADAS 3 on your own video in Atlas**](https://atlas.empiricearth.com/badas?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_atlas) | [**Paper**](https://arxiv.org/html/2611.26294v1) | [**Code**](https://github.com/empiric-earth/badas3) | [**Project page**](https://empiricearth.com/products/badas-3?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header) | [**Discord**](https://empiricearth.com/discord?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header)
 
-![BADAS-3.0 predictions on four real incidents](https://raw.githubusercontent.com/empiric-earth/badas3/3.14.13/docs/assets/badas3_demo.gif)
+![BADAS-3.0 predictions on four real incidents](docs/assets/badas3_demo.gif)
 
 *BADAS-3.0 on four real incidents from the public Nexar Collision Prediction test set, rendered with the library's overlay (`python -m badas3.overlay`): the forward camera, the ego path and the six futures over the next 6.4 s, collision risk and speed, from one 2 s window at a time. The last 6 s of each clip; the dataset's watermark is blurred.*
 
@@ -53,10 +53,14 @@ video it predicts, in the vehicle's own frame:
 
 | output | what it is | shape |
 |---|---|---|
-| `trajectory_xy` | six candidate ego futures, 6.4 s ahead at 10 Hz (a candidate that brakes to a stop stays stopped), with a logit per candidate (`trajectory_logits`, the K-way selector's ranking; `trajectory_best` is the one the car drives) | (B, 6, 64, 2) |
-| `pose_xy` | the ego path over the last 1.9 s, ending now | (B, 20, 2) |
+| `trajectory_xy` | six candidate futures, 6.4 s at 10 Hz | (B, 6, 64, 2) |
+| `trajectory_best` | the candidate the car drives | (B, 64, 2) |
+| `pose_xy` | the ego path over the last 1.9 s | (B, 20, 2) |
 | `speed_mps` | the ego speed now, from video alone | (B,) |
-| `risk_prob` | the probability of a collision or near-collision in this window | (B,) |
+| `risk_prob` | collision or near-collision probability | (B,) |
+
+Each candidate has a logit (`trajectory_logits`), the K-way selector's ranking, and a candidate that brakes to a stop
+stays stopped.
 
 **Try it with nothing to install:** run BADAS 3 on sample clips or your own video in
 [Empiric Earth Atlas](https://atlas.empiricearth.com/badas?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_intro).
@@ -110,7 +114,7 @@ training and evaluation code.
 ## Install
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.13"     # inference, streaming, video overlay
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.14"     # inference, streaming, video overlay
 ```
 
 The weights are gated: request access on the [model page](https://huggingface.co/empiricearth/badas-3.0) (approval is
@@ -163,7 +167,7 @@ stops on any mismatch.
 
 | repository | what it holds | pinned as |
 |---|---|---|
-| [`empiric-earth/badas3`](https://github.com/empiric-earth/badas3) | this package: model code, inference, training, evaluation, dataset adapters, results | tag `3.14.13` |
+| [`empiric-earth/badas3`](https://github.com/empiric-earth/badas3) | this package: model code, inference, training, evaluation, dataset adapters, results | tag `3.14.14` |
 | [`empiricearth/badas-3.0`](https://huggingface.co/empiricearth/badas-3.0) | the weights (and this package, for `trust_remote_code`) | revision `3.10.0` + sha256 |
 | [`empiricearth/badas3-bench-future-trajectory`](https://huggingface.co/datasets/empiricearth/badas3-bench-future-trajectory) | our trajectory predictions, window ids, `golden.json` | `v1.26-cvpr` + commit |
 | [`empiricearth/badas3-bench-ncap-crash-avoidance`](https://huggingface.co/datasets/empiricearth/badas3-bench-ncap-crash-avoidance) | the Euro NCAP renders (CARLA), plans, ledgers, `golden.json` | `v1.6-cvpr` + commit |
@@ -173,7 +177,7 @@ Third-party datasets are not redistributed: each has an adapter that downloads i
 against published checksums and prepares it (`python -m badas3.eval datasets` lists sources, access and licences).
 
 ```bash
-git clone https://github.com/empiric-earth/badas3.git && cd badas3 && git checkout 3.14.13
+git clone https://github.com/empiric-earth/badas3.git && cd badas3 && git checkout 3.14.14
 pip install -e ".[eval]"
 python -m badas3.eval env build all                                          # once: the pinned environments (~/.cache/badas3/envs; BADAS3_ENVS moves them)
 python -m badas3.eval reproduce all --raw RAW --work WORK                    # rescore: CPU, every arm
@@ -201,7 +205,7 @@ without running it. Tolerances, their provenance and the known non-deterministic
 ## Quick start
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.13"
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.14"
 python -m badas3 run drive.mp4 --overlay drive_overlay.mp4      # one GPU; a folder, a list or rtsp://... work too
 head -1 drive.badas3.jsonl                                      # per 2 s window, 8 per second: risk, alert, speed, futures
 ```
