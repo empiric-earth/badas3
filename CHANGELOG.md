@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.14.14 (2026-12-02)
+
+- **Demo GIF on both sides.** The README links it relatively (it shows on GitHub whatever the repository's visibility),
+  and `scripts/push_hf.py` points the model card's relative images at the public GitHub tag (the model repo is gated,
+  and the Hub gates its images too). The export's GitHub base is `empiric-earth/badas3`.
+- **README outputs table** fits the page: one short line per output (`trajectory_best` added), the candidates' logits and
+  stopping behaviour in a sentence below it.
+- **CI token permissions.** `.github/workflows/tests.yml` sets `permissions: contents: read` (the code-scanning finding
+  `actions/missing-workflow-permissions`).
+- **Vendored DCA script.** The docstring of `benchmarks/dca/harness/upstream/scripts/dca_bench_plans.py` names
+  `empiric-earth/badas3`; its sha256 is re-pinned in the harness `MANIFEST.json` (a comment-only edit, as for 3.14.0).
+
+Model, weights, code paths and every number unchanged.
+
 ## 3.14.13 (2026-12-02)
 
 The first release in `github.com/empiric-earth/badas3` (one commit). The scorer's missing-harness message names that

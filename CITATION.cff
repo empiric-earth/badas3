@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use BADAS-3.0, please cite the paper below."
 title: "BADAS-3.0"
 type: software
-version: "3.14.13"
+version: "3.14.14"
 date-released: "2026-12-01"
 authors:
   - name: "Empiric Earth"

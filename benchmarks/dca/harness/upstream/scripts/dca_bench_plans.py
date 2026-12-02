@@ -20,7 +20,7 @@ skipped. Every input frame is chosen by time: the frame on screen at
 (``<stage>/videos/<uuid>.mp4``). A whole-clip frame-rate fit is off by up to
 0.45 s on clips with uneven frame timing (#458 review).
 
-Needs ``badas3`` (GitHub ``getnexar/badas3``, tag 3.9.0; the weights first released as 3.2.0). Use
+Needs ``badas3`` (GitHub ``empiric-earth/badas3``; the weights first released as 3.2.0). Use
 ``.to(device).eval()``, not ``.warmup()`` — warmup crashes on the box's torch.
 GPU use is capped per process; the reconstruction batch may share the card.
 """
