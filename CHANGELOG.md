@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.14.16 (2026-12-02)
+
+The README's link row adds Hugging Face (the model repo), after Code. Nothing else changes.
+
 ## 3.14.15 (2026-12-02)
 
 The GitHub README starts with the title. The README is also the Hugging Face model card, and its YAML front matter
