@@ -1,6 +1,6 @@
 # BADAS-3.0
 
-[**Try BADAS 3 on your own video in Atlas**](https://atlas.empiricearth.com/badas?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_atlas) | [**Paper**](https://arxiv.org/html/2611.26294v1) | [**Code**](https://github.com/empiric-earth/badas3) | [**Project page**](https://empiricearth.com/products/badas-3?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header) | [**Discord**](https://empiricearth.com/discord?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header)
+[**Try BADAS 3 on your own video in Atlas**](https://atlas.empiricearth.com/badas?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_atlas) | [**Paper**](https://arxiv.org/html/2611.26294v1) | [**Code**](https://github.com/empiric-earth/badas3) | [**Hugging Face**](https://huggingface.co/empiricearth/badas-3.0) | [**Project page**](https://empiricearth.com/products/badas-3?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header) | [**Discord**](https://empiricearth.com/discord?utm_campaign=badas3_launch&utm_source=hf&utm_medium=referral&utm_content=card_header)
 
 ![BADAS-3.0 predictions on four real incidents](docs/assets/badas3_demo.gif)
 
@@ -72,7 +72,7 @@ training and evaluation code.
 ## Install
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.15"     # inference, streaming, video overlay
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.16"     # inference, streaming, video overlay
 ```
 
 The weights are gated: request access on the [model page](https://huggingface.co/empiricearth/badas-3.0) (approval is
@@ -125,7 +125,7 @@ stops on any mismatch.
 
 | repository | what it holds | pinned as |
 |---|---|---|
-| [`empiric-earth/badas3`](https://github.com/empiric-earth/badas3) | this package: model code, inference, training, evaluation, dataset adapters, results | tag `3.14.15` |
+| [`empiric-earth/badas3`](https://github.com/empiric-earth/badas3) | this package: model code, inference, training, evaluation, dataset adapters, results | tag `3.14.16` |
 | [`empiricearth/badas-3.0`](https://huggingface.co/empiricearth/badas-3.0) | the weights (and this package, for `trust_remote_code`) | revision `3.10.0` + sha256 |
 | [`empiricearth/badas3-bench-future-trajectory`](https://huggingface.co/datasets/empiricearth/badas3-bench-future-trajectory) | our trajectory predictions, window ids, `golden.json` | `v1.26-cvpr` + commit |
 | [`empiricearth/badas3-bench-ncap-crash-avoidance`](https://huggingface.co/datasets/empiricearth/badas3-bench-ncap-crash-avoidance) | the Euro NCAP renders (CARLA), plans, ledgers, `golden.json` | `v1.6-cvpr` + commit |
@@ -135,7 +135,7 @@ Third-party datasets are not redistributed: each has an adapter that downloads i
 against published checksums and prepares it (`python -m badas3.eval datasets` lists sources, access and licences).
 
 ```bash
-git clone https://github.com/empiric-earth/badas3.git && cd badas3 && git checkout 3.14.15
+git clone https://github.com/empiric-earth/badas3.git && cd badas3 && git checkout 3.14.16
 pip install -e ".[eval]"
 python -m badas3.eval env build all                                          # once: the pinned environments (~/.cache/badas3/envs; BADAS3_ENVS moves them)
 python -m badas3.eval reproduce all --raw RAW --work WORK                    # rescore: CPU, every arm
@@ -163,7 +163,7 @@ without running it. Tolerances, their provenance and the known non-deterministic
 ## Quick start
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.15"
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.16"
 python -m badas3 run drive.mp4 --overlay drive_overlay.mp4      # one GPU; a folder, a list or rtsp://... work too
 head -1 drive.badas3.jsonl                                      # per 2 s window, 8 per second: risk, alert, speed, futures
 ```

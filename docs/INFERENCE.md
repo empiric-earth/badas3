@@ -1,7 +1,7 @@
 # Inference: one video, a folder, a camera or a stream
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.15"
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.16"
 python -m badas3 run drive.mp4 --overlay drive_overlay.mp4
 ```
 
