@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "badas3"
-version = "3.14.14"
+version = "3.14.15"
 description = "BADAS-3.0: one video model for ego trajectory, ego pose, ego speed and collision risk (Empiric Earth)"
 readme = "README.md"
 requires-python = ">=3.10"

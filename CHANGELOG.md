@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.14.15 (2026-12-02)
+
+The GitHub README starts with the title. The README is also the Hugging Face model card, and its YAML front matter
+(licence, tags, the access form) rendered on GitHub as a wide table above it; `public/export.py` now leaves the front
+matter out of the GitHub copy (`github_readme`), and the model card keeps it. Nothing else changes.
+
 ## 3.14.14 (2026-12-02)
 
 - **Demo GIF on both sides.** The README links it relatively (it shows on GitHub whatever the repository's visibility),
