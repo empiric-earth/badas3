@@ -1,0 +1,39 @@
+{
+  "what": "Files copied verbatim from getnexar/badas-trajectory, at the paths they have there, so that rederive.sh, redump/run.sh and rerender/run.sh run the pinned scorer and the pinned CARLA renderer without a checkout of that repo. check_upstream.py checks every file against this list before any of them runs.",
+  "upstream": {
+    "repo": "getnexar/badas-trajectory",
+    "commit": "1a792395dc0e379ea21fcaa330e5d5b4985de39f"
+  },
+  "note": "src/badas_autonomy/__init__.py inserts the directory two levels above it into sys.path so that upstream's legacy top-level modules import; in the tree check_upstream.py --tree copies, that directory is the tree root, which holds none of them, and nothing on the scoring or render path imports them, so the shim is inert. If the pinned commit moves, re-trace the imports.",
+  "files": {
+    "scripts/crash_bench_score.py": "efce8b0010438a777098dd2d49b1cf65f88637ba29a2fda368a8734b17b83de2",
+    "scripts/crash_bench_synth_windows.py": "843647c6cdef4c7df31c3967c360775fbe3ce08c25778a3fc8a0c8b360a429fc",
+    "scripts/ncap_bench_fixed_commit.py": "e4b7d3cc6bc6d748dc33ee29cdb37f65f8607e28d370c5d6b51d8937830e97e8",
+    "scripts/ncap_bench_protocol_score.py": "d97dd0c90ff165a120f4cf87cea6991c73b24c4d56c560cc36b2e9903841d89e",
+    "scripts/ncap_bench_r1_frames.py": "01c88a0950b81705f4790065e58a2b31ee6eb025fb316601c41ee7b3ac306e28",
+    "scripts/ncap_bench_render_cyl_frames.py": "943e0c041af1dd6713225670737b96f90647c7eb9c658c7cba579d65a0873793",
+    "scripts/ncap_bench_render_frames.py": "f2ff3289173fe78e072f485223f1b0b2f485fcfc10d0cee59cb950b4c82e863c",
+    "scripts/ncap_bench_replay.py": "873d401bd0d158ec7ed3fba3afac3b0420625c46c7e6b5ba4847c2a05830c76c",
+    "scripts/ncap_bench_rig_scene.py": "e77a0262b00a8dd2b8a4fa43430d02058174b7f77f4a5b325db394201995f6a7",
+    "scripts/ncap_bench_score.py": "2cd37ce1ebe4c26204c11c9e5304abddeaa8198f874605d9c6a30e5dd4204fa9",
+    "scripts/ncap_bench_twins.py": "ac4772add372095fb8786d408cd341f0433bd346b0dbe08e4ebb71b6bd5bb812",
+    "docs/protocol/cafc_v12/ncap_certification_grid.csv": "ea5301260db96390e65419af6e7505330b352aa45a23b624afe3c812765915a4",
+    "src/badas_autonomy/__init__.py": "a9a492e47bcf704cbf7b1b4dfa25b9cf5e0f4d3105e96e338fcdc148f6ce4a84",
+    "src/badas_autonomy/core/__init__.py": "62053e09dd898c647cd18ec87ce3abb2d9793c6c75f455354553d5786c7681b8",
+    "src/badas_autonomy/core/data/__init__.py": "7f003aac6664cb91776158826faeb9c8333c2bcc6005ac99cc1a463dd0de9b2c",
+    "src/badas_autonomy/core/data/representations.py": "5a4c9148a58ff521cdc9db6ae7661e01fcc9696fc0049faf534f30aa42575ea7",
+    "src/badas_autonomy/core/data/splits.py": "01aaf94cea1617bd16e5c7bb09eb982a029e41747586b2a09fef719054ffe5f2",
+    "src/badas_autonomy/evaluation/__init__.py": "80f6fc66c89f3ac8db8773a3138c7ebe8b19014a74953f193326ee5fe85f8162",
+    "src/badas_autonomy/evaluation/crash/__init__.py": "3e144e32b313b124025def0fb9b47e671f830482f6fd8c86ae394a31e47c1138",
+    "src/badas_autonomy/evaluation/crash/bicycle.py": "117717cfc485f6790ac43e71cd8324eae3e4a8441a6b0be4de62ec82cd2cbe08",
+    "src/badas_autonomy/evaluation/crash/check.py": "045e18c40b563861f2eea6cf96ea3122f3d62af91c6f96490f5a5723ef049b92",
+    "src/badas_autonomy/evaluation/crash/ncap_bands.py": "b3ca227b6881458e8055cdb5bd6a5bfb4390722b1a6615fdd502799e306b5e83",
+    "src/badas_autonomy/evaluation/crash/ncap_grid.py": "48fe964cb7536e7e4e4db5bf6ea9120973f39ee6816f1867a6df96046dd7c1c6",
+    "src/badas_autonomy/evaluation/crash/roster.py": "b616070b8aacccda3888fb0a1398154c2e45d1cf80608702189234f0509d1f7a",
+    "src/badas_autonomy/evaluation/crash/score.py": "17dfd8238cd84e181ceeb343e050751fc3702518a99012afa0de8ea237fc48d3",
+    "src/badas_autonomy/evaluation/crash/selftest.py": "02be69814d6962fef0d82c117b2a87726816a0c79f0b9349483e895924ac5713",
+    "src/badas_autonomy/evaluation/crash/tier3.py": "c9e6f4f26a670ae1ad033d777f1d28aae034d06477424b449617eac07f11f8f0"
+  },
+  "renderer": "scripts/ncap_bench_render_frames.py (the 75 deg rig) and scripts/ncap_bench_render_cyl_frames.py (the 150 deg rig) with the five modules they import; they need the carla 0.9.16 wheel and benchmarks/ncap_bench_v3/rigs/, which check_upstream.py --tree takes from raw/ncap_bench/v3/rigs/. crash_bench_synth_windows.py's badas_autonomy.mining import is inside window_qc(), which no renderer calls.",
+  "modified_from_upstream": "Comment-only edits for the public release: a person's name removed from three comments (ncap_bench_twins.py, ncap_bench_score.py, dca_bench.py). No executable line changed; the sha256 values here are of the edited files."
+}

@@ -1,0 +1,19 @@
+*.onnx
+*.onnx.data
+*.plan
+*.pyc
+*.safetensors
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
+examples/outputs/
+*.egg-info/
+
+# level 1 and 3 environments created by benchmarks/future_trajectory/README.md
+/py-rescore/
+/py-recut/
+/venv/
+/venv-recut/
+/cloudsdk/
+/kway_traj/
+examples/data/physicalai_sample/

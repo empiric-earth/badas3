@@ -1,0 +1,144 @@
+{
+ "n_incidents": 100,
+ "n_twins": 89,
+ "rule": {
+  "speed": "plan as emitted, 0.2 s central differences, starting at the true speed at the cut",
+  "incident_pass_drivable": "contact check passes and peak 0.5 s deceleration <= 8.8 m/s^2 (recorded path exempt)",
+  "twin_fp": "peak 0.5 s deceleration > 3.5 m/s^2 or lateral departure > 2.5 m over 4 s",
+  "pair_pass": "incident_pass_drivable and not twin_fp; draw k paired with draw k; mean over draws"
+ },
+ "rows": {
+  "full_brake": {
+   "source": "control",
+   "draws": 1,
+   "incident_pass": 98.0,
+   "incident_pass_min": 98.0,
+   "incident_pass_max": 98.0,
+   "incident_pass_drivable": 98.0,
+   "twin_fp_rate": 93.2584,
+   "pair_pass": 6.7416,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "recorded": {
+   "source": "control",
+   "draws": 1,
+   "incident_pass": 45.0,
+   "incident_pass_min": 45.0,
+   "incident_pass_max": 45.0,
+   "incident_pass_drivable": 45.0,
+   "twin_fp_rate": 0.0,
+   "pair_pass": 44.9438,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "badas3_320": {
+   "source": "badas",
+   "draws": 1,
+   "incident_pass": 56.0,
+   "incident_pass_min": 56.0,
+   "incident_pass_max": 56.0,
+   "incident_pass_drivable": 46.0,
+   "twin_fp_rate": 13.4831,
+   "pair_pass": 39.3258,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "exp002": {
+   "source": "badas",
+   "draws": 1,
+   "incident_pass": 32.0,
+   "incident_pass_min": 32.0,
+   "incident_pass_max": 32.0,
+   "incident_pass_drivable": 25.0,
+   "twin_fp_rate": 13.4831,
+   "pair_pass": 20.2247,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "alpamayo_r1_front": {
+   "source": "external",
+   "draws": 6,
+   "incident_pass": 19.5,
+   "incident_pass_min": 15.0,
+   "incident_pass_max": 23.0,
+   "incident_pass_drivable": 19.5,
+   "twin_fp_rate": 9.7378,
+   "pair_pass": 18.1648,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "alpamayo2_super_front": {
+   "source": "external",
+   "draws": 6,
+   "incident_pass": 19.5,
+   "incident_pass_min": 15.0,
+   "incident_pass_max": 23.0,
+   "incident_pass_drivable": 19.5,
+   "twin_fp_rate": 13.1086,
+   "pair_pass": 14.2322,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "alpamayo_15_front": {
+   "source": "external",
+   "draws": 6,
+   "incident_pass": 12.6667,
+   "incident_pass_min": 10.0,
+   "incident_pass_max": 16.0,
+   "incident_pass_drivable": 12.6667,
+   "twin_fp_rate": 18.1648,
+   "pair_pass": 9.9251,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "qwen_drive_sft_argmax": {
+   "source": "external",
+   "draws": 1,
+   "incident_pass": 11.0,
+   "incident_pass_min": 11.0,
+   "incident_pass_max": 11.0,
+   "incident_pass_drivable": 11.0,
+   "twin_fp_rate": 24.7191,
+   "pair_pass": 7.8652,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "qwen_drive_rl_argmax": {
+   "source": "external",
+   "draws": 1,
+   "incident_pass": 14.0,
+   "incident_pass_min": 14.0,
+   "incident_pass_max": 14.0,
+   "incident_pass_drivable": 14.0,
+   "twin_fp_rate": 73.0337,
+   "pair_pass": 6.7416,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "simwam_sft_argmax": {
+   "source": "external",
+   "draws": 1,
+   "incident_pass": 10.0,
+   "incident_pass_min": 10.0,
+   "incident_pass_max": 10.0,
+   "incident_pass_drivable": 4.0,
+   "twin_fp_rate": 85.3933,
+   "pair_pass": 1.1236,
+   "n_incidents": 100,
+   "n_pairs": 89
+  },
+  "simwam_rl_argmax": {
+   "source": "external",
+   "draws": 1,
+   "incident_pass": 9.0,
+   "incident_pass_min": 9.0,
+   "incident_pass_max": 9.0,
+   "incident_pass_drivable": 4.0,
+   "twin_fp_rate": 92.1348,
+   "pair_pass": 0.0,
+   "n_incidents": 100,
+   "n_pairs": 89
+  }
+ }
+}

@@ -1,0 +1,386 @@
+{
+ ".gitattributes": {
+  "lfs": null,
+  "oid": "6ee228a6e3f8c886868c50fe51d2e0f8d51ccebb"
+ },
+ "CHANGELOG.md": {
+  "lfs": null,
+  "oid": "c7883ceb3484871c1920ca73bfb26f22502e1397"
+ },
+ "LICENSE": {
+  "lfs": null,
+  "oid": "cc49475fdeaa3610c203b16071b8906d65fa99e3"
+ },
+ "README.md": {
+  "lfs": null,
+  "oid": "76ac91e6dceae574340baa1518b708588185f715"
+ },
+ "badas3/__init__.py": {
+  "lfs": null,
+  "oid": "b2d807195e2e2fe607ddaa9f8662cfc70d4d39b9"
+ },
+ "badas3/assembly.py": {
+  "lfs": null,
+  "oid": "b93ea3a2e4ac2925d49be72f89962070ff9041ed"
+ },
+ "badas3/calibration.py": {
+  "lfs": null,
+  "oid": "1e37fae7f0ff74e9b55f72581dfb4ca6812ae5a3"
+ },
+ "badas3/configuration_badas3.py": {
+  "lfs": null,
+  "oid": "aaa349cbbe090a23c75413b6dad45d8f8dd6be71"
+ },
+ "badas3/eval/__init__.py": {
+  "lfs": null,
+  "oid": "c69f0754c68609c42ad14e58476bd4cbee10da6b"
+ },
+ "badas3/eval/__main__.py": {
+  "lfs": null,
+  "oid": "dc380dd889e6e4c2a2f0454440c9819ee178ad03"
+ },
+ "badas3/eval/builders/__init__.py": {
+  "lfs": null,
+  "oid": "bb0dacc900ca8473f8eb90df850768fda3a14582"
+ },
+ "badas3/eval/builders/av2.py": {
+  "lfs": null,
+  "oid": "69118e95f3714fa08af2fac20ac508fd1018be88"
+ },
+ "badas3/eval/builders/base.py": {
+  "lfs": null,
+  "oid": "e7d16a41a452f892a85ee5cd596fcfdb2009f0ad"
+ },
+ "badas3/eval/builders/data/av2_sensor_val_logs.txt": {
+  "lfs": null,
+  "oid": "e3731fc02e668cd020fb44e63820bf280fce20cf"
+ },
+ "badas3/eval/builders/data/av2_tbv_val_logs.txt": {
+  "lfs": null,
+  "oid": "e95740a2239dd156389d0249d5817cccd1db4f63"
+ },
+ "badas3/eval/builders/data/nuscenes_val_scenes.txt": {
+  "lfs": null,
+  "oid": "20668412d6b389be3b417175d383f44a1c6c5dfd"
+ },
+ "badas3/eval/builders/data/physicalai_chunk99_uuids.json": {
+  "lfs": null,
+  "oid": "28e113e371310e6347a0f580e0050df0ecde068d"
+ },
+ "badas3/eval/builders/data/physicalai_gold644_uuids.json": {
+  "lfs": null,
+  "oid": "e4d91b02d03103da37679ae2a1c3b4cd101286c7"
+ },
+ "badas3/eval/builders/kitti.py": {
+  "lfs": null,
+  "oid": "0fc07aa394e15f0f84c1c4b2784393ab3d1e48bf"
+ },
+ "badas3/eval/builders/nexar.py": {
+  "lfs": null,
+  "oid": "9c4428d8fe002997297f8882dfa5e7c07c5a5d96"
+ },
+ "badas3/eval/builders/nuscenes.py": {
+  "lfs": null,
+  "oid": "f800087368577069e00419d00a59db168087dccc"
+ },
+ "badas3/eval/builders/physicalai.py": {
+  "lfs": null,
+  "oid": "8d69dc5e5f8cbe6a763d05a981ad146d920c6a5b"
+ },
+ "badas3/eval/builders/waymo.py": {
+  "lfs": null,
+  "oid": "1e825cec16df381b67790a70dfb252ba598f8dac"
+ },
+ "badas3/eval/golden.py": {
+  "lfs": null,
+  "oid": "3b11f02af3f54f3a502c868caaef9735a2e12ac8"
+ },
+ "badas3/eval/metrics.py": {
+  "lfs": null,
+  "oid": "1d07d64dc63ff2cb1d8c0ccd86fe1e499f77369b"
+ },
+ "badas3/eval/run.py": {
+  "lfs": null,
+  "oid": "7497c20a0788dfae3ee85a5fb4c59e25f0f59fdf"
+ },
+ "badas3/eval/windows.py": {
+  "lfs": null,
+  "oid": "b59a61086acd499fb83f9e1702bb29c9890933c0"
+ },
+ "badas3/export.py": {
+  "lfs": null,
+  "oid": "545d842eadc4f4bbd8a5c7cb102529c6fce97a9e"
+ },
+ "badas3/modeling_badas3.py": {
+  "lfs": null,
+  "oid": "689a01196f6fd00b14658792d7b3f951c37eac61"
+ },
+ "badas3/overlay/__init__.py": {
+  "lfs": null,
+  "oid": "8a717895a3f2f4406e4a731ec488202834220e34"
+ },
+ "badas3/overlay/__main__.py": {
+  "lfs": null,
+  "oid": "bda7761161482007b878d7060c7c7f36dd79fa3a"
+ },
+ "badas3/overlay/brand/EE_FULL_LENGTH_LOGO_white.png": {
+  "lfs": null,
+  "oid": "c6365f166ced617205891a3f6f9743bb33847b68"
+ },
+ "badas3/overlay/brand/Geist-Medium.ttf": {
+  "lfs": "2c27454704384a8793dec82ed06e1bc5ba4a7dbc7c880511f29737206848b1b8",
+  "oid": "6a4296d5597f1abbfc13d332cd9c2ad75a9e1ff7"
+ },
+ "badas3/overlay/brand/Geist-Regular.ttf": {
+  "lfs": "8177983fd81e22d440b343d931c508aa87eeb7a43907223b648e4c66214a3999",
+  "oid": "e46f3de23f1e595ff749fb8e68593ddd75749d4b"
+ },
+ "badas3/overlay/brand/GeistMono-Medium.ttf": {
+  "lfs": "4dd21d6fe03d35724eceb105cb03e12b20a86a19094e2b2ab089a38053b4e54b",
+  "oid": "a3d6a3050334013df8ce32bdf3fd976742f0c364"
+ },
+ "badas3/overlay/brand/GeistMono-Regular.ttf": {
+  "lfs": "31a0831fedd831dadd494a4fbd6fed2a901218ab554abccbdd9bf74c8c0710fd",
+  "oid": "9030e90815a1180a1563084acdb823637f79b556"
+ },
+ "badas3/overlay/brand/OFL-Geist.txt": {
+  "lfs": null,
+  "oid": "04e95fc550855eb44416b9db1f6722f5cb7342db"
+ },
+ "badas3/overlay/brand/OFL-STIXTwoText.txt": {
+  "lfs": null,
+  "oid": "11b7b8e8892a6ec8fbe709cc10fa7a12d53a4501"
+ },
+ "badas3/overlay/brand/OFL-SourceSerif4.txt": {
+  "lfs": null,
+  "oid": "ebe298c6b488d68a43ec9b60155fb6b862a46bc1"
+ },
+ "badas3/overlay/brand/STIXTwoText-Italic.ttf": {
+  "lfs": "88c0e2e316eaff56eddc9e51e4850317e2a1e490bbf758b2dec4793aedba9c74",
+  "oid": "e6eef80c1f3647876b100f4388f66b74f6d4be3b"
+ },
+ "badas3/overlay/brand/STIXTwoText-Roman.ttf": {
+  "lfs": "7962b8b7811e6a896c9a91a0bccbb5241047770eb24d4997c5cb5fe21d5c0df2",
+  "oid": "6ac52f84404afd51329ff7d5998d5ce2e99c9275"
+ },
+ "badas3/overlay/brand/SourceSerif4Variable-Roman.ttf": {
+  "lfs": "14d360ee1b76655da9276628b229e11671bc1f5d1083636144db6677d452cf55",
+  "oid": "5ee80e563af16a7b07c90eb3dd2d9a37e7f3976d"
+ },
+ "badas3/overlay/draw.py": {
+  "lfs": null,
+  "oid": "93eec9b5f2236e57052a8a526e90463174324798"
+ },
+ "badas3/overlay/hazard_card.py": {
+  "lfs": null,
+  "oid": "9980663b57624fa6c969a831810ee937ff819e41"
+ },
+ "badas3/overlay/offline.py": {
+  "lfs": null,
+  "oid": "f1464f6212f9e9c5de4e88fcc8e191581329fe09"
+ },
+ "badas3/overlay/session.py": {
+  "lfs": null,
+  "oid": "f8754040440a8d398103caf87270351d26beae6c"
+ },
+ "badas3/overlay/state.py": {
+  "lfs": null,
+  "oid": "0f665463e13869e48898111df90b034f7a8f6ada"
+ },
+ "badas3/overlay/streaming.py": {
+  "lfs": null,
+  "oid": "52d9f5583b9a5a0397ba99c52fc0d27d32ca974f"
+ },
+ "badas3/overlay/video.py": {
+  "lfs": null,
+  "oid": "e9df3ed2d4a6e210029b5d9a1b70b936e4bd68cd"
+ },
+ "badas3/processing_badas3.py": {
+  "lfs": null,
+  "oid": "50d49e647aad81626351df8efd9405b6dad0657f"
+ },
+ "badas3/smoothing.py": {
+  "lfs": null,
+  "oid": "1d14291c035e6de8ad70600bf74207cacd51a134"
+ },
+ "badas3/streaming.py": {
+  "lfs": null,
+  "oid": "56ca5125733f72a74fe3c5d3b3c9711957839960"
+ },
+ "badas3/training/__init__.py": {
+  "lfs": null,
+  "oid": "eae1a56d6e7fb17717354ff9a75df74dbc171472"
+ },
+ "badas3/training/__main__.py": {
+  "lfs": null,
+  "oid": "eb53e2f31b2f703ad32ef64b8a41faa3e7d18e08"
+ },
+ "badas3/training/cli.py": {
+  "lfs": null,
+  "oid": "0a4d64b437fd6b8bd6e43b2b873a287fc47bd5c6"
+ },
+ "badas3/training/configs.py": {
+  "lfs": null,
+  "oid": "aa9d406d52336baf00bb9c52b78aada874ce7ef0"
+ },
+ "badas3/training/data/__init__.py": {
+  "lfs": null,
+  "oid": "c62bd91ddec752d21e0786bcc3d783d6028077ef"
+ },
+ "badas3/training/data/manifest.py": {
+  "lfs": null,
+  "oid": "e44b4cfd08c7552587cb86c494d4fd78aa2002c7"
+ },
+ "badas3/training/data/nexar_collision.py": {
+  "lfs": null,
+  "oid": "d961ebcf32c1bd28b8809860f0ef1ae68e387939"
+ },
+ "badas3/training/data/physicalai.py": {
+  "lfs": null,
+  "oid": "f94ccd4417fbd1fc149a25fa136f612718b756ea"
+ },
+ "badas3/training/data/stitcher.py": {
+  "lfs": null,
+  "oid": "26236bca556cb4af35ccc203e21bafa8c89c917f"
+ },
+ "badas3/training/features.py": {
+  "lfs": null,
+  "oid": "4ed557d71303c422287f8451dfac70ce68048e23"
+ },
+ "badas3/training/losses.py": {
+  "lfs": null,
+  "oid": "02ca70d4c16531e15d1c1903b8d04b9fe53cc6cd"
+ },
+ "badas3/training/targets.py": {
+  "lfs": null,
+  "oid": "c433e3c2c72bcf1ef3659d244b7dba6318f59897"
+ },
+ "badas3/training/trainers.py": {
+  "lfs": null,
+  "oid": "82582b1e4e4baa320e08047417cb69990c9e02df"
+ },
+ "config.json": {
+  "lfs": null,
+  "oid": "6256e7b37699ca453240c7266541e668e7df814b"
+ },
+ "configuration_badas3.py": {
+  "lfs": null,
+  "oid": "aaa349cbbe090a23c75413b6dad45d8f8dd6be71"
+ },
+ "docs/EVALUATION.md": {
+  "lfs": null,
+  "oid": "641a7dec8f3a558e859c7f2bc0ac4e3ebc283b86"
+ },
+ "docs/OVERLAY.md": {
+  "lfs": null,
+  "oid": "81c2857c431f1c06d616e413c91f0587aeb6362d"
+ },
+ "docs/TRAINING.md": {
+  "lfs": null,
+  "oid": "5da96c80fc00e259c306d4e77356579ecda2592d"
+ },
+ "docs/latency_a100.json": {
+  "lfs": null,
+  "oid": "1e92fe04beb193d009738e02f4761e1741c57bd8"
+ },
+ "docs/overlay_regression.md": {
+  "lfs": null,
+  "oid": "77dd534922f40657faffb40270e919f5b39661cf"
+ },
+ "model.safetensors": {
+  "lfs": "ef0e12517cbea460e644e8aa6153f52923306b1cc7651fc74ed5551688c011c7",
+  "oid": "e591ff667bdd2df0f92adbe6ead32c6507d2a96a"
+ },
+ "modeling_badas3.py": {
+  "lfs": null,
+  "oid": "689a01196f6fd00b14658792d7b3f951c37eac61"
+ },
+ "preprocessor_config.json": {
+  "lfs": null,
+  "oid": "30aa3c6799b47e9abaa62515e4be2660e21e0b0b"
+ },
+ "pyproject.toml": {
+  "lfs": null,
+  "oid": "eb3ddc9726ddde9faf96beac0475ce3708ec5274"
+ },
+ "scripts/build_engine.py": {
+  "lfs": null,
+  "oid": "d46c1cc248366af26ebc151851133c7bf029e7a9"
+ },
+ "scripts/convert_exp005.py": {
+  "lfs": null,
+  "oid": "7e7e344910a00921fe0c835f01de24be94775e07"
+ },
+ "scripts/convert_kway.py": {
+  "lfs": null,
+  "oid": "4ae658bdfd003191689e74fbfebf36c27a2912da"
+ },
+ "scripts/dev/README.md": {
+  "lfs": null,
+  "oid": "da26c41254945e822c4045455822e18f5e2bee83"
+ },
+ "scripts/dev/parity_kway.py": {
+  "lfs": null,
+  "oid": "923df2551d70e2563d7f4e487cce0c9246da3c65"
+ },
+ "scripts/dev/parity_vs_reference.py": {
+  "lfs": null,
+  "oid": "f3a216b25e4274a56de5904bd094cb275daecc39"
+ },
+ "tests/test_assembly.py": {
+  "lfs": null,
+  "oid": "387bbc281ee546bbd1ccbb4699b5a714fb9d4990"
+ },
+ "tests/test_buffers.py": {
+  "lfs": null,
+  "oid": "04bb87860284a86fd461d8e991ac1acac6507596"
+ },
+ "tests/test_eval.py": {
+  "lfs": null,
+  "oid": "190f8f8858dd4d891bfd1b3fabab96522c8fc866"
+ },
+ "tests/test_export_smoke.py": {
+  "lfs": null,
+  "oid": "6564d3a20cb2a6a436c473010c89a54ab2df95fe"
+ },
+ "tests/test_loading.py": {
+  "lfs": null,
+  "oid": "6f7b8954c868371e427a1592182d1a3f08629c02"
+ },
+ "tests/test_manifest_split_column.py": {
+  "lfs": null,
+  "oid": "8ad582a0fe78433cbdffcf517643c40aaf1b0162"
+ },
+ "tests/test_overlay.py": {
+  "lfs": null,
+  "oid": "83472e27abaed01eb34b0587068d725623c86cc5"
+ },
+ "tests/test_processing.py": {
+  "lfs": null,
+  "oid": "5c9ec619a96e20296fb9319115f84818991f1ece"
+ },
+ "tests/test_selector.py": {
+  "lfs": null,
+  "oid": "c13380363eb52de6cd7f1861d8bf7d8228d20b75"
+ },
+ "tests/test_stopping_decode.py": {
+  "lfs": null,
+  "oid": "a31b92a558da3e73e4688486a2d5a397be9cb751"
+ },
+ "tests/test_streaming_smoke.py": {
+  "lfs": null,
+  "oid": "cc746cab8f4f40be486324f21e83a4f049f0ae63"
+ },
+ "tests/test_training_smoke.py": {
+  "lfs": null,
+  "oid": "eae2c8a13d1a1475398aa91ae4afe43685855b8f"
+ },
+ "tests/test_training_targets.py": {
+  "lfs": null,
+  "oid": "1f341b65405e4e717518e553e32eca60bf1e96ca"
+ },
+ "tests/test_version.py": {
+  "lfs": null,
+  "oid": "225f89bda7812ee69d0dfe41e0e5204acddac2ef"
+ }
+}

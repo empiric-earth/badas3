@@ -1,0 +1,153 @@
+{
+ "what": "Top-1 cell-mean differences between GPU generations on the same rebuilt clips, in the same K-way environment, and the top-1 tier-D delta a re-run on the other generation is gated on (recut_check.py cross_generation_top1).",
+ "why": "Across GPU generations the six candidates drift by centimetres and the top-1 pick flips on 1 to 4 % of windows where two candidates are near-tied; one flip moves that window's top-1 error by metres. golden.json's top-1 floor (0.1 m) was set from one set and row (nuscenes, camera v0). On the smallest lens-matched set (av2-sensor, 150 windows) a few flips move the top-1 cell mean by up to 111 mm between A100 and B200, so an A100 re-run failed a gate the published cells pass on their own machine. minADE6/minFDE6 stay within golden.json's deltas on every set. Each GPU class is deterministic: three A100s give byte-identical predictions.",
+ "classes": [
+  "A100",
+  "B200"
+ ],
+ "measured_by": "2026-12-01: badas3 3.14.4, kway environment (CPython 3.10.12, torch 2.10.0+cu128), bf16, weights nexar-ai/badas-3.0@3.10.0 (sha256 ef0e1251...); clips prepared with --lens-match 0.60 and sha256-equal to ids/<set>.clips.sha256 (av2-sensor 150/150, av2-tbv 532/532, nuscenes 272/272); one NVIDIA A100-SXM4-80GB vs the published cells (one NVIDIA B200). waymo, gold-eval-644 and chunk99-eval-100 are not measured: their golden.json deltas stand.",
+ "rule": {
+  "text": "delta = max(min_delta_m, ceil_to(headroom x the largest measured top-1 cell-mean |diff|, round_up_to_m)): golden.json recut.tier_d_top1's rule, on this measurement",
+  "headroom": 2,
+  "min_delta_m": 0.1,
+  "round_up_to_m": 0.001
+ },
+ "of_record": {
+  "av2-sensor": {
+   "BADAS-3.0 + K-way video, camera v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, few-shot v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, sensor v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video + ego history, sensor v0": "NVIDIA B200"
+  },
+  "av2-tbv": {
+   "BADAS-3.0 + K-way video, camera v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, few-shot v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, sensor v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video + ego history, sensor v0": "NVIDIA B200"
+  },
+  "nuscenes": {
+   "BADAS-3.0 + K-way video, camera v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, few-shot v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video, sensor v0": "NVIDIA B200",
+   "BADAS-3.0 + K-way video + ego history, sensor v0": "NVIDIA B200"
+  }
+ },
+ "measured": {
+  "av2-sensor": {
+   "BADAS-3.0 + K-way video, camera v0": {
+    "windows": 150,
+    "top1_cell_mean_abs_diff_max_m": 0.111048,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.036352,
+    "kway_pick_changed_windows": 3,
+    "base_pick_changed_windows": 6
+   },
+   "BADAS-3.0 + K-way video, few-shot v0": {
+    "windows": 139,
+    "top1_cell_mean_abs_diff_max_m": 0.108674,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.020749,
+    "kway_pick_changed_windows": 3,
+    "base_pick_changed_windows": 6
+   },
+   "BADAS-3.0 + K-way video, sensor v0": {
+    "windows": 150,
+    "top1_cell_mean_abs_diff_max_m": 0.084919,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.032637,
+    "kway_pick_changed_windows": 2
+   },
+   "BADAS-3.0 + K-way video + ego history, sensor v0": {
+    "windows": 150,
+    "top1_cell_mean_abs_diff_max_m": 0.074494,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.002279,
+    "kway_pick_changed_windows": 2
+   }
+  },
+  "av2-tbv": {
+   "BADAS-3.0 + K-way video, camera v0": {
+    "windows": 532,
+    "top1_cell_mean_abs_diff_max_m": 0.035675,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.024558,
+    "kway_pick_changed_windows": 10,
+    "base_pick_changed_windows": 11
+   },
+   "BADAS-3.0 + K-way video, few-shot v0": {
+    "windows": 522,
+    "top1_cell_mean_abs_diff_max_m": 0.02176,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.00805,
+    "kway_pick_changed_windows": 13,
+    "base_pick_changed_windows": 11
+   },
+   "BADAS-3.0 + K-way video, sensor v0": {
+    "windows": 532,
+    "top1_cell_mean_abs_diff_max_m": 0.012831,
+    "top1_metric": "ade1_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.009872,
+    "kway_pick_changed_windows": 11
+   },
+   "BADAS-3.0 + K-way video + ego history, sensor v0": {
+    "windows": 532,
+    "top1_cell_mean_abs_diff_max_m": 0.014499,
+    "top1_metric": "ade1_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.020015,
+    "kway_pick_changed_windows": 11
+   }
+  },
+  "nuscenes": {
+   "BADAS-3.0 + K-way video, camera v0": {
+    "windows": 272,
+    "top1_cell_mean_abs_diff_max_m": 0.015742,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.024802,
+    "kway_pick_changed_windows": 12,
+    "base_pick_changed_windows": 8
+   },
+   "BADAS-3.0 + K-way video, few-shot v0": {
+    "windows": 260,
+    "top1_cell_mean_abs_diff_max_m": 0.013861,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.02932,
+    "kway_pick_changed_windows": 12,
+    "base_pick_changed_windows": 8
+   },
+   "BADAS-3.0 + K-way video, sensor v0": {
+    "windows": 272,
+    "top1_cell_mean_abs_diff_max_m": 0.022442,
+    "top1_metric": "ade1_base_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.00694,
+    "kway_pick_changed_windows": 11
+   },
+   "BADAS-3.0 + K-way video + ego history, sensor v0": {
+    "windows": 272,
+    "top1_cell_mean_abs_diff_max_m": 0.013164,
+    "top1_metric": "ade1_6.4s",
+    "minade6_minfde6_cell_mean_abs_diff_max_m": 0.003691,
+    "kway_pick_changed_windows": 9
+   }
+  }
+ },
+ "top1_delta_m": {
+  "av2-sensor": {
+   "BADAS-3.0 + K-way video, camera v0": 0.223,
+   "BADAS-3.0 + K-way video, few-shot v0": 0.218,
+   "BADAS-3.0 + K-way video, sensor v0": 0.17,
+   "BADAS-3.0 + K-way video + ego history, sensor v0": 0.149
+  },
+  "av2-tbv": {
+   "BADAS-3.0 + K-way video, camera v0": 0.1,
+   "BADAS-3.0 + K-way video, few-shot v0": 0.1,
+   "BADAS-3.0 + K-way video, sensor v0": 0.1,
+   "BADAS-3.0 + K-way video + ego history, sensor v0": 0.1
+  },
+  "nuscenes": {
+   "BADAS-3.0 + K-way video, camera v0": 0.1,
+   "BADAS-3.0 + K-way video, few-shot v0": 0.1,
+   "BADAS-3.0 + K-way video, sensor v0": 0.1,
+   "BADAS-3.0 + K-way video + ego history, sensor v0": 0.1
+  }
+ }
+}

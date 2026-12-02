@@ -1,0 +1,14 @@
+{
+  "what": "bench.py, copied verbatim from Nexar's internal results repository at the path and commit below, so that level 1 scores with the metric the rows used without a checkout of that repo. check_upstream.py checks the file against this list before rescore_check.py scores anything.",
+  "upstream": {
+    "repo": "Nexar internal results repository (private)",
+    "commit": "402fdd281721a78d0c009c07717345d4ea31ea56",
+    "date": "2026-09-08",
+    "subject": "benchmarks: golden files point at the HF mirror; harness snapshot",
+    "path_there": "harness/bench_argmax/bench.py"
+  },
+  "note": "badas3.eval.metrics is a port of this file, tested bit-exact against it (tests/test_eval.py). It is not imported here: level 1 must not depend on the code under test.",
+  "files": {
+    "bench.py": "5df6735f332ba5de711b238ff1de2e965db9e1002b5b5f32cd3962c367920b1c"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "_about": "Front-camera intrinsics per benchmark set, as focal length over image size (pinhole, lens distortion ignored): the median over the set's windows of the dataset's own calibration. Re-derive with benchmarks/future_trajectory/lens_matched/derive_constants.py. Read by badas3.presentation.",
+ "training": {
+  "nexar_dashcam": {"fx_over_w": 0.60, "aspect": "16:9", "basis": "median 0.589-0.616 over 14 calibrated Nexar clips by three methods (Tier-3 export, SfM/AnyCalib, BADAS-4 camera head)"},
+  "physicalai_front_wide_120fov": {"fx_over_w": 0.48, "aspect": "16:9", "basis": "0.482-0.487 at the image centre from the dataset's f-theta camera model, 12 clips"}
+ },
+ "cameras": {
+  "waymo": {"camera": "FRONT", "w": 1920, "h": 1280, "fx_over_w": 1.0789, "fy_over_h": 1.6183, "n": 404, "source": "Waymo Open Dataset v2.0.1 validation/camera_calibration, median over the windows' segments"},
+  "nuscenes": {"camera": "CAM_FRONT", "w": 1600, "h": 900, "fx_over_w": 0.7915, "fy_over_h": 1.4071, "n": 272, "source": "nuScenes v1.0-trainval calibrated_sensor, median over the windows' scenes"},
+  "av2-sensor": {"camera": "ring_front_center", "w": 1550, "h": 2048, "fx_over_w": 1.1467, "fy_over_h": 0.8679, "n": 150, "source": "Argoverse 2 Sensor calibration/intrinsics.feather, median over the windows' logs"},
+  "av2-tbv": {"camera": "ring_front_center", "w": 1550, "h": 2048, "fx_over_w": 1.0871, "fy_over_h": 0.8228, "n": 532, "source": "Argoverse 2 TbV calibration/intrinsics.feather, median over the windows' logs"}
+ },
+ "aliases": {"waymo-long": "waymo", "av2-long": "av2-sensor"}
+}

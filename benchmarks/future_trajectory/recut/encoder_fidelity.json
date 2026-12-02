@@ -1,0 +1,354 @@
+{
+ "hf_tag": "v1.21-cvpr",
+ "ffmpeg": {
+  "version": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+ },
+ "cross_ffmpeg": {
+  "version": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+  "sha256": "36d94a605d612e4090d1b8aec889d0c0801c6eafb1593c90f5c0dfd2e2966a45"
+ },
+ "cross_build_note": "cross_build was measured for gold-eval-644 and chunk99-eval-100 only (2026-10-06, unchanged since). The four lens-matched sets (nuscenes, av2-sensor, av2-tbv, waymo) were re-measured at v1.21-cvpr without --cross: their clips are made by the pinned build itself, and no FFmpeg 4.4.2 was on the measuring host",
+ "clip": {
+  "fps": 8.0,
+  "size": 256
+ },
+ "groups": [
+  {
+   "set": "nuscenes",
+   "encoder_tag": "Lavf61.1.100",
+   "x264": "x264 - core 164 r3191 4613ac3",
+   "n_clips": 272,
+   "settings": {
+    "preset": "fast",
+    "crf": 23,
+    "threads": 8
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 4352,
+    "frames_identical": 0,
+    "psnr_db_min": 36.41,
+    "psnr_db_p01": 38.23,
+    "psnr_db_p05": 39.64,
+    "psnr_db_median": 42.62,
+    "max_abs_diff": 49
+   },
+   "lossless": {
+    "frames": 4352,
+    "frames_identical": 0,
+    "psnr_db_min": 46.59,
+    "psnr_db_p01": 47.19,
+    "psnr_db_p05": 47.56,
+    "psnr_db_median": 48.24,
+    "max_abs_diff": 19
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "nuscenes/clips/nsval:scene-0562:1535730505262404.mp4",
+     "psnr_db_min": 36.41
+    },
+    {
+     "clip": "nuscenes/clips/nsval:scene-0560:1535730422912404.mp4",
+     "psnr_db_min": 36.83
+    },
+    {
+     "clip": "nuscenes/clips/nsval:scene-0800:1538448846112460.mp4",
+     "psnr_db_min": 36.99
+    }
+   ]
+  },
+  {
+   "set": "av2-sensor",
+   "encoder_tag": "Lavf61.1.100",
+   "x264": "x264 - core 164 r3191 4613ac3",
+   "n_clips": 150,
+   "settings": {
+    "preset": "fast",
+    "crf": 23,
+    "threads": 8
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 2400,
+    "frames_identical": 0,
+    "psnr_db_min": 35.79,
+    "psnr_db_p01": 37.54,
+    "psnr_db_p05": 38.79,
+    "psnr_db_median": 42.18,
+    "max_abs_diff": 79
+   },
+   "lossless": {
+    "frames": 2400,
+    "frames_identical": 0,
+    "psnr_db_min": 46.23,
+    "psnr_db_p01": 47.5,
+    "psnr_db_p05": 47.84,
+    "psnr_db_median": 48.73,
+    "max_abs_diff": 36
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "av2-sensor/clips/av2s:e8c9fd64-fdd2-422d-a2a2-6f47500d1d12:315969649299927209.mp4",
+     "psnr_db_min": 35.79
+    },
+    {
+     "clip": "av2-sensor/clips/av2s:858d739b-a0ba-35aa-bafc-4f7988bcad17:315969290799927221.mp4",
+     "psnr_db_min": 36.63
+    },
+    {
+     "clip": "av2-sensor/clips/av2s:2e3f2ae7-9ab9-3aef-a3ce-a0a97a0cb1ab:315971952249927217.mp4",
+     "psnr_db_min": 36.67
+    }
+   ]
+  },
+  {
+   "set": "av2-tbv",
+   "encoder_tag": "Lavf61.1.100",
+   "x264": "x264 - core 164 r3191 4613ac3",
+   "n_clips": 532,
+   "settings": {
+    "preset": "fast",
+    "crf": 23,
+    "threads": 8
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 8512,
+    "frames_identical": 0,
+    "psnr_db_min": 35.77,
+    "psnr_db_p01": 37.94,
+    "psnr_db_p05": 39.46,
+    "psnr_db_median": 43.18,
+    "max_abs_diff": 65
+   },
+   "lossless": {
+    "frames": 8512,
+    "frames_identical": 0,
+    "psnr_db_min": 46.89,
+    "psnr_db_p01": 47.38,
+    "psnr_db_p05": 47.74,
+    "psnr_db_median": 48.62,
+    "max_abs_diff": 37
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "av2-tbv/clips/tbv:GNXSrcIoLYHLwFveJUWWdidRgPl1BXBA__Autumn_2020:315966688399927221.mp4",
+     "psnr_db_min": 35.77
+    },
+    {
+     "clip": "av2-tbv/clips/tbv:pe9dhAyNhN9Qvywcw1Vci366LeTeKhIc__Autumn_2020:315968995299927213.mp4",
+     "psnr_db_min": 35.88
+    },
+    {
+     "clip": "av2-tbv/clips/tbv:pjKNfNqBGnvRZ4YoXHdwZAxxVojxSQgc__Autumn_2020:315980299549927218.mp4",
+     "psnr_db_min": 36.33
+    }
+   ]
+  },
+  {
+   "set": "waymo",
+   "encoder_tag": "Lavf61.1.100",
+   "x264": "x264 - core 164 r3191 4613ac3",
+   "n_clips": 404,
+   "settings": {
+    "preset": "fast",
+    "crf": 23,
+    "threads": 6
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 6464,
+    "frames_identical": 0,
+    "psnr_db_min": 37.93,
+    "psnr_db_p01": 39.46,
+    "psnr_db_p05": 41.02,
+    "psnr_db_median": 44.51,
+    "max_abs_diff": 69
+   },
+   "lossless": {
+    "frames": 6464,
+    "frames_identical": 0,
+    "psnr_db_min": 48.35,
+    "psnr_db_p01": 48.9,
+    "psnr_db_p05": 49.28,
+    "psnr_db_median": 50.28,
+    "max_abs_diff": 33
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "waymo/clips/4013125682946523088_3540_000_3560_000:84.mp4",
+     "psnr_db_min": 37.93
+    },
+    {
+     "clip": "waymo/clips/4690718861228194910_1980_000_2000_000:0.mp4",
+     "psnr_db_min": 37.97
+    },
+    {
+     "clip": "waymo/clips/17244566492658384963_2540_000_2560_000:0.mp4",
+     "psnr_db_min": 38.01
+    }
+   ]
+  },
+  {
+   "set": "gold-eval-644",
+   "encoder_tag": "Lavf61.7.100",
+   "x264": "x264 - core 164 r3095 baee400",
+   "n_clips": 473,
+   "settings": {
+    "preset": "veryfast",
+    "crf": 23,
+    "threads": 1
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 7568,
+    "frames_identical": 0,
+    "psnr_db_min": 32.84,
+    "psnr_db_p01": 35.7,
+    "psnr_db_p05": 37.01,
+    "psnr_db_median": 40.11,
+    "max_abs_diff": 80
+   },
+   "lossless": {
+    "frames": 7568,
+    "frames_identical": 0,
+    "psnr_db_min": 44.93,
+    "psnr_db_p01": 45.35,
+    "psnr_db_p05": 45.51,
+    "psnr_db_median": 46.04,
+    "max_abs_diff": 33
+   },
+   "cross_build": {
+    "frames": 7568,
+    "frames_identical": 7568,
+    "psnr_db_min": null,
+    "psnr_db_p01": null,
+    "psnr_db_p05": null,
+    "psnr_db_median": null,
+    "max_abs_diff": 0
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "gold-eval-644/clips/4368886e-2c84-4020-a442-344b40fc0033_w05.mp4",
+     "psnr_db_min": 32.84
+    },
+    {
+     "clip": "gold-eval-644/clips/bded8c7d-7bd8-4c9f-94b2-85bb33de4a21_w01.mp4",
+     "psnr_db_min": 34.29
+    },
+    {
+     "clip": "gold-eval-644/clips/4f9af112-d4f9-46bf-b395-261821e94562_w00.mp4",
+     "psnr_db_min": 34.42
+    }
+   ]
+  },
+  {
+   "set": "gold-eval-644",
+   "encoder_tag": "Lavf62.3.100",
+   "x264": "x264 - core 165",
+   "n_clips": 171,
+   "settings": {
+    "preset": "veryfast",
+    "crf": 23,
+    "threads": 1
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 2736,
+    "frames_identical": 0,
+    "psnr_db_min": 34.92,
+    "psnr_db_p01": 36.27,
+    "psnr_db_p05": 37.22,
+    "psnr_db_median": 39.95,
+    "max_abs_diff": 63
+   },
+   "lossless": {
+    "frames": 2736,
+    "frames_identical": 0,
+    "psnr_db_min": 44.89,
+    "psnr_db_p01": 45.39,
+    "psnr_db_p05": 45.56,
+    "psnr_db_median": 46.06,
+    "max_abs_diff": 22
+   },
+   "cross_build": {
+    "frames": 2736,
+    "frames_identical": 2736,
+    "psnr_db_min": null,
+    "psnr_db_p01": null,
+    "psnr_db_p05": null,
+    "psnr_db_median": null,
+    "max_abs_diff": 0
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "gold-eval-644/clips/f4067911-ffa7-40e3-8216-b3612c0803af_w00.mp4",
+     "psnr_db_min": 34.92
+    },
+    {
+     "clip": "gold-eval-644/clips/4945cb92-68e5-49b0-a122-052d3051106d_w03.mp4",
+     "psnr_db_min": 35.03
+    },
+    {
+     "clip": "gold-eval-644/clips/1a9afd2d-28ca-4f90-a5e5-d722652253a4_w05.mp4",
+     "psnr_db_min": 35.24
+    }
+   ]
+  },
+  {
+   "set": "chunk99-eval-100",
+   "encoder_tag": "Lavf61.7.100",
+   "x264": "x264 - core 164 r3095 baee400",
+   "n_clips": 1200,
+   "settings": {
+    "preset": "veryfast",
+    "crf": 23,
+    "threads": 4,
+    "x264_params": "sliced-threads=1:slices=4"
+   },
+   "options_match": true,
+   "reencode": {
+    "frames": 19200,
+    "frames_identical": 0,
+    "psnr_db_min": 31.98,
+    "psnr_db_p01": 35.08,
+    "psnr_db_p05": 36.32,
+    "psnr_db_median": 39.8,
+    "max_abs_diff": 77
+   },
+   "lossless": {
+    "frames": 19200,
+    "frames_identical": 0,
+    "psnr_db_min": 44.71,
+    "psnr_db_p01": 45.26,
+    "psnr_db_p05": 45.45,
+    "psnr_db_median": 45.84,
+    "max_abs_diff": 43
+   },
+   "cross_build": {
+    "frames": 19200,
+    "frames_identical": 19200,
+    "psnr_db_min": null,
+    "psnr_db_p01": null,
+    "psnr_db_p05": null,
+    "psnr_db_median": null,
+    "max_abs_diff": 0
+   },
+   "lowest_reencode_clips": [
+    {
+     "clip": "chunk99-eval-100/clips/b1dfc062-a7c1-4b9d-9137-815ed5e81808_w11.mp4",
+     "psnr_db_min": 31.98
+    },
+    {
+     "clip": "chunk99-eval-100/clips/b1dfc062-a7c1-4b9d-9137-815ed5e81808_w01.mp4",
+     "psnr_db_min": 32.82
+    },
+    {
+     "clip": "chunk99-eval-100/clips/b1dfc062-a7c1-4b9d-9137-815ed5e81808_w02.mp4",
+     "psnr_db_min": 32.96
+    }
+   ]
+  }
+ ]
+}

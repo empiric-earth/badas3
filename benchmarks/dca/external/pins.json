@@ -1,0 +1,46 @@
+{
+  "what": "The external planners of DCA-Bench as run on the public clips (run.sh): checkpoints at the Hub commit each was run at, the planners' upstream code, and their environments (env/<name>.lock). Settings: one front camera, seed 0; Alpamayo K = 6 samples; SimWAM 20 inference steps; Qwen-Drive direct planning, SDPA attention.",
+  "r1": {
+    "checkpoint": "nvidia/Alpamayo-R1-10B",
+    "revision": "dd4a24cacefc9a6477a6dfc7354de2443401409d",
+    "code": "alpamayo-r1 @ git+https://github.com/NVlabs/alpamayo.git@4b96c546ce3416e7b1e4d86e7649662852c3c1ac",
+    "env": "env/alpamayo.lock"
+  },
+  "r15": {
+    "checkpoint": "nvidia/Alpamayo-1.5-10B",
+    "revision": "7aba8293c09993f2e125c6819df05d7fa3e873ea",
+    "vlm_checkpoint": "Qwen/Qwen3-VL-8B-Instruct",
+    "vlm_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "processor_checkpoint": "Qwen/Qwen3-VL-2B-Instruct",
+    "processor_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "code": "https://github.com/NVlabs/alpamayo1.5 at 36aeb4c5938cbc2eb2aed33b22434773da4ab639",
+    "env": "env/alpamayo.lock"
+  },
+  "a2s": {
+    "checkpoint": "nvidia/Alpamayo2-Super",
+    "revision": "00554695e729a6ff0b6281fd2c81b18d06e33dbe",
+    "code": "https://github.com/NVlabs/alpamayo2 at 59776920bbd981f2c989213bba5ee8594e71ed1d (--a2s-src)",
+    "env": "env/alpamayo2_super.lock"
+  },
+  "qwen_drive": {
+    "checkpoint": "Qwen/Qwen-Drive-1.0-4B",
+    "revision": "28484089a7cc8c335cf5089fb0745cf7c49b6eaa",
+    "code": "https://github.com/QwenLM/Qwen-Drive-1.0 at 28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0 (installed in env/qwen_drive.lock as qwen_drive)",
+    "env": "env/qwen_drive.lock"
+  },
+  "simwam": {
+    "checkpoint": "H-EmbodVis/SimWAM",
+    "revision": "a862a0dc8576be777872c128266a5573d8ae3c40",
+    "weights": {
+      "simwam_sft": "weights/SimWAM.pt",
+      "simwam_rl": "weights/SimWAM-RL.pt"
+    },
+    "base": {
+      "Wan-AI/Wan2.2-TI2V-5B": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+      "Wan-AI/Wan2.1-T2V-1.3B": "37ec512624d61f7aa208f7ea8140a131f93afc9a"
+    },
+    "base_note": "DIFFSYNTH_MODEL_BASE_PATH: Wan2.2-TI2V-5B in full and the umt5-xxl tokenizer of Wan2.1-T2V-1.3B (google/umt5-xxl/*), each under <base>/<repo id>/ as DiffSynth-Studio reads them",
+    "code": "https://github.com/H-EmbodVis/SimWAM at 68b426c162827cb7701396895dbb3572d29f3420 (installed in env/simwam.lock as simwam)",
+    "env": "env/simwam.lock"
+  }
+}

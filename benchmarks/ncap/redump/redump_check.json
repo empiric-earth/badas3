@@ -1,0 +1,553 @@
+{
+ "rows": {
+  "badas3_3_2_0": {
+   "plans": {
+    "windows": 12892,
+    "commit_time_identical": true,
+    "max_dev_m": {
+     "median": 0.08028727828336935,
+     "p90": 0.2419506678351615,
+     "p99": 4.0557625052596515,
+     "max": 66.33801862585588
+    },
+    "endpoint_dev_m": {
+     "median": 0.07920299041159864,
+     "p90": 0.2410174307324841,
+     "max": 66.33801862585588
+    },
+    "windows_within_1cm": 166,
+    "windows_within_10cm": 7747,
+    "windows_over_1m": 273,
+    "worst": [
+     {
+      "uuid": "ncap-cbnao-60kph-ov75-crash",
+      "window_idx": 21,
+      "max_dev_m": 66.33801862585588
+     },
+     {
+      "uuid": "ncap-cmcscp-20kph-t40-near-nocrash",
+      "window_idx": 8,
+      "max_dev_m": 30.566255070953396
+     },
+     {
+      "uuid": "ncap-cmcscp-20kph-t20-near-crash",
+      "window_idx": 8,
+      "max_dev_m": 29.28917974899583
+     },
+     {
+      "uuid": "ncap-cmcscp-20kph-t60-near-crash",
+      "window_idx": 8,
+      "max_dev_m": 28.97001321863099
+     },
+     {
+      "uuid": "ncap-ccrm-130kph-ov100-t70-crash",
+      "window_idx": 27,
+      "max_dev_m": 28.279138307181853
+     },
+     {
+      "uuid": "ncap-cccscp-20kph-t20-far-nocrash",
+      "window_idx": 9,
+      "max_dev_m": 25.028327230302843
+     },
+     {
+      "uuid": "ncap-cbfa-20kph-ov50-crash",
+      "window_idx": 18,
+      "max_dev_m": 24.027990141246903
+     },
+     {
+      "uuid": "ncap-cmcscp-20kph-t60-far-nocrash",
+      "window_idx": 7,
+      "max_dev_m": 23.90897181602302
+     },
+     {
+      "uuid": "ncap-cpnco-10kph-ov50-night-crash",
+      "window_idx": 8,
+      "max_dev_m": 23.672428297068237
+     },
+     {
+      "uuid": "ncap-cmcscp-20kph-t40-near-nocrash",
+      "window_idx": 4,
+      "max_dev_m": 23.482708410397613
+     }
+    ]
+   },
+   "candidate_swaps": {
+    "cut_m": 1.0,
+    "swapped_windows": 273,
+    "swapped_share": 0.02117592305305616,
+    "margin_swapped": {
+     "median": 0.004047900438308716,
+     "p90": 0.032527371495962146,
+     "max": 2.5173066556453705
+    },
+    "margin_others": {
+     "median": 0.08756142854690552,
+     "p10": 0.017787671089172365
+    },
+    "swapped_with_margin_under_0.1": 0.9487179487179487,
+    "swapped_with_margin_under_0.3": 0.9853479853479854,
+    "same_candidate_dev_m": {
+     "median": 0.07844301755043807,
+     "p99": 0.5081609469148942,
+     "max": 0.9781668691698813
+    }
+   },
+   "verdicts": {
+    "pairs": 356,
+    "changed": {
+     "crash_twin_avoided": 3,
+     "nocrash_twin_intervened": 1,
+     "paired_pass": 4,
+     "cell_band": 3
+    },
+    "changed_pairs": [
+     {
+      "pair": "ncap-cccscp-30kph-t40-near",
+      "column": "crash_twin_avoided",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-ccrm-80kph-ov0-t20",
+      "column": "crash_twin_avoided",
+      "new": false,
+      "shipped": true
+     },
+     {
+      "pair": "ncap-cpna-10kph-ov50-night",
+      "column": "crash_twin_avoided",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-cmcscp-20kph-t40-near",
+      "column": "nocrash_twin_intervened",
+      "new": false,
+      "shipped": true
+     },
+     {
+      "pair": "ncap-cccscp-30kph-t40-near",
+      "column": "paired_pass",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-ccrm-80kph-ov0-t20",
+      "column": "paired_pass",
+      "new": false,
+      "shipped": true
+     },
+     {
+      "pair": "ncap-cmcscp-20kph-t40-near",
+      "column": "paired_pass",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-cpna-10kph-ov50-night",
+      "column": "paired_pass",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-cccscp-30kph-t40-near",
+      "column": "cell_band",
+      "new": "Green",
+      "shipped": "Red"
+     },
+     {
+      "pair": "ncap-ccrm-80kph-ov0-t20",
+      "column": "cell_band",
+      "new": "Yellow",
+      "shipped": "Green"
+     },
+     {
+      "pair": "ncap-cpna-10kph-ov50-night",
+      "column": "cell_band",
+      "new": "Green",
+      "shipped": "Red"
+     }
+    ],
+    "cell_subscore_max_abs_dev": 1.0,
+    "reaction_margin_s_max_abs_dev": 1.0
+   },
+   "summary_changes": {
+    "band_green": {
+     "new": 207,
+     "shipped": 206
+    },
+    "band_yellow": {
+     "new": 6,
+     "shipped": 5
+    },
+    "band_red": {
+     "new": 109,
+     "shipped": 111
+    },
+    "mean_subscore": {
+     "new": 0.6257022471910112,
+     "shipped": 0.6207865168539326
+    },
+    "false_positive_pairs": {
+     "new": 30,
+     "shipped": 31
+    },
+    "false_positive_rate": {
+     "new": 0.0842696629213483,
+     "shipped": 0.0870786516853932
+    },
+    "crash_twin_avoided": {
+     "new": 207,
+     "shipped": 206
+    },
+    "nocrash_twin_intervened": {
+     "new": 30,
+     "shipped": 31
+    },
+    "paired_pass": {
+     "new": 180,
+     "shipped": 178
+    },
+    "paired_pass_rate": {
+     "new": 0.5056179775280899,
+     "shipped": 0.5
+    },
+    "reaction_margin_s_mean": {
+     "new": 2.91751269035533,
+     "shipped": 2.9145408163265305
+    },
+    "reaction_margin_ratio_vs_full_brake_mean": {
+     "new": 0.6443128719922504,
+     "shipped": 0.6426756760586093
+    }
+   }
+  },
+  "badas3_3_2_0_3cam150": {
+   "plans": {
+    "windows": 12892,
+    "commit_time_identical": true,
+    "max_dev_m": {
+     "median": 0.09022560007021754,
+     "p90": 0.29777463903430534,
+     "p99": 4.854760032448417,
+     "max": 57.55400409725973
+    },
+    "endpoint_dev_m": {
+     "median": 0.08802112948486757,
+     "p90": 0.2951441769630869,
+     "max": 57.55400409725973
+    },
+    "windows_within_1cm": 196,
+    "windows_within_10cm": 7043,
+    "windows_over_1m": 203,
+    "worst": [
+     {
+      "uuid": "ncap-cccscp-60kph-t50-near-crash",
+      "window_idx": 15,
+      "max_dev_m": 57.55400409725973
+     },
+     {
+      "uuid": "ncap-cccscp-60kph-t60-far-crash",
+      "window_idx": 19,
+      "max_dev_m": 57.253999799502466
+     },
+     {
+      "uuid": "ncap-cbnao-40kph-ov50-crash",
+      "window_idx": 17,
+      "max_dev_m": 56.964597325509196
+     },
+     {
+      "uuid": "ncap-cmcscp-50kph-t20-far-crash",
+      "window_idx": 17,
+      "max_dev_m": 54.8167388320733
+     },
+     {
+      "uuid": "ncap-cmcscp-50kph-t30-near-crash",
+      "window_idx": 12,
+      "max_dev_m": 51.14225137092455
+     },
+     {
+      "uuid": "ncap-cmcscp-50kph-t30-near-nocrash",
+      "window_idx": 13,
+      "max_dev_m": 51.14096101888649
+     },
+     {
+      "uuid": "ncap-cccscp-40kph-t20-near-nocrash",
+      "window_idx": 13,
+      "max_dev_m": 50.90574342573506
+     },
+     {
+      "uuid": "ncap-cccscp-40kph-t60-near-crash",
+      "window_idx": 13,
+      "max_dev_m": 45.88960883312615
+     },
+     {
+      "uuid": "ncap-cbfa-40kph-ov25-crash",
+      "window_idx": 18,
+      "max_dev_m": 45.60118778860038
+     },
+     {
+      "uuid": "ncap-cccscp-40kph-t40-near-crash",
+      "window_idx": 11,
+      "max_dev_m": 43.40079931362344
+     }
+    ]
+   },
+   "candidate_swaps": {
+    "cut_m": 1.0,
+    "swapped_windows": 203,
+    "swapped_share": 0.015746199193298168,
+    "margin_swapped": {
+     "median": 0.010961413383483887,
+     "p90": 0.171903778612614,
+     "max": 1.3691476583480835
+    },
+    "margin_others": {
+     "median": 0.14082138240337372,
+     "p10": 0.03330389559268952
+    },
+    "swapped_with_margin_under_0.1": 0.8669950738916257,
+    "swapped_with_margin_under_0.3": 0.9507389162561576,
+    "same_candidate_dev_m": {
+     "median": 0.08852110194966883,
+     "p99": 0.6040399604083437,
+     "max": 0.9974600827357054
+    }
+   },
+   "verdicts": {
+    "pairs": 356,
+    "changed": {
+     "crash_twin_avoided": 0,
+     "nocrash_twin_intervened": 1,
+     "paired_pass": 0,
+     "cell_band": 1
+    },
+    "changed_pairs": [
+     {
+      "pair": "ncap-ccrm-100kph-ov75-t40",
+      "column": "nocrash_twin_intervened",
+      "new": true,
+      "shipped": false
+     },
+     {
+      "pair": "ncap-ccrm-100kph-ov25-t40",
+      "column": "cell_band",
+      "new": "Red",
+      "shipped": "Brown"
+     }
+    ],
+    "cell_subscore_max_abs_dev": 0.25,
+    "reaction_margin_s_max_abs_dev": 3.75
+   },
+   "summary_changes": {
+    "band_brown": {
+     "new": 21,
+     "shipped": 22
+    },
+    "band_red": {
+     "new": 48,
+     "shipped": 47
+    },
+    "mean_subscore": {
+     "new": 0.8117977528089888,
+     "shipped": 0.8125
+    },
+    "false_positive_pairs": {
+     "new": 72,
+     "shipped": 71
+    },
+    "false_positive_rate": {
+     "new": 0.2022471910112359,
+     "shipped": 0.199438202247191
+    },
+    "nocrash_twin_intervened": {
+     "new": 72,
+     "shipped": 71
+    },
+    "scenery_contacts": {
+     "new": 32,
+     "shipped": 40
+    },
+    "reaction_margin_s_mean": {
+     "new": 3.4425925925925926,
+     "shipped": 3.436111111111111
+    },
+    "reaction_margin_ratio_vs_full_brake_mean": {
+     "new": 0.7183772678554098,
+     "shipped": 0.7166438691493864
+    }
+   }
+  }
+ },
+ "fixed_commit": {
+  "lc-0.5": {
+   "badas3_3_2_0": {
+    "norm": {
+     "new": 0.3517026135934333,
+     "shipped": 0.3507581481608682,
+     "delta": 0.0009444654325651003
+    },
+    "fp": {
+     "new": 0.0,
+     "shipped": 0.0,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 130.0,
+     "shipped": 129.0,
+     "delta": 1.0
+    },
+    "green": {
+     "new": 130.0,
+     "shipped": 129.0,
+     "delta": 1.0
+    },
+    "inframe": {
+     "new": 0.4851324350765312,
+     "shipped": 0.4837089585845985,
+     "delta": 0.0014234764919326959
+    }
+   },
+   "badas3_3_2_0_3cam150": {
+    "norm": {
+     "new": 0.3979092969742761,
+     "shipped": 0.4028394065322663,
+     "delta": -0.00493010955799017
+    },
+    "fp": {
+     "new": 0.0252808988764044,
+     "shipped": 0.0252808988764044,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 141.0,
+     "shipped": 142.0,
+     "delta": -1.0
+    },
+    "green": {
+     "new": 148.0,
+     "shipped": 149.0,
+     "delta": -1.0
+    },
+    "inframe": {
+     "new": 0.4777355335966333,
+     "shipped": 0.4728672439942233,
+     "delta": 0.004868289602409981
+    }
+   }
+  },
+  "lc-0.25": {
+   "badas3_3_2_0": {
+    "norm": {
+     "new": 0.3143953704021706,
+     "shipped": 0.3151269018099392,
+     "delta": -0.0007315314077686041
+    },
+    "fp": {
+     "new": 0.0,
+     "shipped": 0.0,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 112.0,
+     "shipped": 111.0,
+     "delta": 1.0
+    },
+    "green": {
+     "new": 112.0,
+     "shipped": 111.0,
+     "delta": 1.0
+    },
+    "inframe": {
+     "new": 0.451280870028832,
+     "shipped": 0.4481129877995125,
+     "delta": 0.0031678822293195186
+    }
+   },
+   "badas3_3_2_0_3cam150": {
+    "norm": {
+     "new": 0.421708108665041,
+     "shipped": 0.4233257203695435,
+     "delta": -0.0016176117045025307
+    },
+    "fp": {
+     "new": 0.0252808988764044,
+     "shipped": 0.0252808988764044,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 127.0,
+     "shipped": 127.0,
+     "delta": 0.0
+    },
+    "green": {
+     "new": 135.0,
+     "shipped": 135.0,
+     "delta": 0.0
+    },
+    "inframe": {
+     "new": 0.5259033899445621,
+     "shipped": 0.5221919985092318,
+     "delta": 0.00371139143533028
+    }
+   }
+  },
+  "lc-0": {
+   "badas3_3_2_0": {
+    "norm": {
+     "new": 0.20785280076931,
+     "shipped": 0.2103874025483395,
+     "delta": -0.002534601779029505
+    },
+    "fp": {
+     "new": 0.0,
+     "shipped": 0.0,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 50.0,
+     "shipped": 52.0,
+     "delta": -2.0
+    },
+    "green": {
+     "new": 50.0,
+     "shipped": 52.0,
+     "delta": -2.0
+    },
+    "inframe": {
+     "new": 0.2990879397895325,
+     "shipped": 0.3029080330660648,
+     "delta": -0.003820093276532266
+    }
+   },
+   "badas3_3_2_0_3cam150": {
+    "norm": {
+     "new": 0.2650530617852114,
+     "shipped": 0.2640021293402479,
+     "delta": 0.0010509324449634594
+    },
+    "fp": {
+     "new": 0.0140449438202247,
+     "shipped": 0.0140449438202247,
+     "delta": 0.0
+    },
+    "pairs_pass": {
+     "new": 65.0,
+     "shipped": 63.0,
+     "delta": 2.0
+    },
+    "green": {
+     "new": 69.0,
+     "shipped": 67.0,
+     "delta": 2.0
+    },
+    "inframe": {
+     "new": 0.3361035048579371,
+     "shipped": 0.3345195637432773,
+     "delta": 0.0015839411146598148
+    }
+   }
+  }
+ },
+ "verdict": "13 verdict cells differ from the shipped rows (see changed_pairs)"
+}

@@ -1,0 +1,9 @@
+{
+ "source": "Nexar Collision Prediction dataset (HF nexar-ai/nexar_collision_prediction, Kaggle challenge), train/positive/00019.mp4",
+ "license": "see dataset LICENSE (Nexar); sample for the badas3 example notebooks",
+ "video": "clip.mp4: 13 s excerpt starting 10 s before the labelled event, re-encoded 640x360 (original 1280x720 30 fps)",
+ "event_time_s_in_clip": 10.0,
+ "alert_time_s_in_clip": 9.445,
+ "original_time_of_event_s": 19.896,
+ "original_time_of_alert_s": 19.341
+}

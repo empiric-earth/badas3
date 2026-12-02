@@ -1,0 +1,25 @@
+{
+ "what": "What fresh renders of the sample have shown, as rerender/README.md states it under 'What a re-render reproduces'. envelope.py reads it against a fresh rerender_check.json.",
+ "note": "Observed ranges, not bounds: the numbers the renders so far gave, not a limit. The control (control_redump_on_shipped_frames) is the one field that must repeat, because its inputs are the shipped frames: a value outside it means the dump environment, not CARLA (see #40).",
+ "source": [
+  "rerender/rerender_check.json (the committed run, 2026-09-24)",
+  "rerender/runs/gpuA-2026-09-25-cleanroom/rerender_check.json (clean-room run 2, #59)",
+  "rerender/runs/gpuA-2026-09-25-1/, -2/, -3/ rerender_check.json (three renders on GPU A, #59)",
+  "rerender/runs/l4-2026-10-12-fix29/rerender_check.json (L4, pinned Vulkan loader, #29)",
+  "not a source: rerender/runs/cleanroom-l4-2026-10-13-r2/rerender_check.json (L4, clean-room run 2 of 3.5.3, #39); its dump loaded cuDNN 9.10.2 from /usr/local/cuda-12.8/lib, not the lock's 9.1.0.70, so its control reads 88 of 90 and +0.0013, outside the control fields below, and its 150 deg row would have widened ranges for a reason that is the environment (#40)",
+  "not sources, dumped with badas-trajectory's model code rather than the HF package run.sh uses: the earlier render of 2026-09-23 (git show 14f109e:benchmarks/ncap_crash_avoidance/rerender/rerender_check.json, verdicts 77 and 83 of 90) is inside every range below; the first record of 2026-09-22 (git show 0adf127:benchmarks/ncap_crash_avoidance/rerender/rerender_check.json, dumped the same way) is outside on the 150 deg verdicts, 80 of 90"
+ ],
+ "rounding": "a value is rounded to `decimals` before it is compared, the precision the README states it at",
+ "fields": [
+  {"name": "control (3.2.0, shipped frames) verdicts agreeing of 90", "path": ["control_redump_on_shipped_frames", "verdict_agree"], "min": 89, "max": 89, "decimals": 0},
+  {"name": "control (3.2.0, shipped frames) mean move", "path": ["control_redump_on_shipped_frames", "table_mean", "delta"], "min": 0.0009, "max": 0.0009, "decimals": 4},
+  {"name": "badas3_3_2_0 verdicts agreeing of 90", "path": ["rows", "badas3_3_2_0", "verdict_agree"], "min": 74, "max": 78, "decimals": 0},
+  {"name": "badas3_3_2_0_3cam150 verdicts agreeing of 90", "path": ["rows", "badas3_3_2_0_3cam150", "verdict_agree"], "min": 81, "max": 85, "decimals": 0},
+  {"name": "badas3_3_2_0 spliced mean move", "path": ["rows", "badas3_3_2_0", "table_mean", "delta"], "min": -0.004, "max": 0.0, "decimals": 3},
+  {"name": "badas3_3_2_0_3cam150 spliced mean move", "path": ["rows", "badas3_3_2_0_3cam150", "table_mean", "delta"], "min": -0.011, "max": -0.007, "decimals": 3},
+  {"name": "75 deg pixel error median /255, shipped placement", "path": ["rigs", "dashcam 75°", "frames_same_75_placement", "dashcam_256", "mae", "p50"], "min": 1.1, "max": 1.2, "decimals": 1},
+  {"name": "75 deg PSNR median dB, shipped placement", "path": ["rigs", "dashcam 75°", "frames_same_75_placement", "dashcam_256", "psnr_db", "p50"], "min": 40, "max": 41, "decimals": 0},
+  {"name": "150 deg pixel error median /255", "path": ["rigs", "dashcam 3cam150", "frames", "dashcam_3cam150", "mae", "p50"], "min": 12, "max": 12, "decimals": 0},
+  {"name": "150 deg PSNR median dB", "path": ["rigs", "dashcam 3cam150", "frames", "dashcam_3cam150", "psnr_db", "p50"], "min": 22, "max": 22, "decimals": 0}
+ ]
+}

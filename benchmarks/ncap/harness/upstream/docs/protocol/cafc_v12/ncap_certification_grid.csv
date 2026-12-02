@@ -1,0 +1,913 @@
+family,cluster,clause,test_function,vut_speed_kph,target_type,target_speed_kph,target_decel_ms2,time_headway_s,impact_location_pct,turn_side,target_direction,lighting,range,score_standard_pts,score_extended_pts,score_robustness_pts,score_clause,param_clause,source_page,source_route
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,10,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,20,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,60,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,70,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,125%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,100%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,0%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRs,Car-to-Car Rear,3.1.1.1,FCW,80,GVT,0,,,-25%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,20,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,30,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,40,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,50,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,60,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,125%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,100%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,75%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,50%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,25%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,0%,,,,Standard,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRm,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,70,,,-25%,,,,Extended,2.4,0.3,0.3,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,30,GVT,30,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,40,GVT,40,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,50,GVT,50,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,60,GVT,60,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,70,GVT,70,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,100%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,0%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,80,GVT,80,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,100%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,0%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,90,GVT,90,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,100%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,0%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,100,GVT,100,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,100%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,0%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,110,GVT,110,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,100%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,0%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,120,GVT,120,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,125%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,100%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,0%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCRb,Car-to-Car Rear,3.1.1.1,AEB,130,GVT,130,-4.0,1.0,-25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.1,31,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,75%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,50%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,25%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,75%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,50%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhos,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,25%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,32,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,30,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,40,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,50,GVT,50,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,60,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,70,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,75%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,50%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,80,GVT,70,,,25%,,,,Standard,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,75%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,50%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,90,GVT,90,,,25%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,100%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,75%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,50%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CCFhol,Car-to-Car Front,3.1.1.2,,100,GVT,100,,,25%,,,,Extended,2.0,0.25,0.25,3.1.1,3.1.1.2,33,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,10,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,10,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,10,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,10,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,10,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,20,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,20,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,20,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,20,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,20,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,60,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,60,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,60,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,60,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,60,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,70,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,70,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,70,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,70,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,70,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,80,EMT,0,,,90%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,80,EMT,0,,,75%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,80,EMT,0,,,50%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,80,EMT,0,,,25%,,,,Standard,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRs,Car-to-Motorcyclist Rear,3.1.1.3,FCW,80,EMT,0,,,10%,,,,Extended,1.2,0.15,0.15,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,30,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,30,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,30,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,30,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,30,EMT,30,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,40,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,40,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,40,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,40,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,40,EMT,40,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,50,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,50,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,50,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,50,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,50,EMT,50,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,60,EMT,60,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,60,EMT,60,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,60,EMT,60,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,60,EMT,60,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,60,EMT,60,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,70,EMT,70,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,70,EMT,70,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,70,EMT,70,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,70,EMT,70,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,70,EMT,70,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,80,EMT,80,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,80,EMT,80,-4.0,1.0,75%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,80,EMT,80,-4.0,1.0,50%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,80,EMT,80,-4.0,1.0,25%,,,,Standard,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,80,EMT,80,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,90,EMT,90,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,90,EMT,90,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,90,EMT,90,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,90,EMT,90,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,90,EMT,90,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,100,EMT,100,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,100,EMT,100,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,100,EMT,100,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,100,EMT,100,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,100,EMT,100,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,110,EMT,110,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,110,EMT,110,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,110,EMT,110,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,110,EMT,110,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,110,EMT,110,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,120,EMT,120,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,120,EMT,120,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,120,EMT,120,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,120,EMT,120,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,120,EMT,120,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,130,EMT,130,-4.0,1.0,90%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,130,EMT,130,-4.0,1.0,75%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,130,EMT,130,-4.0,1.0,50%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,130,EMT,130,-4.0,1.0,25%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CMRb,Car-to-Motorcyclist Rear,3.1.1.3,AEB,130,EMT,130,-4.0,1.0,10%,,,,Extended,1.6,0.2,0.2,3.1.1,3.1.1.3,34,pdf-shading
+CCFtap,Turning,3.1.2.1,,10,GVT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,10,GVT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,10,GVT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,10,GVT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,15,GVT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,15,GVT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,15,GVT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,15,GVT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,20,GVT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,20,GVT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,20,GVT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,20,GVT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,25,GVT,30,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,25,GVT,45,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,25,GVT,60,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CCFtap,Turning,3.1.2.1,,25,GVT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.1,35,pdf-shading
+CMFtap,Turning,3.1.2.2,,10,EMT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,10,EMT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,10,EMT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,10,EMT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,15,EMT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,15,EMT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,15,EMT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,15,EMT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,20,EMT,30,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,20,EMT,45,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,20,EMT,60,,,,,,,Standard,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,20,EMT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,25,EMT,30,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,25,EMT,45,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,25,EMT,60,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CMFtap,Turning,3.1.2.2,,25,EMT,80,,,,,,,Extended,4.0,0.5,0.5,3.1.2,3.1.2.2,36,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,70,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,20,GVT,80,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,70,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,30,GVT,80,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,40,GVT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,40,GVT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,40,GVT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,40,GVT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,40,GVT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,50,GVT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,50,GVT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,50,GVT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,50,GVT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,50,GVT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,60,GVT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,60,GVT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,60,GVT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,60,GVT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,60,GVT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,70,GVT,20,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,70,GVT,30,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,80,GVT,20,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CCCscp,Crossing,3.1.3.1,AEB,80,GVT,30,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.1,38,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,70,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,20,EMT,80,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,70,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,30,EMT,80,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,40,EMT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,40,EMT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,40,EMT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,40,EMT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,40,EMT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,50,EMT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,50,EMT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,50,EMT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,50,EMT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,50,EMT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,60,EMT,20,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,60,EMT,30,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,60,EMT,40,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,60,EMT,50,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,60,EMT,60,,,,,,,Standard,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,70,EMT,20,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,70,EMT,30,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,80,EMT,20,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CMCscp,Crossing,3.1.3.2,AEB,80,EMT,30,,,,,,,Extended,6.0,0.75,0.75,3.1.3,3.1.3.2,41,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,25%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,50%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,25%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,50%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,25%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,50%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,25%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,50%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,10%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,25%,,,day,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,50%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAday,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,75%,,,day,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,44,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,10,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,20,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,30,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,40,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,50,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,25%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,50%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,AEB,60,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,25%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,50%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,50,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,25%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,50%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,60,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,25%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,50%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,70,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,10%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,25%,,,night,Standard,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,50%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CPLAnight,Longitudinal VRU,3.2.1.1,FCW,80,EPT,5,,,75%,,,night,Extended,1.0,0.125,0.125,3.2.1,3.2.1.1,45,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,20,EBT,15,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,20,EBT,15,,,25%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,20,EBT,15,,,50%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,20,EBT,15,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,30,EBT,15,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,30,EBT,15,,,25%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,30,EBT,15,,,50%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,30,EBT,15,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,40,EBT,15,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,40,EBT,15,,,25%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,40,EBT,15,,,50%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,40,EBT,15,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,50,EBT,15,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,50,EBT,15,,,25%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,50,EBT,15,,,50%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,50,EBT,15,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,60,EBT,15,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,60,EBT,15,,,25%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,60,EBT,15,,,50%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,AEB,60,EBT,15,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,50,EBT,20,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,50,EBT,20,,,25%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,50,EBT,20,,,50%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,50,EBT,20,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,60,EBT,20,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,60,EBT,20,,,25%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,60,EBT,20,,,50%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,60,EBT,20,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,70,EBT,20,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,70,EBT,20,,,25%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,70,EBT,20,,,50%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,70,EBT,20,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,80,EBT,20,,,10%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,80,EBT,20,,,25%,,,,Standard,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,80,EBT,20,,,50%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CBLA,Longitudinal VRU,3.2.1.2,FCW,80,EBT,20,,,75%,,,,Extended,2.0,0.25,0.25,3.2.1,3.2.1.2,47,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,10%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,25%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,50%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,90%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,15,EPT,5,,,10%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,15,EPT,5,,,25%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,15,EPT,5,,,50%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,15,EPT,5,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,15,EPT,5,,,90%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,20,EPT,5,,,10%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,20,EPT,5,,,25%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,20,EPT,5,,,50%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,20,EPT,5,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,20,EPT,5,,,90%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,25,EPT,5,,,10%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,25,EPT,5,,,25%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,25,EPT,5,,,50%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,25,EPT,5,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,25,EPT,5,,,90%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,10%,Nearside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,25%,Nearside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,50%,Nearside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,75%,Nearside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfs&ns,Turning VRU,3.2.2.1,,10,EPT,5,,,90%,Nearside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,15,EPT,5,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,15,EPT,5,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,15,EPT,5,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,15,EPT,5,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,15,EPT,5,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,20,EPT,5,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,20,EPT,5,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,20,EPT,5,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,20,EPT,5,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,20,EPT,5,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,25,EPT,5,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,25,EPT,5,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,25,EPT,5,,,50%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,25,EPT,5,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,25,EPT,5,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,10%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,25%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,50%,Nearside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,75%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CPTAfo&no,Turning VRU,3.2.2.1,,10,EPT,5,,,90%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.1,48,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,10,EBT,15,,,100%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,10,EBT,15,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,15,EBT,15,,,100%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,15,EBT,15,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,20,EBT,15,,,100%,Farside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,20,EBT,15,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,25,EBT,15,,,100%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,25,EBT,15,,,75%,Farside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,10,EBT,15,,,75%,Nearside,Same,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfs&ns,Turning VRU,3.2.2.2,,10,EBT,15,,,0%,Nearside,Same,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,15,EBT,15,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,15,EBT,15,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,15,EBT,15,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,15,EBT,15,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,15,EBT,15,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,20,EBT,15,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,20,EBT,15,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,20,EBT,15,,,50%,Farside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,20,EBT,15,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,20,EBT,15,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,25,EBT,15,,,10%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,25,EBT,15,,,25%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,25,EBT,15,,,50%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,25,EBT,15,,,75%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,25,EBT,15,,,90%,Farside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,25%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,50%,Nearside,Opposite,,Standard,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CBTAfo&no,Turning VRU,3.2.2.2,,10,EBT,15,,,75%,Nearside,Opposite,,Extended,1.0,0.125,0.125,3.2.2,3.2.2.2,53,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,10,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,10,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,10,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,10,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,10,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,20,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,20,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,20,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,20,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,20,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,30,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,30,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,30,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,30,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,30,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,40,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,40,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,40,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,40,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,40,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,50,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,50,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,50,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,50,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,50,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,60,EPT,5,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,60,EPT,5,,,25%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,60,EPT,5,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,60,EPT,5,,,75%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAday,Crossing VRU,3.2.3.1,,60,EPT,5,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,10,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,10,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,10,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,10,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,10,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,20,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,20,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,20,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,20,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,20,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,30,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,30,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,30,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,30,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,30,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,40,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,40,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,40,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,40,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,40,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,50,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,50,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,50,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,50,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,50,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,60,EPT,5,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,60,EPT,5,,,25%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,60,EPT,5,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,60,EPT,5,,,75%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPNAnight,Crossing VRU,3.2.3.1,,60,EPT,5,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,54,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,10,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,10,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,10,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,10,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,10,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,20,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,20,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,20,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,20,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,20,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,30,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,30,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,30,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,30,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,30,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,40,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,40,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,40,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,40,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,40,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,50,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,50,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,50,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,50,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,50,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,60,EPT,8,,,10%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,60,EPT,8,,,25%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,60,EPT,8,,,50%,,,day,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,60,EPT,8,,,75%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAday,Crossing VRU,3.2.3.1,,60,EPT,8,,,90%,,,day,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,10,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,10,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,10,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,10,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,10,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,20,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,20,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,20,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,20,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,20,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,30,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,30,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,30,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,30,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,30,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,40,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,40,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,40,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,40,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,40,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,50,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,50,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,50,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,50,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,50,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,60,EPT,8,,,10%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,60,EPT,8,,,25%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,60,EPT,8,,,50%,,,night,Standard,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,60,EPT,8,,,75%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPFAnight,Crossing VRU,3.2.3.1,,60,EPT,8,,,90%,,,night,Extended,0.5,0.0625,0.125,3.2.3,3.2.3.1,55,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,10,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,10,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,10,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,20,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,20,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,20,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,30,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,30,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,30,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,40,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,40,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,40,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,50,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,50,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,50,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,60,EPTc,5,,,25%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,60,EPTc,5,,,50%,,,day,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOday,Crossing VRU,3.2.3.1,,60,EPTc,5,,,75%,,,day,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,10,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,10,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,10,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,20,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,20,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,20,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,30,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,30,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,30,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,40,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,40,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,40,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,50,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,50,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,50,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,60,EPTc,5,,,25%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,60,EPTc,5,,,50%,,,night,Standard,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CPNCOnight,Crossing VRU,3.2.3.1,,60,EPTc,5,,,75%,,,night,Extended,1.0,0.125,0.25,3.2.3,3.2.3.1,56,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,10,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,10,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,10,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,10,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,10,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,20,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,20,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,20,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,20,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,20,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,30,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,30,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,30,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,30,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,30,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,40,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,40,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,40,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,40,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,40,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,50,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,50,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,50,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,50,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,50,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,60,EBT,15,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,60,EBT,15,,,25%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,60,EBT,15,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,60,EBT,15,,,75%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNA,Crossing VRU,3.2.3.2,,60,EBT,15,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,58,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,10,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,10,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,10,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,10,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,10,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,20,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,20,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,20,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,20,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,20,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,30,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,30,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,30,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,30,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,30,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,40,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,40,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,40,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,40,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,40,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,50,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,50,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,50,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,50,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,50,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,60,EBT,10,,,10%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,60,EBT,10,,,25%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,60,EBT,10,,,50%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,60,EBT,10,,,75%,,,,Standard,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBNAO,Crossing VRU,3.2.3.2,,60,EBT,10,,,90%,,,,Extended,2.0,0.25,0.25,3.2.3,3.2.3.2,59,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,10,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,10,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,10,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,10,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,10,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,20,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,20,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,20,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,20,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,20,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,30,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,30,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,30,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,30,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,30,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,40,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,40,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,40,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,40,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,40,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,50,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,50,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,50,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,50,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,50,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,60,EBT,20,,,10%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,60,EBT,20,,,25%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,60,EBT,20,,,50%,,,,Standard,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,60,EBT,20,,,75%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading
+CBFA,Crossing VRU,3.2.3.2,,60,EBT,20,,,90%,,,,Extended,1.0,0.125,0.125,3.2.3,3.2.3.2,60,pdf-shading

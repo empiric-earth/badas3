@@ -1,0 +1,29 @@
+# The level-1 re-score environment for the future_trajectory arm: everything
+# scripts/hf/fetch.py and the shipped metric code (harness/bench_argmax/bench.py:
+# compute_metrics, load_manifest, extract_gt_xy) import. CPython 3.10.19 from
+# python.json "rescore", Linux x86_64, captured 2026-10-05 with `pip freeze` from a clean
+# install of the four direct requirements below; a second venv installed from
+# this file froze identically and `pip check` passed.
+#
+# Direct: numpy, pyarrow (bench.py), huggingface_hub and hf-xet (fetch.py, HF
+# downloads). numpy, pyarrow, huggingface_hub and hf-xet are the versions in the
+# environments that produced the rows (HF env/local_badas.txt, env/mn5_badas.txt);
+# the rest is what pip resolved for them. No torch: re-scoring never loads a model.
+#
+#   <python.json "rescore" interpreter> -m venv venv && venv/bin/pip install -r rescore-venv.lock
+#
+certifi==2026.7.22
+charset-normalizer==3.5.2
+filelock==4.0.12
+fsspec==2026.9.0
+hf-xet==1.4.2
+huggingface_hub==0.36.2
+idna==3.20
+numpy==2.2.6
+packaging==26.3
+pyarrow==24.0.0
+PyYAML==6.0.3
+requests==2.34.2
+tqdm==4.70.1
+typing_extensions==4.16.0
+urllib3==2.8.0

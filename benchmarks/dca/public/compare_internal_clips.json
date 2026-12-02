@@ -1,0 +1,116 @@
+{
+ "badas3 3.2.0": {
+  "passes_new": 56,
+  "passes_shipped": 54,
+  "verdicts_changed": 9,
+  "flipped": [
+   {
+    "uuid": "0cda406253667586ae058846bd224091",
+    "shipped": "flagged",
+    "new": "crash"
+   },
+   {
+    "uuid": "1dbca77842b53ac59ada11b3a3dc8e5a",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "378c70f9225df82dea1ba774419d3115",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "8200332d93787a4b213ef4f4aea19742",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "baf6735f67608222734b6a7f6e8b1372",
+    "shipped": "pass",
+    "new": "crash"
+   },
+   {
+    "uuid": "e560eac8151a58c2c3e835441f167f2b",
+    "shipped": "pass",
+    "new": "flagged"
+   },
+   {
+    "uuid": "e7b9e513e803065fd6f133fe8f346de6",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "f6b1ed1070e7ad9a399a68ebd3de1635",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "incident-0-7677aa98-0e05-485c-a570-2994e0fac7f7",
+    "shipped": "pass",
+    "new": "crash"
+   }
+  ],
+  "picks_changed": 17,
+  "plan_max_abs_m": {
+   "median": 1.601799726486206,
+   "max": 42.91252517700195
+  }
+ },
+ "exp002": {
+  "passes_new": 32,
+  "passes_shipped": 32,
+  "verdicts_changed": 9,
+  "flipped": [
+   {
+    "uuid": "0cda406253667586ae058846bd224091",
+    "shipped": "flagged",
+    "new": "crash"
+   },
+   {
+    "uuid": "1dbca77842b53ac59ada11b3a3dc8e5a",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "2e896df77f79a6f2b2c4db5cbe116a8f",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "39b45795146f45c53e6336230b07ac9e",
+    "shipped": "pass",
+    "new": "crash"
+   },
+   {
+    "uuid": "581d7045003af1966458bde058fa5fe8",
+    "shipped": "crash",
+    "new": "pass"
+   },
+   {
+    "uuid": "67ab584a3d2d11aae026a965ec3cd160",
+    "shipped": "pass",
+    "new": "crash"
+   },
+   {
+    "uuid": "8aafcd9188f760eb22e3558721047f0b",
+    "shipped": "pass",
+    "new": "crash"
+   },
+   {
+    "uuid": "e560eac8151a58c2c3e835441f167f2b",
+    "shipped": "pass",
+    "new": "flagged"
+   },
+   {
+    "uuid": "f6b1ed1070e7ad9a399a68ebd3de1635",
+    "shipped": "crash",
+    "new": "pass"
+   }
+  ],
+  "picks_changed": 27,
+  "plan_max_abs_m": {
+   "median": 1.550856590270996,
+   "max": 23.562040328979492
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "source": {
+  "hf_repo": "nexar-ai/badas3-bench-dca",
+  "hf_tag": "v1.4-cvpr",
+  "hf_dataset_commit": "854618f53823fd7a26562e19a40fd7b8f4146954",
+  "golden_sha256": "7e2965e7fc5e2b9805c2bf52bedb36e467a400a77abb1720da1e5f649d1019a1"
+ },
+ "set": "DCA-Bench 100",
+ "models": {
+  "Full brake, 6 m/s^2": {
+   "passes": 98.0,
+   "clips": 100.0,
+   "incident_pass_drivable": 98.0,
+   "twin_fp_rate": 93.2584,
+   "pair_pass": 6.7416
+  },
+  "BADAS-3.0 + K-way video, camera v0": {
+   "passes": 56.0,
+   "clips": 100.0,
+   "passes_internal_clips": 54.0,
+   "incident_pass_drivable": 46.0,
+   "twin_fp_rate": 13.4831,
+   "pair_pass": 39.3258
+  },
+  "Recorded human driver": {
+   "passes": 45.0,
+   "clips": 100.0,
+   "incident_pass_drivable": 45.0,
+   "twin_fp_rate": 0.0,
+   "pair_pass": 44.9438
+  },
+  "BADAS-3.0 video, camera v0": {
+   "passes": 32.0,
+   "clips": 100.0,
+   "passes_internal_clips": 32.0,
+   "incident_pass_drivable": 25.0,
+   "twin_fp_rate": 13.4831,
+   "pair_pass": 20.2247
+  },
+  "Alpamayo R1 10B": {
+   "passes": 19.5,
+   "clips": 100.0,
+   "passes_internal_clips": 20.0,
+   "passes_min": 15.0,
+   "passes_max": 23.0,
+   "incident_pass_drivable": 19.5,
+   "twin_fp_rate": 9.7378,
+   "pair_pass": 18.1648
+  },
+  "A2S 34B": {
+   "passes": 19.5,
+   "clips": 100.0,
+   "passes_internal_clips": 19.5,
+   "passes_min": 15.0,
+   "passes_max": 23.0,
+   "incident_pass_drivable": 19.5,
+   "twin_fp_rate": 13.1086,
+   "pair_pass": 14.2322
+  },
+  "Qwen-Drive rl": {
+   "passes": 14.0,
+   "clips": 100.0,
+   "passes_internal_clips": 12.0,
+   "incident_pass_drivable": 14.0,
+   "twin_fp_rate": 73.0337,
+   "pair_pass": 6.7416
+  },
+  "Qwen-Drive sft": {
+   "passes": 11.0,
+   "clips": 100.0,
+   "passes_internal_clips": 12.0,
+   "incident_pass_drivable": 11.0,
+   "twin_fp_rate": 24.7191,
+   "pair_pass": 7.8652
+  },
+  "SimWAM sft": {
+   "passes": 10.0,
+   "clips": 100.0,
+   "passes_internal_clips": 12.0,
+   "incident_pass_drivable": 4.0,
+   "twin_fp_rate": 85.3933,
+   "pair_pass": 1.1236
+  },
+  "Alpamayo 1.5": {
+   "passes": 12.6667,
+   "clips": 100.0,
+   "passes_internal_clips": 11.33,
+   "passes_min": 10.0,
+   "passes_max": 16.0,
+   "incident_pass_drivable": 12.6667,
+   "twin_fp_rate": 18.1648,
+   "pair_pass": 9.9251
+  },
+  "SimWAM rl": {
+   "passes": 9.0,
+   "clips": 100.0,
+   "passes_internal_clips": 11.0,
+   "incident_pass_drivable": 4.0,
+   "twin_fp_rate": 92.1348,
+   "pair_pass": 0.0
+  }
+ },
+ "public_path": {
+  "record": "benchmarks/dca/public/",
+  "ids": {
+   "dca.kaggle.tsv": "30191f0309da7586b538522919112b9c174afe57c65ce8f0a29fa1bbfa504d7c",
+   "dca.frames.sha256": "5ee75d26de8145b8835efc19732c2409ee978ff4316fee8251c74b71d0aae9cb"
+  },
+  "weights_revision": "3.10.0"
+ },
+ "twins": {
+  "record": "benchmarks/dca/twins/",
+  "summary_sha256": "a53b824df4a141e1f9d161dd3aff8f9996b04b0611e25a898bb51444d53cc68a",
+  "n_incidents": 100,
+  "n_twins": 89,
+  "prefix": "twins_2026-11-18"
+ }
+}

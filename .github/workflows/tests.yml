@@ -1,0 +1,31 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: |
+          # the overlay golden frames are RAQM renders; Pillow's RAQM layout needs the system libfribidi
+          ldconfig -p | grep -q libfribidi.so.0 || (sudo apt-get update && sudo apt-get install -y --no-install-recommends libfribidi0)
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          # the golden frames are keyed on the exact OpenCV version (manifest.json), so CI pins the one they were made with; bump both together
+          pip install -e ".[all]" "opencv-python-headless==5.1.0.95"
+      - name: Test
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+        run: python -m pytest tests -q

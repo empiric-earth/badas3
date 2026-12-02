@@ -1,0 +1,2930 @@
+{
+ "what": "#16: a fresh CARLA render of the sampled pairs on both dashcam rigs, with the pinned renderer, against the shipped frame stores in pixels and, dumped for 3.2.0 through the HF package, in fixed-commit score",
+ "self_test": false,
+ "repo_commit": "1a792395dc0e379ea21fcaa330e5d5b4985de39f",
+ "sample": {
+  "seed": 16,
+  "per_family": 2,
+  "n_pairs": 30,
+  "n_junction": 4,
+  "file": "rerender/sample.json"
+ },
+ "rigs": {
+  "dashcam 75°": {
+   "fresh_store": "framestore",
+   "shipped_store": "framestore",
+   "spawn": {
+    "n": 60,
+    "n_moved": 39,
+    "moved": {
+     "ncap-cbla-40kph-ov50-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-40kph-ov50-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-50kph-ov50-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-50kph-ov50-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-40kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-40kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-70kph-ov25-crash": {
+      "fresh": [
+       412.21636962890625,
+       -34.7785530090332,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-70kph-ov25-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-130kph-ov0-t70-crash": {
+      "fresh": [
+       83.72017669677734,
+       16.922794342041016,
+       11.402957916259766
+      ],
+      "shipped": [
+       -365.8655700683594,
+       33.573753356933594,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-70kph-ov0-t20-crash": {
+      "fresh": [
+       412.21636962890625,
+       -34.7785530090332,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-70kph-ov0-t20-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -365.8655700683594,
+       33.573753356933594,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-10kph-ov0-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-10kph-ov0-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-20kph-ov25-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-20kph-ov25-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-40kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-40kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-60kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-60kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov25-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov25-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov75-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov75-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-10kph-ov50-night-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-10kph-ov50-night-nocrash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-30kph-ov50-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-30kph-ov50-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-20kph-ov50-sunny-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-20kph-ov50-sunny-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-50kph-ov50-sunny-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-50kph-ov50-sunny-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-10kph-ov25-sunny-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-10kph-ov25-sunny-nocrash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-30kph-ov75-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-30kph-ov75-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-20kph-ov50-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-20kph-ov50-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-50kph-ov50-sunny-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-50kph-ov50-sunny-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     }
+    },
+    "record_frame_dirs": {
+     "fresh": [
+      "dashcam"
+     ],
+     "shipped": [
+      "dashcam"
+     ]
+    }
+   },
+   "frames": {
+    "dashcam_256": {
+     "n_windows": 60,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 3536,
+     "n_identical": 0,
+     "mae": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 0.500701904296875,
+      "p50": 22.865132649739586,
+      "p90": 29.719965616861977,
+      "p99": 34.471465555826825,
+      "max": 39.47303771972656,
+      "mean": 15.718497644542389
+     },
+     "psnr_db": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 12.708449945231266,
+      "p50": 16.20159385987664,
+      "p90": 43.81465178885858,
+      "p99": 45.793744187718026,
+      "max": 47.21790749680718,
+      "mean": 25.730256289451937
+     },
+     "max_abs": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 14.0,
+      "p50": 206.0,
+      "p90": 227.0,
+      "p99": 242.0,
+      "max": 255.0,
+      "mean": 149.55175339366517
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 1.380645751953125,
+      "ncap-cbfa-30kph-ov50-nocrash": 1.3455301920572917,
+      "ncap-cbfa-40kph-ov50-crash": 1.3904673258463542,
+      "ncap-cbfa-40kph-ov50-nocrash": 1.4269154866536458,
+      "ncap-cbla-40kph-ov50-crash": 32.73741658528646,
+      "ncap-cbla-40kph-ov50-nocrash": 32.69176737467448,
+      "ncap-cbla-50kph-ov50-crash": 33.99836222330729,
+      "ncap-cbla-50kph-ov50-nocrash": 32.86344909667969,
+      "ncap-cbna-20kph-ov75-crash": 2.257354736328125,
+      "ncap-cbna-20kph-ov75-nocrash": 1.8708699544270833,
+      "ncap-cbna-40kph-ov50-crash": 1.8396199544270833,
+      "ncap-cbna-40kph-ov50-nocrash": 1.8660024007161458,
+      "ncap-cbnao-10kph-ov50-crash": 1.2792409261067708,
+      "ncap-cbnao-10kph-ov50-nocrash": 0.941314697265625,
+      "ncap-cbnao-40kph-ov75-crash": 1.6829020182291667,
+      "ncap-cbnao-40kph-ov75-nocrash": 1.6697184244791667,
+      "ncap-cccscp-40kph-t50-far-crash": 2.0942484537760415,
+      "ncap-cccscp-40kph-t50-far-nocrash": 1.2887420654296875,
+      "ncap-cccscp-60kph-t30-far-crash": 1.7074534098307292,
+      "ncap-cccscp-60kph-t30-far-nocrash": 0.8719635009765625,
+      "ncap-ccrb-40kph-ov50-crash": 31.312789916992188,
+      "ncap-ccrb-40kph-ov50-nocrash": 29.268137613932293,
+      "ncap-ccrb-70kph-ov25-crash": 30.617467244466145,
+      "ncap-ccrb-70kph-ov25-nocrash": 33.278106689453125,
+      "ncap-ccrm-130kph-ov0-t70-crash": 39.47303771972656,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 13.162724812825521,
+      "ncap-ccrm-70kph-ov0-t20-crash": 30.24981689453125,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 34.361785888671875,
+      "ncap-ccrs-10kph-ov0-crash": 35.25273132324219,
+      "ncap-ccrs-10kph-ov0-nocrash": 29.656941731770832,
+      "ncap-ccrs-20kph-ov25-crash": 33.93705749511719,
+      "ncap-ccrs-20kph-ov25-nocrash": 28.99163818359375,
+      "ncap-cmcscp-30kph-t60-far-crash": 0.8571624755859375,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 0.814971923828125,
+      "ncap-cmcscp-30kph-t60-near-crash": 1.27447509765625,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 1.2285614013671875,
+      "ncap-cmrb-40kph-ov50-crash": 29.038487752278645,
+      "ncap-cmrb-40kph-ov50-nocrash": 29.053248087565105,
+      "ncap-cmrb-60kph-ov50-crash": 29.792190551757812,
+      "ncap-cmrb-60kph-ov50-nocrash": 28.7830810546875,
+      "ncap-cmrs-40kph-ov25-crash": 28.785069783528645,
+      "ncap-cmrs-40kph-ov25-nocrash": 28.751296997070312,
+      "ncap-cmrs-40kph-ov75-crash": 28.790242513020832,
+      "ncap-cmrs-40kph-ov75-nocrash": 28.782689412434895,
+      "ncap-cpfa-10kph-ov50-night-crash": 6.238169352213542,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 6.0929412841796875,
+      "ncap-cpfa-30kph-ov50-night-crash": 9.613759358723959,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 9.604263305664062,
+      "ncap-cpla-20kph-ov50-sunny-crash": 32.4139404296875,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 28.69249979654948,
+      "ncap-cpla-50kph-ov50-sunny-crash": 33.27557881673177,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 33.19329325358073,
+      "ncap-cpna-10kph-ov25-sunny-crash": 37.64730326334635,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 28.91710917154948,
+      "ncap-cpna-30kph-ov75-night-crash": 9.622950236002604,
+      "ncap-cpna-30kph-ov75-night-nocrash": 9.615646362304688,
+      "ncap-cpnco-20kph-ov50-night-crash": 9.846811930338541,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 9.728134155273438,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 28.799265543619793,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 28.74700419108073
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0082.jpg",
+       "mae": 39.47303771972656,
+       "psnr": 13.098214753435
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0070.jpg",
+       "mae": 38.03425598144531,
+       "psnr": 12.727073060207681
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0071.jpg",
+       "mae": 38.02032979329427,
+       "psnr": 12.737895574222165
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0072.jpg",
+       "mae": 37.86793518066406,
+       "psnr": 12.708449945231266
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0068.jpg",
+       "mae": 37.822530110677086,
+       "psnr": 12.790024977467805
+      }
+     ],
+     "problems": []
+    },
+    "dashcam": {
+     "n_windows": 20,
+     "windows_not_in_shipped_store": [
+      "ncap-cbla-40kph-ov50-crash",
+      "ncap-cbla-40kph-ov50-nocrash",
+      "ncap-cbla-50kph-ov50-crash",
+      "ncap-cbla-50kph-ov50-nocrash",
+      "ncap-ccrb-40kph-ov50-crash",
+      "ncap-ccrb-40kph-ov50-nocrash",
+      "ncap-ccrb-70kph-ov25-crash",
+      "ncap-ccrb-70kph-ov25-nocrash",
+      "ncap-ccrm-130kph-ov0-t70-crash",
+      "ncap-ccrm-130kph-ov0-t70-nocrash",
+      "ncap-ccrm-70kph-ov0-t20-crash",
+      "ncap-ccrm-70kph-ov0-t20-nocrash",
+      "ncap-ccrs-10kph-ov0-crash",
+      "ncap-ccrs-10kph-ov0-nocrash",
+      "ncap-ccrs-20kph-ov25-crash",
+      "ncap-ccrs-20kph-ov25-nocrash",
+      "ncap-cmrb-40kph-ov50-crash",
+      "ncap-cmrb-40kph-ov50-nocrash",
+      "ncap-cmrb-60kph-ov50-crash",
+      "ncap-cmrb-60kph-ov50-nocrash",
+      "ncap-cmrs-40kph-ov25-crash",
+      "ncap-cmrs-40kph-ov25-nocrash",
+      "ncap-cmrs-40kph-ov75-crash",
+      "ncap-cmrs-40kph-ov75-nocrash",
+      "ncap-cpfa-10kph-ov50-night-crash",
+      "ncap-cpfa-10kph-ov50-night-nocrash",
+      "ncap-cpfa-30kph-ov50-night-crash",
+      "ncap-cpfa-30kph-ov50-night-nocrash",
+      "ncap-cpla-20kph-ov50-sunny-crash",
+      "ncap-cpla-20kph-ov50-sunny-nocrash",
+      "ncap-cpla-50kph-ov50-sunny-crash",
+      "ncap-cpla-50kph-ov50-sunny-nocrash",
+      "ncap-cpna-10kph-ov25-sunny-crash",
+      "ncap-cpna-10kph-ov25-sunny-nocrash",
+      "ncap-cpna-30kph-ov75-night-crash",
+      "ncap-cpna-30kph-ov75-night-nocrash",
+      "ncap-cpnco-20kph-ov50-night-crash",
+      "ncap-cpnco-20kph-ov50-night-nocrash",
+      "ncap-cpnco-50kph-ov50-sunny-crash",
+      "ncap-cpnco-50kph-ov50-sunny-nocrash"
+     ],
+     "n_frames": 1260,
+     "n_identical": 0,
+     "mae": {
+      "n": 1260,
+      "n_inf": 0,
+      "min": 0.4454419045781893,
+      "p50": 1.0795330986368312,
+      "p90": 1.7253778935185187,
+      "p99": 1.9270843814300416,
+      "max": 2.5077014210390947,
+      "mean": 1.1513851143016363
+     },
+     "psnr_db": {
+      "n": 1260,
+      "n_inf": 0,
+      "min": 29.202198527423878,
+      "p50": 39.84814149753071,
+      "p90": 43.979790189741664,
+      "p99": 45.767899261608655,
+      "max": 46.71227269137244,
+      "mean": 40.10987137460825
+     },
+     "max_abs": {
+      "n": 1260,
+      "n_inf": 0,
+      "min": 57.0,
+      "p50": 100.0,
+      "p90": 148.0,
+      "p99": 177.82000000000016,
+      "max": 209.0,
+      "mean": 107.67142857142858
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 1.8641039737654321,
+      "ncap-cbfa-30kph-ov50-nocrash": 1.8631037808641975,
+      "ncap-cbfa-40kph-ov50-crash": 1.9300028935185185,
+      "ncap-cbfa-40kph-ov50-nocrash": 1.977341981738683,
+      "ncap-cbna-20kph-ov75-crash": 2.358394257973251,
+      "ncap-cbna-20kph-ov75-nocrash": 2.386642071759259,
+      "ncap-cbna-40kph-ov50-crash": 2.412629565329218,
+      "ncap-cbna-40kph-ov50-nocrash": 2.4212987075617285,
+      "ncap-cbnao-10kph-ov50-crash": 1.5538245884773663,
+      "ncap-cbnao-10kph-ov50-nocrash": 1.0634349279835391,
+      "ncap-cbnao-40kph-ov75-crash": 2.229237718621399,
+      "ncap-cbnao-40kph-ov75-nocrash": 2.2267756558641976,
+      "ncap-cccscp-40kph-t50-far-crash": 2.5077014210390947,
+      "ncap-cccscp-40kph-t50-far-nocrash": 1.2309556648662552,
+      "ncap-cccscp-60kph-t30-far-crash": 1.6423144933127571,
+      "ncap-cccscp-60kph-t30-far-nocrash": 1.2508894354423867,
+      "ncap-cmcscp-30kph-t60-far-crash": 0.9850821437757201,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 0.9495931391460906,
+      "ncap-cmcscp-30kph-t60-near-crash": 1.3026302083333334,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 1.2683868634259259
+     },
+     "worst": [
+      {
+       "uuid": "ncap-cccscp-40kph-t50-far-crash",
+       "frame": "f_0000.jpg",
+       "mae": 2.5077014210390947,
+       "psnr": 34.500992408227695
+      },
+      {
+       "uuid": "ncap-cbna-40kph-ov50-nocrash",
+       "frame": "f_0000.jpg",
+       "mae": 2.4212987075617285,
+       "psnr": 33.03909912765534
+      },
+      {
+       "uuid": "ncap-cbna-40kph-ov50-crash",
+       "frame": "f_0000.jpg",
+       "mae": 2.412629565329218,
+       "psnr": 32.84063521054801
+      },
+      {
+       "uuid": "ncap-cbna-20kph-ov75-nocrash",
+       "frame": "f_0000.jpg",
+       "mae": 2.386642071759259,
+       "psnr": 33.1487400094369
+      },
+      {
+       "uuid": "ncap-cbna-20kph-ov75-crash",
+       "frame": "f_0065.jpg",
+       "mae": 2.358394257973251,
+       "psnr": 32.27629345487959
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_same_75_placement": {
+    "dashcam_256": {
+     "n_windows": 21,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 1344,
+     "n_identical": 0,
+     "mae": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 0.500701904296875,
+      "p50": 1.1810201009114583,
+      "p90": 1.7492813110351564,
+      "p99": 10.58160441080729,
+      "max": 13.162724812825521,
+      "mean": 1.7092556461455333
+     },
+     "psnr_db": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 20.867074513362027,
+      "p50": 40.216241279715085,
+      "p90": 44.82990728454329,
+      "p99": 46.28474526909882,
+      "max": 47.21790749680718,
+      "mean": 40.311909136465566
+     },
+     "max_abs": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 14.0,
+      "p50": 30.0,
+      "p90": 84.0,
+      "p99": 152.0,
+      "max": 165.0,
+      "mean": 42.28720238095238
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 1.380645751953125,
+      "ncap-cbfa-30kph-ov50-nocrash": 1.3455301920572917,
+      "ncap-cbfa-40kph-ov50-crash": 1.3904673258463542,
+      "ncap-cbfa-40kph-ov50-nocrash": 1.4269154866536458,
+      "ncap-cbna-20kph-ov75-crash": 2.257354736328125,
+      "ncap-cbna-20kph-ov75-nocrash": 1.8708699544270833,
+      "ncap-cbna-40kph-ov50-crash": 1.8396199544270833,
+      "ncap-cbna-40kph-ov50-nocrash": 1.8660024007161458,
+      "ncap-cbnao-10kph-ov50-crash": 1.2792409261067708,
+      "ncap-cbnao-10kph-ov50-nocrash": 0.941314697265625,
+      "ncap-cbnao-40kph-ov75-crash": 1.6829020182291667,
+      "ncap-cbnao-40kph-ov75-nocrash": 1.6697184244791667,
+      "ncap-cccscp-40kph-t50-far-crash": 2.0942484537760415,
+      "ncap-cccscp-40kph-t50-far-nocrash": 1.2887420654296875,
+      "ncap-cccscp-60kph-t30-far-crash": 1.7074534098307292,
+      "ncap-cccscp-60kph-t30-far-nocrash": 0.8719635009765625,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 13.162724812825521,
+      "ncap-cmcscp-30kph-t60-far-crash": 0.8571624755859375,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 0.814971923828125,
+      "ncap-cmcscp-30kph-t60-near-crash": 1.27447509765625,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 1.2285614013671875
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-nocrash",
+       "frame": "f_0001.jpg",
+       "mae": 13.162724812825521,
+       "psnr": 20.867074513362027
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-nocrash",
+       "frame": "f_0056.jpg",
+       "mae": 12.29034423828125,
+       "psnr": 21.363834029740694
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-nocrash",
+       "frame": "f_0062.jpg",
+       "mae": 12.044286092122396,
+       "psnr": 21.52241945584274
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-nocrash",
+       "frame": "f_0057.jpg",
+       "mae": 12.016474405924479,
+       "psnr": 21.517636503984782
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-nocrash",
+       "frame": "f_0063.jpg",
+       "mae": 11.849461873372396,
+       "psnr": 21.465728300388317
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_moved_75_placement": {
+    "dashcam_256": {
+     "n_windows": 39,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 2192,
+     "n_identical": 0,
+     "mae": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 5.6333567301432295,
+      "p50": 26.654492696126304,
+      "p90": 30.946704101562503,
+      "p99": 35.12701665242514,
+      "max": 39.47303771972656,
+      "mean": 24.308105877136086
+     },
+     "psnr_db": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 12.708449945231266,
+      "p50": 15.64922820564499,
+      "p90": 24.888965694534622,
+      "p99": 27.230352255347363,
+      "max": 27.8870228042259,
+      "mean": 16.789680821210002
+     },
+     "max_abs": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 181.0,
+      "p50": 214.0,
+      "p90": 230.0,
+      "p99": 244.0,
+      "max": 255.0,
+      "mean": 215.319799270073
+     },
+     "per_window_mae_max": {
+      "ncap-cbla-40kph-ov50-crash": 32.73741658528646,
+      "ncap-cbla-40kph-ov50-nocrash": 32.69176737467448,
+      "ncap-cbla-50kph-ov50-crash": 33.99836222330729,
+      "ncap-cbla-50kph-ov50-nocrash": 32.86344909667969,
+      "ncap-ccrb-40kph-ov50-crash": 31.312789916992188,
+      "ncap-ccrb-40kph-ov50-nocrash": 29.268137613932293,
+      "ncap-ccrb-70kph-ov25-crash": 30.617467244466145,
+      "ncap-ccrb-70kph-ov25-nocrash": 33.278106689453125,
+      "ncap-ccrm-130kph-ov0-t70-crash": 39.47303771972656,
+      "ncap-ccrm-70kph-ov0-t20-crash": 30.24981689453125,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 34.361785888671875,
+      "ncap-ccrs-10kph-ov0-crash": 35.25273132324219,
+      "ncap-ccrs-10kph-ov0-nocrash": 29.656941731770832,
+      "ncap-ccrs-20kph-ov25-crash": 33.93705749511719,
+      "ncap-ccrs-20kph-ov25-nocrash": 28.99163818359375,
+      "ncap-cmrb-40kph-ov50-crash": 29.038487752278645,
+      "ncap-cmrb-40kph-ov50-nocrash": 29.053248087565105,
+      "ncap-cmrb-60kph-ov50-crash": 29.792190551757812,
+      "ncap-cmrb-60kph-ov50-nocrash": 28.7830810546875,
+      "ncap-cmrs-40kph-ov25-crash": 28.785069783528645,
+      "ncap-cmrs-40kph-ov25-nocrash": 28.751296997070312,
+      "ncap-cmrs-40kph-ov75-crash": 28.790242513020832,
+      "ncap-cmrs-40kph-ov75-nocrash": 28.782689412434895,
+      "ncap-cpfa-10kph-ov50-night-crash": 6.238169352213542,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 6.0929412841796875,
+      "ncap-cpfa-30kph-ov50-night-crash": 9.613759358723959,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 9.604263305664062,
+      "ncap-cpla-20kph-ov50-sunny-crash": 32.4139404296875,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 28.69249979654948,
+      "ncap-cpla-50kph-ov50-sunny-crash": 33.27557881673177,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 33.19329325358073,
+      "ncap-cpna-10kph-ov25-sunny-crash": 37.64730326334635,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 28.91710917154948,
+      "ncap-cpna-30kph-ov75-night-crash": 9.622950236002604,
+      "ncap-cpna-30kph-ov75-night-nocrash": 9.615646362304688,
+      "ncap-cpnco-20kph-ov50-night-crash": 9.846811930338541,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 9.728134155273438,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 28.799265543619793,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 28.74700419108073
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0082.jpg",
+       "mae": 39.47303771972656,
+       "psnr": 13.098214753435
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0070.jpg",
+       "mae": 38.03425598144531,
+       "psnr": 12.727073060207681
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0071.jpg",
+       "mae": 38.02032979329427,
+       "psnr": 12.737895574222165
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0072.jpg",
+       "mae": 37.86793518066406,
+       "psnr": 12.708449945231266
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0068.jpg",
+       "mae": 37.822530110677086,
+       "psnr": 12.790024977467805
+      }
+     ],
+     "problems": []
+    }
+   }
+  },
+  "dashcam 3cam150": {
+   "fresh_store": "dashcam_3cam150_framestore",
+   "shipped_store": "dashcam_3cam150_framestore",
+   "spawn": {
+    "n": 60,
+    "n_moved": 0,
+    "moved": {},
+    "record_frame_dirs": {
+     "fresh": [
+      "dashcam_3cam150"
+     ],
+     "shipped": [
+      "dashcam_cyl"
+     ]
+    }
+   },
+   "frames": {
+    "dashcam_3cam150": {
+     "n_windows": 60,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 3536,
+     "n_identical": 0,
+     "mae": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 3.430811564127604,
+      "p50": 11.892903645833332,
+      "p90": 15.114397684733072,
+      "p99": 21.61525217692057,
+      "max": 27.217427571614582,
+      "mean": 11.53273754062336
+     },
+     "psnr_db": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 13.376728103755188,
+      "p50": 22.00488058528005,
+      "p90": 24.637072069509344,
+      "p99": 32.93850566146192,
+      "max": 33.11168784545676,
+      "mean": 22.533740541757904
+     },
+     "max_abs": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 97.0,
+      "p50": 179.0,
+      "p90": 215.0,
+      "p99": 241.0,
+      "max": 248.0,
+      "mean": 181.76357466063348
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 16.605016072591145,
+      "ncap-cbfa-30kph-ov50-nocrash": 16.461313883463543,
+      "ncap-cbfa-40kph-ov50-crash": 16.613510131835938,
+      "ncap-cbfa-40kph-ov50-nocrash": 16.538609822591145,
+      "ncap-cbla-40kph-ov50-crash": 14.901519775390625,
+      "ncap-cbla-40kph-ov50-nocrash": 14.888819376627604,
+      "ncap-cbla-50kph-ov50-crash": 14.539164225260416,
+      "ncap-cbla-50kph-ov50-nocrash": 14.553761800130209,
+      "ncap-cbna-20kph-ov75-crash": 16.426406860351562,
+      "ncap-cbna-20kph-ov75-nocrash": 16.478647867838543,
+      "ncap-cbna-40kph-ov50-crash": 16.66821797688802,
+      "ncap-cbna-40kph-ov50-nocrash": 16.476211547851562,
+      "ncap-cbnao-10kph-ov50-crash": 17.43811543782552,
+      "ncap-cbnao-10kph-ov50-nocrash": 17.449437459309895,
+      "ncap-cbnao-40kph-ov75-crash": 16.503916422526043,
+      "ncap-cbnao-40kph-ov75-nocrash": 16.590591430664062,
+      "ncap-cccscp-40kph-t50-far-crash": 25.505320231119793,
+      "ncap-cccscp-40kph-t50-far-nocrash": 23.0927734375,
+      "ncap-cccscp-60kph-t30-far-crash": 24.6859130859375,
+      "ncap-cccscp-60kph-t30-far-nocrash": 22.531265258789062,
+      "ncap-ccrb-40kph-ov50-crash": 16.360544840494793,
+      "ncap-ccrb-40kph-ov50-nocrash": 15.568862915039062,
+      "ncap-ccrb-70kph-ov25-crash": 14.809066772460938,
+      "ncap-ccrb-70kph-ov25-nocrash": 14.796437581380209,
+      "ncap-ccrm-130kph-ov0-t70-crash": 14.195638020833334,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 14.040659586588541,
+      "ncap-ccrm-70kph-ov0-t20-crash": 14.587005615234375,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 13.410400390625,
+      "ncap-ccrs-10kph-ov0-crash": 15.745630900065104,
+      "ncap-ccrs-10kph-ov0-nocrash": 14.215545654296875,
+      "ncap-ccrs-20kph-ov25-crash": 13.811208089192709,
+      "ncap-ccrs-20kph-ov25-nocrash": 13.749465942382812,
+      "ncap-cmcscp-30kph-t60-far-crash": 22.177032470703125,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 21.39539082845052,
+      "ncap-cmcscp-30kph-t60-near-crash": 27.217427571614582,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 26.77807108561198,
+      "ncap-cmrb-40kph-ov50-crash": 15.379114786783854,
+      "ncap-cmrb-40kph-ov50-nocrash": 15.130101521809896,
+      "ncap-cmrb-60kph-ov50-crash": 14.761835734049479,
+      "ncap-cmrb-60kph-ov50-nocrash": 14.741439819335938,
+      "ncap-cmrs-40kph-ov25-crash": 15.728785196940104,
+      "ncap-cmrs-40kph-ov25-nocrash": 14.240315755208334,
+      "ncap-cmrs-40kph-ov75-crash": 15.797403971354166,
+      "ncap-cmrs-40kph-ov75-nocrash": 14.275873819986979,
+      "ncap-cpfa-10kph-ov50-night-crash": 3.808436075846354,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 3.816014607747396,
+      "ncap-cpfa-30kph-ov50-night-crash": 4.1781870524088545,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 4.172760009765625,
+      "ncap-cpla-20kph-ov50-sunny-crash": 15.261439005533854,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 15.293416341145834,
+      "ncap-cpla-50kph-ov50-sunny-crash": 14.674585978190104,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 14.605697631835938,
+      "ncap-cpna-10kph-ov25-sunny-crash": 13.829462687174479,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 13.773798624674479,
+      "ncap-cpna-30kph-ov75-night-crash": 4.1792246500651045,
+      "ncap-cpna-30kph-ov75-night-nocrash": 4.182851155598958,
+      "ncap-cpnco-20kph-ov50-night-crash": 4.400777180989583,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 4.3946278889973955,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 14.942291259765625,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 14.909200032552084
+     },
+     "worst": [
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0063.jpg",
+       "mae": 27.217427571614582,
+       "psnr": 13.376728103755188
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0063.jpg",
+       "mae": 26.77807108561198,
+       "psnr": 13.433145700677628
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0062.jpg",
+       "mae": 26.5771484375,
+       "psnr": 13.716075178421184
+      },
+      {
+       "uuid": "ncap-cccscp-40kph-t50-far-crash",
+       "frame": "f_0063.jpg",
+       "mae": 25.505320231119793,
+       "psnr": 14.629164559154953
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0062.jpg",
+       "mae": 25.097030639648438,
+       "psnr": 13.905239360063199
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_same_75_placement": {
+    "dashcam_3cam150": {
+     "n_windows": 21,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 1344,
+     "n_identical": 0,
+     "mae": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 8.299596150716146,
+      "p50": 13.634061177571615,
+      "p90": 17.355316162109375,
+      "p99": 22.632236938476563,
+      "max": 27.217427571614582,
+      "mean": 13.683961531472583
+     },
+     "psnr_db": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 13.376728103755188,
+      "p50": 19.982054190509594,
+      "p90": 23.0708947378972,
+      "p99": 24.020696050200215,
+      "max": 24.63110708350293,
+      "mean": 20.139381926376004
+     },
+     "max_abs": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 124.0,
+      "p50": 185.0,
+      "p90": 223.70000000000005,
+      "p99": 243.0,
+      "max": 248.0,
+      "mean": 188.33854166666666
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 16.605016072591145,
+      "ncap-cbfa-30kph-ov50-nocrash": 16.461313883463543,
+      "ncap-cbfa-40kph-ov50-crash": 16.613510131835938,
+      "ncap-cbfa-40kph-ov50-nocrash": 16.538609822591145,
+      "ncap-cbna-20kph-ov75-crash": 16.426406860351562,
+      "ncap-cbna-20kph-ov75-nocrash": 16.478647867838543,
+      "ncap-cbna-40kph-ov50-crash": 16.66821797688802,
+      "ncap-cbna-40kph-ov50-nocrash": 16.476211547851562,
+      "ncap-cbnao-10kph-ov50-crash": 17.43811543782552,
+      "ncap-cbnao-10kph-ov50-nocrash": 17.449437459309895,
+      "ncap-cbnao-40kph-ov75-crash": 16.503916422526043,
+      "ncap-cbnao-40kph-ov75-nocrash": 16.590591430664062,
+      "ncap-cccscp-40kph-t50-far-crash": 25.505320231119793,
+      "ncap-cccscp-40kph-t50-far-nocrash": 23.0927734375,
+      "ncap-cccscp-60kph-t30-far-crash": 24.6859130859375,
+      "ncap-cccscp-60kph-t30-far-nocrash": 22.531265258789062,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 14.040659586588541,
+      "ncap-cmcscp-30kph-t60-far-crash": 22.177032470703125,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 21.39539082845052,
+      "ncap-cmcscp-30kph-t60-near-crash": 27.217427571614582,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 26.77807108561198
+     },
+     "worst": [
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0063.jpg",
+       "mae": 27.217427571614582,
+       "psnr": 13.376728103755188
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0063.jpg",
+       "mae": 26.77807108561198,
+       "psnr": 13.433145700677628
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0062.jpg",
+       "mae": 26.5771484375,
+       "psnr": 13.716075178421184
+      },
+      {
+       "uuid": "ncap-cccscp-40kph-t50-far-crash",
+       "frame": "f_0063.jpg",
+       "mae": 25.505320231119793,
+       "psnr": 14.629164559154953
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0062.jpg",
+       "mae": 25.097030639648438,
+       "psnr": 13.905239360063199
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_moved_75_placement": {
+    "dashcam_3cam150": {
+     "n_windows": 39,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 2192,
+     "n_identical": 0,
+     "mae": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 3.430811564127604,
+      "p50": 10.69653065999349,
+      "p90": 13.207052612304688,
+      "p99": 14.864829864501957,
+      "max": 16.360544840494793,
+      "mean": 10.213738889299751
+     },
+     "psnr_db": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 18.831384973659823,
+      "p50": 23.157227247176685,
+      "p90": 32.23787446116119,
+      "p99": 32.979480409778,
+      "max": 33.11168784545676,
+      "mean": 24.001814437320526
+     },
+     "max_abs": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 97.0,
+      "p50": 177.0,
+      "p90": 210.0,
+      "p99": 223.0,
+      "max": 248.0,
+      "mean": 177.73220802919707
+     },
+     "per_window_mae_max": {
+      "ncap-cbla-40kph-ov50-crash": 14.901519775390625,
+      "ncap-cbla-40kph-ov50-nocrash": 14.888819376627604,
+      "ncap-cbla-50kph-ov50-crash": 14.539164225260416,
+      "ncap-cbla-50kph-ov50-nocrash": 14.553761800130209,
+      "ncap-ccrb-40kph-ov50-crash": 16.360544840494793,
+      "ncap-ccrb-40kph-ov50-nocrash": 15.568862915039062,
+      "ncap-ccrb-70kph-ov25-crash": 14.809066772460938,
+      "ncap-ccrb-70kph-ov25-nocrash": 14.796437581380209,
+      "ncap-ccrm-130kph-ov0-t70-crash": 14.195638020833334,
+      "ncap-ccrm-70kph-ov0-t20-crash": 14.587005615234375,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 13.410400390625,
+      "ncap-ccrs-10kph-ov0-crash": 15.745630900065104,
+      "ncap-ccrs-10kph-ov0-nocrash": 14.215545654296875,
+      "ncap-ccrs-20kph-ov25-crash": 13.811208089192709,
+      "ncap-ccrs-20kph-ov25-nocrash": 13.749465942382812,
+      "ncap-cmrb-40kph-ov50-crash": 15.379114786783854,
+      "ncap-cmrb-40kph-ov50-nocrash": 15.130101521809896,
+      "ncap-cmrb-60kph-ov50-crash": 14.761835734049479,
+      "ncap-cmrb-60kph-ov50-nocrash": 14.741439819335938,
+      "ncap-cmrs-40kph-ov25-crash": 15.728785196940104,
+      "ncap-cmrs-40kph-ov25-nocrash": 14.240315755208334,
+      "ncap-cmrs-40kph-ov75-crash": 15.797403971354166,
+      "ncap-cmrs-40kph-ov75-nocrash": 14.275873819986979,
+      "ncap-cpfa-10kph-ov50-night-crash": 3.808436075846354,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 3.816014607747396,
+      "ncap-cpfa-30kph-ov50-night-crash": 4.1781870524088545,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 4.172760009765625,
+      "ncap-cpla-20kph-ov50-sunny-crash": 15.261439005533854,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 15.293416341145834,
+      "ncap-cpla-50kph-ov50-sunny-crash": 14.674585978190104,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 14.605697631835938,
+      "ncap-cpna-10kph-ov25-sunny-crash": 13.829462687174479,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 13.773798624674479,
+      "ncap-cpna-30kph-ov75-night-crash": 4.1792246500651045,
+      "ncap-cpna-30kph-ov75-night-nocrash": 4.182851155598958,
+      "ncap-cpnco-20kph-ov50-night-crash": 4.400777180989583,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 4.3946278889973955,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 14.942291259765625,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 14.909200032552084
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrb-40kph-ov50-crash",
+       "frame": "f_0037.jpg",
+       "mae": 16.360544840494793,
+       "psnr": 18.831384973659823
+      },
+      {
+       "uuid": "ncap-cmrs-40kph-ov75-crash",
+       "frame": "f_0035.jpg",
+       "mae": 15.797403971354166,
+       "psnr": 19.294498634697007
+      },
+      {
+       "uuid": "ncap-ccrs-10kph-ov0-crash",
+       "frame": "f_0020.jpg",
+       "mae": 15.745630900065104,
+       "psnr": 19.0275711337791
+      },
+      {
+       "uuid": "ncap-cmrs-40kph-ov25-crash",
+       "frame": "f_0035.jpg",
+       "mae": 15.728785196940104,
+       "psnr": 19.309606231489415
+      },
+      {
+       "uuid": "ncap-ccrb-40kph-ov50-crash",
+       "frame": "f_0036.jpg",
+       "mae": 15.585657755533854,
+       "psnr": 19.444794547419715
+      }
+     ],
+     "problems": []
+    }
+   }
+  },
+  "dashcam 3cam150, placed from the fresh 75° record": {
+   "fresh_store": "dashcam_3cam150_framestore_freshspawn",
+   "shipped_store": "dashcam_3cam150_framestore",
+   "spawn": {
+    "n": 60,
+    "n_moved": 39,
+    "moved": {
+     "ncap-cbla-40kph-ov50-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-40kph-ov50-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-50kph-ov50-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cbla-50kph-ov50-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-40kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-40kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-70kph-ov25-crash": {
+      "fresh": [
+       412.21636962890625,
+       -34.7785530090332,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrb-70kph-ov25-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-130kph-ov0-t70-crash": {
+      "fresh": [
+       83.72017669677734,
+       16.922794342041016,
+       11.402957916259766
+      ],
+      "shipped": [
+       -365.8655700683594,
+       33.573753356933594,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-70kph-ov0-t20-crash": {
+      "fresh": [
+       412.21636962890625,
+       -34.7785530090332,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrm-70kph-ov0-t20-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -365.8655700683594,
+       33.573753356933594,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-10kph-ov0-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-10kph-ov0-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-20kph-ov25-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-ccrs-20kph-ov25-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-40kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-40kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-60kph-ov50-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrb-60kph-ov50-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov25-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov25-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov75-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cmrs-40kph-ov75-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-10kph-ov50-night-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-10kph-ov50-night-nocrash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-30kph-ov50-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpfa-30kph-ov50-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-20kph-ov50-sunny-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-20kph-ov50-sunny-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-50kph-ov50-sunny-crash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpla-50kph-ov50-sunny-nocrash": {
+      "fresh": [
+       -81.9091567993164,
+       5.837208271026611,
+       10.00311279296875
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-10kph-ov25-sunny-crash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-10kph-ov25-sunny-nocrash": {
+      "fresh": [
+       220.50392150878906,
+       -395.6619873046875,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-30kph-ov75-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpna-30kph-ov75-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-20kph-ov50-night-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-20kph-ov50-night-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-50kph-ov50-sunny-crash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     },
+     "ncap-cpnco-50kph-ov50-sunny-nocrash": {
+      "fresh": [
+       412.3201599121094,
+       -48.39712905883789,
+       0.2819424271583557
+      ],
+      "shipped": [
+       -364.3430480957031,
+       37.064048767089844,
+       0.2819424271583557
+      ]
+     }
+    },
+    "record_frame_dirs": {
+     "fresh": [
+      "dashcam_3cam150"
+     ],
+     "shipped": [
+      "dashcam_cyl"
+     ]
+    }
+   },
+   "frames": {
+    "dashcam_3cam150": {
+     "n_windows": 60,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 3536,
+     "n_identical": 0,
+     "mae": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 6.407582600911458,
+      "p50": 28.69072723388672,
+      "p90": 35.13084665934245,
+      "p99": 39.48243687947591,
+      "max": 44.5101572672526,
+      "mean": 23.250456369840183
+     },
+     "psnr_db": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 11.708418836539469,
+      "p50": 15.239826987944005,
+      "p90": 23.172885791949312,
+      "p99": 26.467872401510125,
+      "max": 26.852226880542425,
+      "mean": 17.231479336454708
+     },
+     "max_abs": {
+      "n": 3536,
+      "n_inf": 0,
+      "min": 124.0,
+      "p50": 223.0,
+      "p90": 240.0,
+      "p99": 255.0,
+      "max": 255.0,
+      "mean": 214.02205882352942
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 16.544606526692707,
+      "ncap-cbfa-30kph-ov50-nocrash": 16.431264241536457,
+      "ncap-cbfa-40kph-ov50-crash": 16.586293538411457,
+      "ncap-cbfa-40kph-ov50-nocrash": 16.537134806315105,
+      "ncap-cbla-40kph-ov50-crash": 36.689107259114586,
+      "ncap-cbla-40kph-ov50-nocrash": 36.68559773763021,
+      "ncap-cbla-50kph-ov50-crash": 36.486104329427086,
+      "ncap-cbla-50kph-ov50-nocrash": 36.471466064453125,
+      "ncap-cbna-20kph-ov75-crash": 16.463999430338543,
+      "ncap-cbna-20kph-ov75-nocrash": 16.531951904296875,
+      "ncap-cbna-40kph-ov50-crash": 16.726542154947918,
+      "ncap-cbna-40kph-ov50-nocrash": 16.512242635091145,
+      "ncap-cbnao-10kph-ov50-crash": 17.441721598307293,
+      "ncap-cbnao-10kph-ov50-nocrash": 17.447021484375,
+      "ncap-cbnao-40kph-ov75-crash": 16.465403238932293,
+      "ncap-cbnao-40kph-ov75-nocrash": 16.565266927083332,
+      "ncap-cccscp-40kph-t50-far-crash": 25.497701009114582,
+      "ncap-cccscp-40kph-t50-far-nocrash": 23.095057169596355,
+      "ncap-cccscp-60kph-t30-far-crash": 24.687291463216145,
+      "ncap-cccscp-60kph-t30-far-nocrash": 22.532979329427082,
+      "ncap-ccrb-40kph-ov50-crash": 37.6592763264974,
+      "ncap-ccrb-40kph-ov50-nocrash": 36.29151407877604,
+      "ncap-ccrb-70kph-ov25-crash": 38.33382670084635,
+      "ncap-ccrb-70kph-ov25-nocrash": 35.88851420084635,
+      "ncap-ccrm-130kph-ov0-t70-crash": 44.5101572672526,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 14.045247395833334,
+      "ncap-ccrm-70kph-ov0-t20-crash": 36.928802490234375,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 34.33500671386719,
+      "ncap-ccrs-10kph-ov0-crash": 38.617472330729164,
+      "ncap-ccrs-10kph-ov0-nocrash": 34.39006042480469,
+      "ncap-ccrs-20kph-ov25-crash": 39.265055338541664,
+      "ncap-ccrs-20kph-ov25-nocrash": 35.59270731608073,
+      "ncap-cmcscp-30kph-t60-far-crash": 22.18060302734375,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 21.39655049641927,
+      "ncap-cmcscp-30kph-t60-near-crash": 27.221949259440105,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 26.776092529296875,
+      "ncap-cmrb-40kph-ov50-crash": 36.523040771484375,
+      "ncap-cmrb-40kph-ov50-nocrash": 36.0911865234375,
+      "ncap-cmrb-60kph-ov50-crash": 37.67261250813802,
+      "ncap-cmrb-60kph-ov50-nocrash": 35.89700826009115,
+      "ncap-cmrs-40kph-ov25-crash": 35.96553039550781,
+      "ncap-cmrs-40kph-ov25-nocrash": 35.92088317871094,
+      "ncap-cmrs-40kph-ov75-crash": 35.86481221516927,
+      "ncap-cmrs-40kph-ov75-nocrash": 35.93214416503906,
+      "ncap-cpfa-10kph-ov50-night-crash": 10.048019409179688,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 10.043685913085938,
+      "ncap-cpfa-30kph-ov50-night-crash": 13.222152709960938,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 13.428426106770834,
+      "ncap-cpla-20kph-ov50-sunny-crash": 37.378692626953125,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 36.00243631998698,
+      "ncap-cpla-50kph-ov50-sunny-crash": 35.78934224446615,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 36.41337585449219,
+      "ncap-cpna-10kph-ov25-sunny-crash": 37.447489420572914,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 37.4644521077474,
+      "ncap-cpna-30kph-ov75-night-crash": 13.222279866536459,
+      "ncap-cpna-30kph-ov75-night-nocrash": 13.338902791341146,
+      "ncap-cpnco-20kph-ov50-night-crash": 11.824864705403646,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 11.777531941731771,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 35.999552408854164,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 35.99988301595052
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0073.jpg",
+       "mae": 44.5101572672526,
+       "psnr": 11.708418836539469
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0082.jpg",
+       "mae": 44.15410359700521,
+       "psnr": 11.969758801667446
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0077.jpg",
+       "mae": 44.14575703938802,
+       "psnr": 11.760769361128602
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0074.jpg",
+       "mae": 43.888326009114586,
+       "psnr": 11.842159259199684
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0078.jpg",
+       "mae": 43.86860656738281,
+       "psnr": 11.784952747028097
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_same_75_placement": {
+    "dashcam_3cam150": {
+     "n_windows": 21,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 1344,
+     "n_identical": 0,
+     "mae": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 8.309687296549479,
+      "p50": 13.629086812337238,
+      "p90": 17.357144673665363,
+      "p99": 22.638726043701173,
+      "max": 27.221949259440105,
+      "mean": 13.6846947859204
+     },
+     "psnr_db": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 13.375222648414978,
+      "p50": 19.978495124866495,
+      "p90": 23.06352357160618,
+      "p99": 24.01744175403372,
+      "max": 24.6237333359149,
+      "mean": 20.1390922657217
+     },
+     "max_abs": {
+      "n": 1344,
+      "n_inf": 0,
+      "min": 124.0,
+      "p50": 185.0,
+      "p90": 223.0,
+      "p99": 243.0,
+      "max": 248.0,
+      "mean": 188.30654761904762
+     },
+     "per_window_mae_max": {
+      "ncap-cbfa-30kph-ov50-crash": 16.544606526692707,
+      "ncap-cbfa-30kph-ov50-nocrash": 16.431264241536457,
+      "ncap-cbfa-40kph-ov50-crash": 16.586293538411457,
+      "ncap-cbfa-40kph-ov50-nocrash": 16.537134806315105,
+      "ncap-cbna-20kph-ov75-crash": 16.463999430338543,
+      "ncap-cbna-20kph-ov75-nocrash": 16.531951904296875,
+      "ncap-cbna-40kph-ov50-crash": 16.726542154947918,
+      "ncap-cbna-40kph-ov50-nocrash": 16.512242635091145,
+      "ncap-cbnao-10kph-ov50-crash": 17.441721598307293,
+      "ncap-cbnao-10kph-ov50-nocrash": 17.447021484375,
+      "ncap-cbnao-40kph-ov75-crash": 16.465403238932293,
+      "ncap-cbnao-40kph-ov75-nocrash": 16.565266927083332,
+      "ncap-cccscp-40kph-t50-far-crash": 25.497701009114582,
+      "ncap-cccscp-40kph-t50-far-nocrash": 23.095057169596355,
+      "ncap-cccscp-60kph-t30-far-crash": 24.687291463216145,
+      "ncap-cccscp-60kph-t30-far-nocrash": 22.532979329427082,
+      "ncap-ccrm-130kph-ov0-t70-nocrash": 14.045247395833334,
+      "ncap-cmcscp-30kph-t60-far-crash": 22.18060302734375,
+      "ncap-cmcscp-30kph-t60-far-nocrash": 21.39655049641927,
+      "ncap-cmcscp-30kph-t60-near-crash": 27.221949259440105,
+      "ncap-cmcscp-30kph-t60-near-nocrash": 26.776092529296875
+     },
+     "worst": [
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0063.jpg",
+       "mae": 27.221949259440105,
+       "psnr": 13.375222648414978
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0063.jpg",
+       "mae": 26.776092529296875,
+       "psnr": 13.43355054636498
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-crash",
+       "frame": "f_0062.jpg",
+       "mae": 26.580520629882812,
+       "psnr": 13.715118224983023
+      },
+      {
+       "uuid": "ncap-cccscp-40kph-t50-far-crash",
+       "frame": "f_0063.jpg",
+       "mae": 25.497701009114582,
+       "psnr": 14.632209656374409
+      },
+      {
+       "uuid": "ncap-cmcscp-30kph-t60-near-nocrash",
+       "frame": "f_0062.jpg",
+       "mae": 25.09405008951823,
+       "psnr": 13.906349882496997
+      }
+     ],
+     "problems": []
+    }
+   },
+   "frames_moved_75_placement": {
+    "dashcam_3cam150": {
+     "n_windows": 39,
+     "windows_not_in_shipped_store": [],
+     "n_frames": 2192,
+     "n_identical": 0,
+     "mae": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 6.407582600911458,
+      "p50": 32.00077311197917,
+      "p90": 35.58492787679037,
+      "p99": 40.39977528889975,
+      "max": 44.5101572672526,
+      "mean": 29.115594859250848
+     },
+     "psnr_db": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 11.708418836539469,
+      "p50": 14.028381318448616,
+      "p90": 23.545838168532303,
+      "p99": 26.51550176253127,
+      "max": 26.852226880542425,
+      "mean": 15.448709365225312
+     },
+     "max_abs": {
+      "n": 2192,
+      "n_inf": 0,
+      "min": 201.0,
+      "p50": 228.0,
+      "p90": 245.9000000000001,
+      "p99": 255.0,
+      "max": 255.0,
+      "mean": 229.78923357664235
+     },
+     "per_window_mae_max": {
+      "ncap-cbla-40kph-ov50-crash": 36.689107259114586,
+      "ncap-cbla-40kph-ov50-nocrash": 36.68559773763021,
+      "ncap-cbla-50kph-ov50-crash": 36.486104329427086,
+      "ncap-cbla-50kph-ov50-nocrash": 36.471466064453125,
+      "ncap-ccrb-40kph-ov50-crash": 37.6592763264974,
+      "ncap-ccrb-40kph-ov50-nocrash": 36.29151407877604,
+      "ncap-ccrb-70kph-ov25-crash": 38.33382670084635,
+      "ncap-ccrb-70kph-ov25-nocrash": 35.88851420084635,
+      "ncap-ccrm-130kph-ov0-t70-crash": 44.5101572672526,
+      "ncap-ccrm-70kph-ov0-t20-crash": 36.928802490234375,
+      "ncap-ccrm-70kph-ov0-t20-nocrash": 34.33500671386719,
+      "ncap-ccrs-10kph-ov0-crash": 38.617472330729164,
+      "ncap-ccrs-10kph-ov0-nocrash": 34.39006042480469,
+      "ncap-ccrs-20kph-ov25-crash": 39.265055338541664,
+      "ncap-ccrs-20kph-ov25-nocrash": 35.59270731608073,
+      "ncap-cmrb-40kph-ov50-crash": 36.523040771484375,
+      "ncap-cmrb-40kph-ov50-nocrash": 36.0911865234375,
+      "ncap-cmrb-60kph-ov50-crash": 37.67261250813802,
+      "ncap-cmrb-60kph-ov50-nocrash": 35.89700826009115,
+      "ncap-cmrs-40kph-ov25-crash": 35.96553039550781,
+      "ncap-cmrs-40kph-ov25-nocrash": 35.92088317871094,
+      "ncap-cmrs-40kph-ov75-crash": 35.86481221516927,
+      "ncap-cmrs-40kph-ov75-nocrash": 35.93214416503906,
+      "ncap-cpfa-10kph-ov50-night-crash": 10.048019409179688,
+      "ncap-cpfa-10kph-ov50-night-nocrash": 10.043685913085938,
+      "ncap-cpfa-30kph-ov50-night-crash": 13.222152709960938,
+      "ncap-cpfa-30kph-ov50-night-nocrash": 13.428426106770834,
+      "ncap-cpla-20kph-ov50-sunny-crash": 37.378692626953125,
+      "ncap-cpla-20kph-ov50-sunny-nocrash": 36.00243631998698,
+      "ncap-cpla-50kph-ov50-sunny-crash": 35.78934224446615,
+      "ncap-cpla-50kph-ov50-sunny-nocrash": 36.41337585449219,
+      "ncap-cpna-10kph-ov25-sunny-crash": 37.447489420572914,
+      "ncap-cpna-10kph-ov25-sunny-nocrash": 37.4644521077474,
+      "ncap-cpna-30kph-ov75-night-crash": 13.222279866536459,
+      "ncap-cpna-30kph-ov75-night-nocrash": 13.338902791341146,
+      "ncap-cpnco-20kph-ov50-night-crash": 11.824864705403646,
+      "ncap-cpnco-20kph-ov50-night-nocrash": 11.777531941731771,
+      "ncap-cpnco-50kph-ov50-sunny-crash": 35.999552408854164,
+      "ncap-cpnco-50kph-ov50-sunny-nocrash": 35.99988301595052
+     },
+     "worst": [
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0073.jpg",
+       "mae": 44.5101572672526,
+       "psnr": 11.708418836539469
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0082.jpg",
+       "mae": 44.15410359700521,
+       "psnr": 11.969758801667446
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0077.jpg",
+       "mae": 44.14575703938802,
+       "psnr": 11.760769361128602
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0074.jpg",
+       "mae": 43.888326009114586,
+       "psnr": 11.842159259199684
+      },
+      {
+       "uuid": "ncap-ccrm-130kph-ov0-t70-crash",
+       "frame": "f_0078.jpg",
+       "mae": 43.86860656738281,
+       "psnr": 11.784952747028097
+      }
+     ],
+     "problems": []
+    }
+   }
+  }
+ },
+ "rows": {
+  "badas3_3_2_0": {
+   "rig": "dashcam 75°",
+   "plan": "badas3_3_2_0_argmax",
+   "verdict_agree": 76,
+   "n_verdicts": 90,
+   "table_mean": {
+    "shipped": 0.2920908175063823,
+    "spliced": 0.2886646975993406,
+    "delta": -0.0034261199070417248
+   },
+   "by_offset": {
+    "lc0.5": {
+     "step_moved": [],
+     "verdict_agree": 23,
+     "n_pairs": 30,
+     "subscore_equal": 23,
+     "fp_equal": 30,
+     "sample_subscore_mean": {
+      "shipped": 0.5666666666666667,
+      "fresh": 0.55
+     },
+     "sample_pairs_passed": {
+      "shipped": 16,
+      "fresh": 15
+     },
+     "table_norm": {
+      "shipped": 0.3507581481608682,
+      "spliced": 0.3450441322938489,
+      "delta": -0.005714015867019306
+     },
+     "table_fp": {
+      "shipped": 0.0,
+      "spliced": 0.0
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-ccrm-130kph-ov0-t70",
+       "shipped": {
+        "t": 8.5,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 8.5,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-ccrm-70kph-ov0-t20",
+       "shipped": {
+        "t": 5.0,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 5.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-cmrs-40kph-ov25",
+       "shipped": {
+        "t": 3.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 3.0,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cpfa-30kph-ov50-night",
+       "shipped": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-cpla-50kph-ov50-sunny",
+       "shipped": {
+        "t": 12.75,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 12.75,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cpna-30kph-ov75-night",
+       "shipped": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-cpnco-20kph-ov50-night",
+       "shipped": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      }
+     ],
+     "verdict_agree_same_placement": 10,
+     "n_pairs_same_placement": 10
+    },
+    "lc0.25": {
+     "step_moved": [],
+     "verdict_agree": 26,
+     "n_pairs": 30,
+     "subscore_equal": 26,
+     "fp_equal": 30,
+     "sample_subscore_mean": {
+      "shipped": 0.48333333333333334,
+      "fresh": 0.5
+     },
+     "sample_pairs_passed": {
+      "shipped": 13,
+      "fresh": 13
+     },
+     "table_norm": {
+      "shipped": 0.31512690180993924,
+      "spliced": 0.31253906652471064,
+      "delta": -0.0025878352852286013
+     },
+     "table_fp": {
+      "shipped": 0.0,
+      "spliced": 0.0
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-cbla-50kph-ov50",
+       "shipped": {
+        "t": 12.75,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 12.75,
+        "short": false,
+        "subscore": 0.75,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-ccrb-40kph-ov50",
+       "shipped": {
+        "t": 4.0,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 4.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-cpla-50kph-ov50-sunny",
+       "shipped": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cpna-30kph-ov75-night",
+       "shipped": {
+        "t": 4.5,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 4.5,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      }
+     ],
+     "verdict_agree_same_placement": 10,
+     "n_pairs_same_placement": 10
+    },
+    "lc0": {
+     "step_moved": [],
+     "verdict_agree": 27,
+     "n_pairs": 30,
+     "subscore_equal": 26,
+     "fp_equal": 30,
+     "sample_subscore_mean": {
+      "shipped": 0.31666666666666665,
+      "fresh": 0.30833333333333335
+     },
+     "sample_pairs_passed": {
+      "shipped": 8,
+      "fresh": 7
+     },
+     "table_norm": {
+      "shipped": 0.2103874025483395,
+      "spliced": 0.2084108939794622,
+      "delta": -0.001976508568877322
+     },
+     "table_fp": {
+      "shipped": 0.0,
+      "spliced": 0.0
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-cbla-50kph-ov50",
+       "shipped": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 0.75,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cbna-20kph-ov75",
+       "shipped": {
+        "t": 7.75,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 7.75,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-ccrm-130kph-ov0-t70",
+       "shipped": {
+        "t": 9.0,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 9.0,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cpla-50kph-ov50-sunny",
+       "shipped": {
+        "t": 13.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 13.25,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      }
+     ],
+     "verdict_agree_same_placement": 9,
+     "n_pairs_same_placement": 10
+    }
+   },
+   "pairs_with_moved_75_placement": [
+    "ncap-cbla-40kph-ov50",
+    "ncap-cbla-50kph-ov50",
+    "ncap-ccrb-40kph-ov50",
+    "ncap-ccrb-70kph-ov25",
+    "ncap-ccrm-130kph-ov0-t70",
+    "ncap-ccrm-70kph-ov0-t20",
+    "ncap-ccrs-10kph-ov0",
+    "ncap-ccrs-20kph-ov25",
+    "ncap-cmrb-40kph-ov50",
+    "ncap-cmrb-60kph-ov50",
+    "ncap-cmrs-40kph-ov25",
+    "ncap-cmrs-40kph-ov75",
+    "ncap-cpfa-10kph-ov50-night",
+    "ncap-cpfa-30kph-ov50-night",
+    "ncap-cpla-20kph-ov50-sunny",
+    "ncap-cpla-50kph-ov50-sunny",
+    "ncap-cpna-10kph-ov25-sunny",
+    "ncap-cpna-30kph-ov75-night",
+    "ncap-cpnco-20kph-ov50-night",
+    "ncap-cpnco-50kph-ov50-sunny"
+   ]
+  },
+  "badas3_3_2_0_3cam150": {
+   "rig": "dashcam 3cam150",
+   "plan": "badas3_3_2_0_3cam150_argmax",
+   "verdict_agree": 82,
+   "n_verdicts": 90,
+   "table_mean": {
+    "shipped": 0.3633890854140193,
+    "spliced": 0.35625436457510506,
+    "delta": -0.007134720838914255
+   },
+   "by_offset": {
+    "lc0.5": {
+     "step_moved": [],
+     "verdict_agree": 30,
+     "n_pairs": 30,
+     "subscore_equal": 28,
+     "fp_equal": 29,
+     "sample_subscore_mean": {
+      "shipped": 0.5416666666666666,
+      "fresh": 0.49166666666666664
+     },
+     "sample_pairs_passed": {
+      "shipped": 13,
+      "fresh": 13
+     },
+     "table_norm": {
+      "shipped": 0.40283940653226635,
+      "spliced": 0.39632259504756673,
+      "delta": -0.006516811484699625
+     },
+     "table_fp": {
+      "shipped": 0.025280898876404494,
+      "spliced": 0.02247191011235955
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-cbnao-40kph-ov75",
+       "shipped": {
+        "t": 6.75,
+        "short": false,
+        "subscore": 1.0,
+        "fp": true,
+        "passed": false
+       },
+       "fresh": {
+        "t": 6.75,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cmrs-40kph-ov75",
+       "shipped": {
+        "t": 3.0,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 3.0,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      }
+     ]
+    },
+    "lc0.25": {
+     "step_moved": [],
+     "verdict_agree": 27,
+     "n_pairs": 30,
+     "subscore_equal": 25,
+     "fp_equal": 29,
+     "sample_subscore_mean": {
+      "shipped": 0.6166666666666667,
+      "fresh": 0.525
+     },
+     "sample_pairs_passed": {
+      "shipped": 16,
+      "fresh": 13
+     },
+     "table_norm": {
+      "shipped": 0.4233257203695435,
+      "spliced": 0.41326201188309236,
+      "delta": -0.010063708486451162
+     },
+     "table_fp": {
+      "shipped": 0.025280898876404494,
+      "spliced": 0.02247191011235955
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-cbnao-40kph-ov75",
+       "shipped": {
+        "t": 7.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": true,
+        "passed": false
+       },
+       "fresh": {
+        "t": 7.0,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cccscp-40kph-t50-far",
+       "shipped": {
+        "t": 7.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 7.0,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-ccrm-70kph-ov0-t20",
+       "shipped": {
+        "t": 5.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 5.25,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cmrs-40kph-ov75",
+       "shipped": {
+        "t": 3.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 3.25,
+        "short": false,
+        "subscore": 0.25,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cpla-50kph-ov50-sunny",
+       "shipped": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 13.0,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       }
+      }
+     ]
+    },
+    "lc0": {
+     "step_moved": [],
+     "verdict_agree": 25,
+     "n_pairs": 30,
+     "subscore_equal": 26,
+     "fp_equal": 29,
+     "sample_subscore_mean": {
+      "shipped": 0.375,
+      "fresh": 0.31666666666666665
+     },
+     "sample_pairs_passed": {
+      "shipped": 8,
+      "fresh": 7
+     },
+     "table_norm": {
+      "shipped": 0.26400212934024797,
+      "spliced": 0.25917848679465605,
+      "delta": -0.004823642545591922
+     },
+     "table_fp": {
+      "shipped": 0.014044943820224719,
+      "spliced": 0.011235955056179775
+     },
+     "disagreements": [
+      {
+       "pair": "ncap-cbna-20kph-ov75",
+       "shipped": {
+        "t": 7.75,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 7.75,
+        "short": false,
+        "subscore": 0.0,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cbnao-40kph-ov75",
+       "shipped": {
+        "t": 7.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": true,
+        "passed": false
+       },
+       "fresh": {
+        "t": 7.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-ccrm-130kph-ov0-t70",
+       "shipped": {
+        "t": 9.0,
+        "short": false,
+        "subscore": 0.75,
+        "fp": false,
+        "passed": false
+       },
+       "fresh": {
+        "t": 9.0,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       }
+      },
+      {
+       "pair": "ncap-cmrb-40kph-ov50",
+       "shipped": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 4.25,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       }
+      },
+      {
+       "pair": "ncap-cmrs-40kph-ov75",
+       "shipped": {
+        "t": 3.5,
+        "short": false,
+        "subscore": 1.0,
+        "fp": false,
+        "passed": true
+       },
+       "fresh": {
+        "t": 3.5,
+        "short": false,
+        "subscore": 0.5,
+        "fp": false,
+        "passed": false
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "control_redump_on_shipped_frames": {
+  "what": "badas3_3_2_0 dumped again on the SHIPPED 75° clips through the HF package: any delta here is the dump (the package-path noise redump/ measures on all 356 pairs), not the render",
+  "row": "badas3_3_2_0",
+  "plan": "badas3_3_2_0_argmax",
+  "verdict_agree": 89,
+  "n_verdicts": 90,
+  "table_mean": {
+   "shipped": 0.2920908175063823,
+   "spliced": 0.2930352829389475,
+   "delta": 0.0009444654325651558
+  },
+  "by_offset": {
+   "lc0.5": {
+    "step_moved": [],
+    "verdict_agree": 30,
+    "n_pairs": 30,
+    "subscore_equal": 30,
+    "fp_equal": 30,
+    "sample_subscore_mean": {
+     "shipped": 0.5666666666666667,
+     "fresh": 0.5666666666666667
+    },
+    "sample_pairs_passed": {
+     "shipped": 16,
+     "fresh": 16
+    },
+    "table_norm": {
+     "shipped": 0.3507581481608682,
+     "spliced": 0.3507581481608682,
+     "delta": 0.0
+    },
+    "table_fp": {
+     "shipped": 0.0,
+     "spliced": 0.0
+    },
+    "disagreements": []
+   },
+   "lc0.25": {
+    "step_moved": [],
+    "verdict_agree": 30,
+    "n_pairs": 30,
+    "subscore_equal": 30,
+    "fp_equal": 30,
+    "sample_subscore_mean": {
+     "shipped": 0.48333333333333334,
+     "fresh": 0.48333333333333334
+    },
+    "sample_pairs_passed": {
+     "shipped": 13,
+     "fresh": 13
+    },
+    "table_norm": {
+     "shipped": 0.31512690180993924,
+     "spliced": 0.31512690180993924,
+     "delta": 0.0
+    },
+    "table_fp": {
+     "shipped": 0.0,
+     "spliced": 0.0
+    },
+    "disagreements": []
+   },
+   "lc0": {
+    "step_moved": [],
+    "verdict_agree": 29,
+    "n_pairs": 30,
+    "subscore_equal": 29,
+    "fp_equal": 30,
+    "sample_subscore_mean": {
+     "shipped": 0.31666666666666665,
+     "fresh": 0.35
+    },
+    "sample_pairs_passed": {
+     "shipped": 8,
+     "fresh": 9
+    },
+    "table_norm": {
+     "shipped": 0.2103874025483395,
+     "spliced": 0.21322079884603498,
+     "delta": 0.0028333962976954674
+    },
+    "table_fp": {
+     "shipped": 0.0,
+     "spliced": 0.0
+    },
+    "disagreements": [
+     {
+      "pair": "ncap-cbna-20kph-ov75",
+      "shipped": {
+       "t": 7.75,
+       "short": false,
+       "subscore": 0.0,
+       "fp": false,
+       "passed": false
+      },
+      "fresh": {
+       "t": 7.75,
+       "short": false,
+       "subscore": 1.0,
+       "fp": false,
+       "passed": true
+      }
+     }
+    ]
+   }
+  }
+ }
+}

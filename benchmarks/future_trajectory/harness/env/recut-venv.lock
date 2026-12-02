@@ -1,0 +1,55 @@
+# The re-cut environment (level 3): what recut/recut.py needs to rebuild the six public v3 sets from upstream,
+# plus the one ffmpeg it may use. `pip freeze` of a venv built on 2026-10-06 from the python.json "recut"
+# interpreter (CPython 3.10.12, the "kway" build) with:
+#
+#   pip install --only-binary :all: -c kway-venv.lock \
+#     numpy opencv-python-headless pyarrow pandas boto3 ijson huggingface_hub scipy imageio-ffmpeg==0.6.0 google-crc32c==1.9.0
+#
+# recut.py imports badas3.eval from the nexar-ai/badas-3.0 @ db626280 snapshot without running badas3/__init__.py,
+# so no torch or transformers. The builders need numpy, opencv-python-headless (JPEG decode, the INTER_AREA resize
+# and the colour conversion before the encoder), pyarrow, boto3 (av2, anonymous S3), pandas (PhysicalAI), ijson
+# (nuscenes index), huggingface_hub (the package snapshot) and scipy (the t0-anchored 4cam ground truth of gold-eval-644: CubicSpline and Slerp, 3.8.0). Every line below except imageio-ffmpeg and google-crc32c (the crc32c check of `verify`) has the version
+# kway-venv.lock pins, so the cut and the K-way run share numpy and opencv. pip and setuptools are left out.
+#
+# ffmpeg comes from imageio-ffmpeg==0.6.0 and nowhere else. The wheel bundles a static ffmpeg, and each platform's
+# wheel bundles a different build: python.json "recut".ffmpeg has the wheel sha256s and the reference binary's
+# (Linux x86_64: FFmpeg 7.0.2, johnvansickle.com static, libavformat 61.1.100, x264 core 164 r3191 4613ac3).
+# Pass it with IMAGEIO_FFMPEG_EXE or --ffmpeg; the ffmpeg on PATH is never used (recut/README.md).
+#
+#   <python.json "recut" interpreter> -m venv venv-recut
+#   venv-recut/bin/pip install --only-binary :all: -r recut-venv.lock
+#   venv-recut/bin/pip check
+#
+anyio==4.14.1
+boto3==1.43.46
+botocore==1.43.46
+certifi==2026.6.17
+click==8.4.2
+exceptiongroup==1.3.1
+filelock==3.29.5
+fsspec==2026.7.0
+google-crc32c==1.9.0
+h11==0.16.0
+hf-xet==1.5.1
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.22.0
+idna==3.18
+ijson==3.5.1
+imageio-ffmpeg==0.6.0
+jmespath==1.1.0
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+packaging==26.2
+pandas==2.3.3
+pyarrow==24.0.0
+python-dateutil==2.9.0.post0
+pytz==2026.2
+PyYAML==6.0.3
+s3transfer==0.19.2
+scipy==1.15.3
+six==1.17.0
+tqdm==4.68.3
+typing_extensions==4.16.0
+tzdata==2026.2
+urllib3==2.7.0

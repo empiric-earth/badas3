@@ -1,0 +1,152 @@
+{
+ "what": "For every shipped gold-eval-644 clip, the upstream camera frame each shipped frame best matches (max PSNR over the decoded source frames, INTER_AREA 256x256), against the nearest-timestamp pick recut.py uses (the rule that reproduces chunk99-eval-100). Measured on the L4 box 2026-10-06 from nvidia/PhysicalAI-Autonomous-Vehicles@33f9bf44 (#118).",
+ "clips": 644,
+ "errors": 0,
+ "non_static_clips": 583,
+ "static_rule": "a clip is static when 8+ of its 16 shipped frames match 4+ source frames within 0.5 dB; excluded from the offset counts",
+ "offset_frames_histogram": {
+  "-1": 1,
+  "0": 2547,
+  "1": 184,
+  "2": 2546,
+  "3": 579,
+  "4": 3468,
+  "5": 2,
+  "6": 1
+ },
+ "offset_constant_per_1s_segment": {
+  "segments": 1166,
+  "constant": 941,
+  "values_when_constant": {
+   "0": 230,
+   "1": 20,
+   "2": 242,
+   "3": 50,
+   "4": 399
+  }
+ },
+ "clips_one_offset_all_16_frames": 227,
+ "abs_offset_ms": {
+  "max": 183.329,
+  "p99": 150.003,
+  "p90": 141.656
+ },
+ "per_clip_min_best_match_psnr_db": {
+  "min": 29.611501693725586,
+  "p5": 33.34673538208008,
+  "p50": 35.6828727722168
+ },
+ "reading": "The shipped gold frames are upstream frames displaced by 0, 2 or 4 frames (0/67/133 ms) on 91.8% of non-static frames (8,561 of 9,328), 80.7% of 1 s halves holding one offset (941 of 1,166) and 227 of 583 non-static clips holding a single offset across all 16 frames; the best-matching frame agrees at 29.6 dB worst, 35.7 dB median (chunk99's rule matches at ~41 dB), so the resize path differed as well. The model package's ffmpeg -ss/fps=8 route does not reproduce it at any start offset tried (-0.2..+0.2 s). nexar-ai/nvidia-av-trajectory-clips-256 is not the source (0/400 clips byte-identical). The shipped gold clips therefore came from a cutter whose frame pick is not reproducible from upstream with what the repo holds.",
+ "worst_clips": [
+  {
+   "clip": "9b8da3a0-ab1b-4cfd-87d2-f6e792655777_w05.mp4",
+   "min_best_psnr": 29.6,
+   "off_frames": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "clip": "261a7765-1a58-4b4f-b94f-7eab7527cbe7_w08.mp4",
+   "min_best_psnr": 30.4,
+   "off_frames": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "clip": "ea9eae61-37ec-4267-9d7f-ec0491c23b87_w00.mp4",
+   "min_best_psnr": 31.4,
+   "off_frames": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "clip": "4368886e-2c84-4020-a442-344b40fc0033_w05.mp4",
+   "min_best_psnr": 31.5,
+   "off_frames": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "clip": "f2e54421-12df-461b-b6a2-464235f5efa7_w01.mp4",
+   "min_best_psnr": 31.6,
+   "off_frames": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

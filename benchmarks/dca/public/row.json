@@ -1,0 +1,37 @@
+{
+ "task": "dca",
+ "model": "nexar-ai/badas-3.0",
+ "revision": "3.10.0",
+ "rows": {
+  "badas3 3.2.0": {
+   "passes": 56,
+   "clips": 100,
+   "what": "BADAS-3.0 + K-way, video, camera v0"
+  },
+  "exp002": {
+   "passes": 32,
+   "clips": 100,
+   "what": "BADAS-3.0, video, camera v0 (the head's own pick)"
+  }
+ },
+ "ids": {
+  "dca.kaggle.tsv": "30191f0309da7586b538522919112b9c174afe57c65ce8f0a29fa1bbfa504d7c",
+  "dca.frames.sha256": "5ee75d26de8145b8835efc19732c2409ee978ff4316fee8251c74b71d0aae9cb"
+ },
+ "source": {
+  "clips": "nexar-ai/nexar_collision_prediction@7535d0656dac31d7da2846913bb69c6331d2a70a (Kaggle test positives)",
+  "reconstructions": "nexar-ai/badas3-bench-dca@7358f3f2bc96853b06d51505224805ec9d046bc1 (T/, roster.csv; tag v1.3-cvpr)"
+ },
+ "internal_clips": {
+  "badas3 3.2.0": 54,
+  "exp002": 32
+ },
+ "env": {
+  "prepare": "benchmarks/ncap/redump/env/gpu-venv.lock venv (CPython 3.10.12, numpy 2.2.6, opencv-python-headless 5.0.0.93); frame arithmetic in float64 NumPy; frame arrays 100/100 equal ids/dca.frames.sha256",
+  "dump": "same venv, torch 2.6.0+cu124, cuDNN 9.1.0 (90100); the 3.10.0 trajectory decode (speed held at zero once a candidate stops)",
+  "score": "benchmarks/ncap/harness/env/crashbench-venv.lock venv (CPython 3.10.12)"
+ },
+ "badas3": "3.14.0",
+ "plans": "public_2026-11-18/plans/ in the dataset repo (v1.4-cvpr)",
+ "history": "2026-11-18: re-run with badas3 3.14.0 in the pinned venvs (the 3.10.0 decode). Every verdict, every pick and both pass counts equal the 2026-11-01 run (weights tag 3.9.0, unclamped decode); 86 of 300 plan arrays and 10 min-gap cells of scores.csv differ, the geometry of candidates that brake to a stop."
+}

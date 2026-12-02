@@ -1,0 +1,53 @@
+{
+ "source": {
+  "benchmark": "kitti_full",
+  "version": "2026-11-13",
+  "golden_sha256": "47538a31e5fe6718177722141df3c2ccac28c9e9b83f3b5790f0e699e188a6e4"
+ },
+ "drives": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10"
+ ],
+ "metric": "devkit t_rel (%) and ATE (m, no alignment), mean over the drives",
+ "per_drive": null,
+ "models": {
+  "BADAS-3.0, camera speed": {
+   "method": "badas:camera",
+   "t_rel_pct": 15.8,
+   "ate_m": 331.0
+  },
+  "BADAS-3.0, camera speed, ten-window calibration": {
+   "method": "badas:fewshot",
+   "t_rel_pct": 12.7,
+   "ate_m": 228.0
+  },
+  "BADAS-3.0, sensor speed (reference)": {
+   "method": "badas:oracle",
+   "t_rel_pct": 23.8,
+   "ate_m": 347.0
+  },
+  "BADAS-3.0, camera speed + trajectory stitcher": {
+   "method": "badas:stitcher",
+   "t_rel_pct": 11.7,
+   "ate_m": 135.0
+  },
+  "BADAS-3.0, camera speed, ten-window calibration + trajectory stitcher": {
+   "method": "badas:stitcher_fewshot",
+   "t_rel_pct": 10.4,
+   "ate_m": 135.0
+  },
+  "BADAS-3.0, sensor speed + trajectory stitcher (reference)": {
+   "method": "badas:stitcher_oracle",
+   "t_rel_pct": 9.7,
+   "ate_m": 128.0
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "implementation": "CPython",
+  "version": "3.10.12",
+  "used_by": [
+    "harness/env/crashbench-venv.lock",
+    "redump/env/gpu-venv.lock",
+    "redump/env/install_gpu_venv.sh",
+    "rerender/env/carla-venv.lock"
+  ],
+  "channel": "python-build-standalone",
+  "release": "20230726",
+  "target": "x86_64-unknown-linux-gnu",
+  "asset": "cpython-3.10.12+20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+  "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20230726/cpython-3.10.12%2B20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+  "sha256": "a476dbca9184df9fc69fe6309cda5ebaf031d27ca9e529852437c94ec1bc43d3",
+  "sha256_source": "computed from a download on 2026-09-25; matches the release's SHA256SUMS",
+  "interpreter": "<unpack dir>/python/bin/python3.10",
+  "note": "20230726 is the last python-build-standalone release with 3.10.12 (20230826 ships 3.10.13). `uv python install 3.10.12` downloads from the same project and is an acceptable alternative; no uv version is pinned here, so the tarball above is the reference."
+}

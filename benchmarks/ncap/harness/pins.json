@@ -1,0 +1,70 @@
+{
+  "what": "Three of the four identities of this release are hf_tag, hf_dataset_commit and weights_revision, under inputs.ledgers. The fourth, the badas3 tag, is not recorded here because a file cannot know which tag it ships in: it is the pyproject.toml version, which equals the tag (tests/test_version.py), and `git describe --tags --exact-match`. hf_dataset_commit is what dataset_info(revision=hf_tag).sha returns, not the annotated-tag object id that list_repo_refs returns; redump/run.sh and rerender/run.sh stop when the tag no longer resolves to it. The rescoring harness that re-derives the fixed-commit CSVs under results/fixed_commit/ of the HF snapshot from the shipped scoring ledgers. No GPU, no frames, no re-simulation, and no checkout of badas-trajectory: the scorer is vendored under upstream/, and beside it the CARLA renderer rerender/run.sh runs, from the same commit.",
+  "upstream": {
+    "repo": "getnexar/badas-trajectory",
+    "commit": "1a792395dc0e379ea21fcaa330e5d5b4985de39f",
+    "subject": "ncap_bench_v3: the fixed-commit tables as one run of the scorer (#450)",
+    "date": "2026-09-22",
+    "note": "The commit results/SOURCE.md in the HF snapshot copies the CSVs from. It carries the #448 guards, and #450 rewrote the six result files as one run of the scorer -- before it, they were assembled from two and could not be reproduced as files."
+  },
+  "entrypoint": {
+    "path": "scripts/ncap_bench_fixed_commit.py",
+    "sha256": "e4b7d3cc6bc6d748dc33ee29cdb37f65f8607e28d370c5d6b51d8937830e97e8",
+    "vendored_copy": "upstream/scripts/ncap_bench_fixed_commit.py",
+    "offsets_s": [
+      0.5,
+      0.25,
+      0.0
+    ],
+    "note": "The file that runs. upstream/MANIFEST.json lists every vendored file with its sha256; check_upstream.py checks them before rederive.sh or redump/run.sh runs anything."
+  },
+  "inputs": {
+    "ledgers": {
+      "hf_repo": "nexar-ai/badas3-bench-ncap-crash-avoidance",
+      "hf_tag": "v1.6-cvpr",
+      "hf_dataset_commit": "4e0682b7c2c65ccf3b88ea472553ef28d5bc6f54",
+      "weights_revision": "3.10.0",
+      "weights_sha256": "ef0e12517cbea460e644e8aa6153f52923306b1cc7651fc74ed5551688c011c7",
+      "hf_path": "results/<row>/score/ledger.jsonl",
+      "layout": "<row>/score/ledger.jsonl",
+      "sha256_list": "results/s3_file_sha256.txt",
+      "rows": [
+        "full_brake",
+        "badas3_3_2_0",
+        "badas3_3_2_0_3cam150",
+        "exp002",
+        "exp002_3cam150",
+        "alpamayo2_super_6cam",
+        "alpamayo_15_4cam",
+        "alpamayo_r1_4cam",
+        "qwen_drive_sft_3cam",
+        "qwen_drive_rl_3cam",
+        "simwam_sft",
+        "simwam_rl"
+      ],
+      "copied_from": "<internal storage>/ncap-twins/v3/rows"
+    },
+    "from_this_repo": {
+      "note": "Formerly read from a badas-trajectory checkout; now the first two come from the HF snapshot (results/) and the grid from upstream/. The sha256s are unchanged.",
+      "benchmarks/ncap_bench_v3/cells.json": "478441a46adc8ebc0284ec8533594b1e390c0630c421912566e2f157dd0a696d",
+      "benchmarks/ncap_bench_v3/rig_observability.csv": "82b31ef2105ab1be15fef9774423975f0371af7698407e95f8296aaae06eb611",
+      "docs/protocol/cafc_v12/ncap_certification_grid.csv": "ea5301260db96390e65419af6e7505330b352aa45a23b624afe3c812765915a4"
+    }
+  },
+  "outputs": {
+    "dir": "results/fixed_commit",
+    "files": {
+      "fixed_commit_lc0.5.csv": "85737e0481f8773b8723adbc8f7f4b8834c1a9c0ef27345c8fedba857c9ebcc9",
+      "fixed_commit_lc0.5_family.json": "d84b9dedff7adb23901e333ebc28831b9fdb197013b46d2fc7a0d414493052ab",
+      "fixed_commit_lc0.25.csv": "ebb59248988c17f9e5863c060e543e0d19eb831078fd542409a672753184e4e7",
+      "fixed_commit_lc0.25_family.json": "b773f84f3d63c16c74bab2033c15353ef8e987fb72c8be85322aa459cc9b0e76",
+      "fixed_commit_lc0.csv": "a2597ce002018646417fb7c67f21a1390c10b32307cce910bcc4dfed72503297",
+      "fixed_commit_lc0_family.json": "ba82deaef15c332159525d318d58c96071384a6d1ab3051f68d01ed90d7e5f43"
+    }
+  },
+  "env": {
+    "lockfile": "env/crashbench-venv.lock",
+    "python": "3.10.12",
+    "note": "The box's scoring venv, which rederive.sh runs in and which reproduces every value in the shipped tables. Only numpy, pandas, scipy and shapely are reached on this path; the rest is the venv as it stands."
+  }
+}

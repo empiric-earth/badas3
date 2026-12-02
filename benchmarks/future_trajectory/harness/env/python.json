@@ -1,0 +1,106 @@
+{
+  "_note": "Three interpreters: `rescore` for level-1 re-scoring (env/rescore-venv.lock), `kway` for re-running the four BADAS-3.0 + K-way rows (env/kway-venv.lock), `recut` for rebuilding the six public v3 sets from upstream (env/recut-venv.lock). The README's Environment section has the install commands for the first two; recut/README.md has the third, and the pinned Google Cloud SDK (`cloudsdk`) that the Waymo fetch needs.",
+  "interpreters": {
+    "rescore": {
+      "implementation": "CPython",
+      "version": "3.10.19",
+      "used_by": [
+        "env/rescore-venv.lock"
+      ],
+      "channel": "python-build-standalone",
+      "release": "20260211",
+      "target": "x86_64-unknown-linux-gnu",
+      "asset": "cpython-3.10.19+20260211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260211/cpython-3.10.19%2B20260211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "sha256": "0e16ab6f0f966475ae907e739dbc2001e97b9bdd6c9e3ee9233b76c0fcf34c2c",
+      "sha256_source": "the release's published asset digest; a download on 2026-10-05 matched it",
+      "dir": "py-rescore",
+      "interpreter": "py-rescore/python/bin/python3.10",
+      "note": "3.10.19 is the CPython of the environments that produced the rows (HF env/local_badas.txt, env/mn5_badas.txt). 20260211 is the last python-build-standalone release with 3.10.19 (later releases ship 3.10.20+). `uv python install 3.10.19` downloads from the same project and is an acceptable alternative; no uv version is pinned here, so the tarball above is the reference."
+    },
+    "kway": {
+      "implementation": "CPython",
+      "version": "3.10.12",
+      "used_by": [
+        "env/kway-venv.lock"
+      ],
+      "channel": "python-build-standalone",
+      "release": "20230726",
+      "target": "x86_64-unknown-linux-gnu",
+      "asset": "cpython-3.10.12+20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20230726/cpython-3.10.12%2B20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "sha256": "a476dbca9184df9fc69fe6309cda5ebaf031d27ca9e529852437c94ec1bc43d3",
+      "sha256_source": "the release's published .sha256 file; a download on 2026-10-06 matched it, and so does the ncap arm's pin of the same asset (benchmarks/ncap_crash_avoidance/harness/env/python.json)",
+      "dir": "py-kway",
+      "interpreter": "py-kway/python/bin/python3.10",
+      "note": "3.10.12 is the CPython of the venv that ran the four K-way rows (Ubuntu 22.04's system python3, a different build of the same version). 20230726 is the last python-build-standalone release with 3.10.12 (20230826 ships 3.10.13). A venv from this build with env/kway-venv.lock reproduces the shipped nuScenes camera-v0 and sensor-v0 K-way ledgers bit for bit (#98)."
+    },
+    "recut": {
+      "implementation": "CPython",
+      "version": "3.10.12",
+      "used_by": [
+        "env/recut-venv.lock"
+      ],
+      "channel": "python-build-standalone",
+      "release": "20230726",
+      "target": "x86_64-unknown-linux-gnu",
+      "asset": "cpython-3.10.12+20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20230726/cpython-3.10.12%2B20230726-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "sha256": "a476dbca9184df9fc69fe6309cda5ebaf031d27ca9e529852437c94ec1bc43d3",
+      "sha256_source": "the release's published .sha256 file; a download on 2026-10-06 matched it, and so does the ncap arm's pin of the same asset (benchmarks/ncap_crash_avoidance/harness/env/python.json)",
+      "dir": "py-recut",
+      "interpreter": "py-recut/python/bin/python3.10",
+      "note": "The same asset as `kway`. recut/recut.py runs the badas3 builders, and recut-venv.lock keeps the K-way versions of every package they share (numpy, opencv-python-headless, pyarrow, pandas, boto3) so the pixels before the encoder come from the same code; it adds only imageio-ffmpeg. No torch: recut.py imports badas3.eval without badas3/__init__.py.",
+      "ffmpeg": {
+        "source": "imageio-ffmpeg==0.6.0 (PyPI), the static ffmpeg bundled in the wheel; the only ffmpeg the re-cut uses",
+        "select": "IMAGEIO_FFMPEG_EXE=$(venv-recut/bin/python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())'); never PATH",
+        "wheels": {
+          "manylinux2014_x86_64": {
+            "file": "imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl",
+            "sha256": "c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282",
+            "bundles": "ffmpeg-linux-x86_64-v7.0.2: FFmpeg 7.0.2 static, libavformat 61.1.100, x264 core 164 r3191 4613ac3 (the reference; `binary` below)"
+          },
+          "manylinux2014_aarch64": {
+            "file": "imageio_ffmpeg-0.6.0-py3-none-manylinux2014_aarch64.whl",
+            "sha256": "1d47bebd83d2c5fc770720d211855f208af8a596c82d17730aa51e815cdee6dc"
+          },
+          "macosx_11_0_arm64": {
+            "file": "imageio_ffmpeg-0.6.0-py3-none-macosx_11_0_arm64.whl",
+            "sha256": "b1ae3173414b5fc5f538a726c4e48ea97edc0d2cdc11f103afee655c463fa742",
+            "bundles": "ffmpeg-macos-aarch64-v7.1: FFmpeg 7.1, libavformat 61.7.100, x264 core 164 r3190 7ed753b; binary sha256 6d175a4743ca50256e89a8cdd731100f9cee33bd79aeea46894d209410dc6617"
+          },
+          "macosx_10_9_x86_64": {
+            "file": "imageio_ffmpeg-0.6.0-py3-none-macosx_10_9_intel.macosx_10_9_x86_64.whl",
+            "sha256": "9d2baaf867088508d4a3458e61eeb30e945c4ad8016025545f66c4b5aaef0a61"
+          }
+        },
+        "wheel_sha256_source": "PyPI's published digests; the Linux x86_64 wheel pip downloaded on 2026-10-06 installed the binary below",
+        "binary": {
+          "target": "x86_64-unknown-linux-gnu",
+          "path": "<venv>/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+          "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+          "version": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/",
+          "libavformat": "61.1.100",
+          "libavcodec": "61.3.100",
+          "x264": "x264 - core 164 r3191 4613ac3"
+        },
+        "note": "Linux x86_64 is the reference platform. The wheels bundle different builds (the two checked are listed under `bundles`), so a re-cut checks the binary's sha256, not only the wheel's, and states its platform if it is not Linux x86_64. No public build matches all four encoders of the shipped cut (recut/encoder_fingerprint.json), so tier C is a fidelity floor (recut/encoder_fidelity.json)."
+      }
+    },
+    "cloudsdk": {
+      "implementation": "Google Cloud SDK",
+      "version": "588.0.0",
+      "used_by": [
+        "recut/recut.py fetch waymo"
+      ],
+      "target": "linux-x86_64",
+      "asset": "google-cloud-cli-588.0.0-linux-x86_64.tar.gz",
+      "url": "https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-588.0.0-linux-x86_64.tar.gz",
+      "sha256": "e38ceac43022bb5a4d94d5a4a9c9c51f90f28c910b59a018ae07011e220c4412",
+      "sha256_source": "computed from a download of the URL above on 2026-10-07; Google publishes no digest for the rapid channel archives",
+      "binary": "<unpack dir>/google-cloud-sdk/bin/gcloud",
+      "select": "RECUT_GCLOUD=<unpack dir>/google-cloud-sdk/bin/gcloud, or --gcloud; the PATH gcloud is never used",
+      "note": "Not a Python interpreter: it sits beside the three because the Waymo fetch needs it and nothing else in the release does. 588.0.0 is the SDK of the #118 rebuild (its gcloud --version reported Google Cloud SDK 588.0.0, bundled-python3-unix 3.14.7, core 2026.10.02, gcloud-crc32c 1.0.0). The #118 box unpacked an archive downloaded on 2026-10-06 that was 8 bytes smaller than this one (88,024,900 against 88,024,908 bytes), so its sha256 differs from this archive's; both report 588.0.0, and the versioned URL above is the closest still-downloadable match. The SDK ships its own Python, so no interpreter above is used to run gcloud. No install.sh run is needed: the unpacked bin/gcloud runs in place. gsutil, which the same archive contains, is not used (it ignores the placed application-default credential)."
+    }
+  }
+}

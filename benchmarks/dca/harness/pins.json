@@ -1,0 +1,86 @@
+{
+  "what": "Three of the four identities of this release are hf_tag, hf_dataset_commit and weights_revision, under inputs. The fourth, the badas3 tag, is not recorded here because a file cannot know which tag it ships in: it is the pyproject.toml version, which equals the tag (tests/test_version.py), and `git describe --tags --exact-match`. hf_dataset_commit is what dataset_info(revision=hf_tag).sha returns, not the annotated-tag object id that list_repo_refs returns. It is the commit of the dataset cut v1.1-cvpr, made before badas3 3.6.0 was tagged (docs/RELEASING.md): the card at that commit names 3.6.0 and the weights revision, and rederive.sh and redump/run.sh stop when the tag no longer resolves to it. The rescoring harness that re-derives the five result files of the HF snapshot (results/) from the shipped plans and annotated tracks. No GPU, no video, and no checkout of badas-trajectory: the scorer is vendored under upstream/.",
+  "upstream": {
+    "repo": "getnexar/badas-trajectory",
+    "commit": "bec81a2c3a025ebe993b4a4bea529bf292ed40ff",
+    "subject": "Merge pull request #462 from getnexar/develop (master after #458, #459 and #461: DCA-Bench and its external rows)",
+    "date": "2026-10-11",
+    "note": "upstream/MANIFEST.json lists every vendored file with its sha256; check_upstream.py checks them before rederive.sh runs anything."
+  },
+  "entrypoints": {
+    "controls_and_badas3_rows": "scripts/dca_bench_score.py",
+    "external_rows": "scripts/dca_bench_sampled_rows.py score",
+    "plans_gpu_only": "scripts/dca_bench_plans.py",
+    "vendored_under": "upstream/",
+    "note": "dca_bench_plans.py needs a GPU and the badas3 package; rederive.sh never runs it. External rows: alpamayo_r1_front, alpamayo2_super_front, qwen_drive_rl_argmax, qwen_drive_sft_argmax, simwam_sft_argmax, alpamayo_15_front, simwam_rl_argmax."
+  },
+  "inputs": {
+    "hf_repo": "nexar-ai/badas3-bench-dca",
+    "hf_tag": "v1.4-cvpr",
+    "hf_dataset_commit": "854618f53823fd7a26562e19a40fd7b8f4146954",
+    "weights_revision": "3.10.0",
+    "weights_sha256": "ef0e12517cbea460e644e8aa6153f52923306b1cc7651fc74ed5551688c011c7",
+    "prefixes": {
+      "final100": "final100_2026-10-08_clean",
+      "external": "external_2026-10-08"
+    },
+    "read_paths": [
+      "roster.csv",
+      "roster_freeze.json",
+      "frozen_thresholds.json",
+      "external_plans_SHA256SUMS",
+      "final100_2026-10-08_clean/SHA256SUMS",
+      "final100_2026-10-08_clean/T/",
+      "final100_2026-10-08_clean/plans/",
+      "external_2026-10-08/plans/"
+    ],
+    "files_sha256": {
+      "roster.csv": "c6e48bf57613074178c70d1e352b3e82ff1dec190c07ead1bed264d293b9f3bb",
+      "roster_freeze.json": "b4bdbd787b06ee567874bc66de2b07f7242f2303f863b300ef4b2a3d5280043e",
+      "frozen_thresholds.json": "cd6f36eafce7e6c4eb9fa73932be45dfcb88ec1946364b93ac8fde9c2139bfde",
+      "final100_2026-10-08_clean/SHA256SUMS": "ffb79cd57a626bd9fceba6ac80ff7c8569e8c81dd839b540153fd0578bd3a1db",
+      "external_plans_SHA256SUMS": "1b1608dbed8a76db4b67aa988b2c9c6a66d2fe9f72a77a98b3e3cb4912638ff5"
+    },
+    "note": "final100_2026-10-08_clean/SHA256SUMS (already on HF at v1.0-cvpr) lists T/, plans/ and videos/ of the cleaned prefix; rederive.sh checks the first two (the videos are not read: no frames are scored). external_plans_SHA256SUMS lists the 700 external plan arrays. The roster sha256 prefix c6e48bf57613 is the freeze of 2026-10-08."
+  },
+  "outputs": {
+    "dir": "results",
+    "files": {
+      "summary.csv": "195aaa35734eacfad9c69ca409d673cf6f8c82b39e93ae42acc52ecb24915431",
+      "summary.json": "e756ef83248eb5b3b959a153cb20f96d7e2f656c08a1ff0a1d0a37725500538a",
+      "scores.csv": "026f10e3053b3c59604806a23a29896dad28323d884494d16f9a61f5f8beb64f",
+      "external/summary.csv": "b8d2ab83140c67103ef8c75256c9dab19bd4cb34b1932529caa0642e186d85ef",
+      "external/per_draw.csv": "7acf148c292dfd5120ed578a79fecf76003e7d1e11d8145110d94f8584de3c3b"
+    },
+    "note": "Eleven rows over 100 clips: two controls, two badas3 rows (one forward pass, two picks), seven external rows that are re-score-only."
+  },
+  "env": {
+    "same_as": "../../ncap/harness/env",
+    "lockfile": "../../ncap/harness/env/crashbench-venv.lock",
+    "python_pin": "../../ncap/harness/env/python.json",
+    "python": "3.10.12",
+    "note": "The ncap harness's scoring venv, referenced and not copied: this path imports only numpy, pandas and shapely (no scipy), all pinned there, and a second copy could drift. rederive.sh reads both files from the same checkout."
+  },
+  "twins": {
+    "what": "The hazard-free twins (benchmarks/dca/twins/README.md). rederive.sh checks every file twins_SHA256SUMS lists and the two Kaggle label files, re-derives selection.csv with select_twins.py from the tracks and the labels, re-scores every row on its incidents and twins with score_pairs.py, and compares the four outputs byte for byte with these sha256s and with the snapshot's (selection.csv under the twins prefix, the rest under results/twins/).",
+    "prefix": "twins_2026-11-18",
+    "public_prefix": "public_2026-11-18",
+    "sums": "twins_SHA256SUMS",
+    "sums_sha256": "452d653f2f1d08058a2fbb1ed1f717fc74a8fd407de63921ca9654c2385162cd",
+    "kaggle_labels": {
+      "repo": "nexar-ai/nexar_collision_prediction",
+      "revision": "7535d0656dac31d7da2846913bb69c6331d2a70a",
+      "files_sha256": {
+        "test-public/positive/metadata.csv": "780f8679d37fbbb66ea3e5d233143de63ae26b027be9f4ecdeff51281cb5b25b",
+        "test-private/positive/metadata.csv": "29d1e449e96f4af8df1f0ec98088ffde0b5054c76c725e6e0ace9c640e701fd5"
+      }
+    },
+    "outputs": {
+      "selection.csv": "c22e578670b39ec5e8ac260f3ed2622201557928db446071fac65576d27ff9f3",
+      "per_window.csv": "5c04227e9067fbea9ea772698e411894a185bee2d0c0d81028ca71909571e957",
+      "summary.csv": "de4ded6b4427f27120841d72f5c74ac01da06b47cd3e0ced1395fcb227d72c04",
+      "summary.json": "a53b824df4a141e1f9d161dd3aff8f9996b04b0611e25a898bb51444d53cc68a"
+    },
+    "rows": "eleven rows over 100 incidents and 89 twins, every model row from the public clips: two controls, the two BADAS-3.0 rows, the seven external planners (benchmarks/dca/external/)"
+  }
+}

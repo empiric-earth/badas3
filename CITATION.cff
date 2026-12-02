@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use BADAS-3.0, please cite the paper below."
+title: "BADAS-3.0"
+type: software
+version: "3.14.13"
+date-released: "2026-12-01"
+authors:
+  - name: "Empiric Earth"
+license: Apache-2.0
+repository-code: "https://github.com/empiric-earth/badas3"
+url: "https://huggingface.co/empiricearth/badas-3.0"
+keywords: [driving, trajectory-prediction, ego-motion, collision-risk, video]
+preferred-citation:
+  type: article
+  title: "BADAS-3.0: Real-Time Driving Perception and Planning from One Camera"
+  authors:
+    - family-names: "Goldshmidt"
+      given-names: "Roni"
+    - family-names: "Scott"
+      given-names: "Hamish"
+    - family-names: "Niccolini"
+      given-names: "Lorenzo"
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.26294"
+  url: "https://arxiv.org/abs/2611.26294"

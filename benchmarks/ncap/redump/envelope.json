@@ -1,0 +1,24 @@
+{
+ "what": "The spread seven redumps showed, as redump/README.md states it under 'What a redump reproduces'. envelope.py reads it against a fresh redump_check.json.",
+ "note": "Observed ranges, not bounds: those are the largest differences seen so far, not a limit.",
+ "source": [
+  "redump/redump_check.json (the first redump)",
+  "redump/runs/gpuA-2026-09-24-1/redump_check.json",
+  "redump/runs/gpuA-2026-09-24-2/redump_check.json",
+  "redump/runs/gpuA-2026-09-24-3/redump_check.json",
+  "redump/runs/l4-2026-10-12/redump_check.json",
+  "redump/runs/cleanroom-l4-2026-10-12-r1/redump_check.json (353 and 351 pairs unchanged, the 150 deg lc 0 mean moved by 0.0085; it reproduces the earlier clean-room run #39, whose own record was never committed)"
+ ],
+ "pairs_unchanged": {
+  "what": "of 356 pairs, those whose crash_twin_avoided, nocrash_twin_intervened and paired_pass all match the shipped pairs.csv",
+  "rows": {
+   "badas3_3_2_0": {"min": 352, "max": 353, "max_note": "353 is the shipped record runs/cleanroom-l4-2026-10-12-r1; 352 is runs/l4-2026-10-12 and the first redump"},
+   "badas3_3_2_0_3cam150": {"min": 351, "max": 355, "min_note": "351 is the shipped record runs/cleanroom-l4-2026-10-12-r1; 355 is runs/l4-2026-10-12 and the first redump"}
+  }
+ },
+ "max_abs_mean_move": {
+  "what": "|new - shipped| of the fixed-commit mean (norm), each row at each offset; the README states one figure, 0.0085, for all of them",
+  "offsets": {"lc-0.5": 0.0085, "lc-0.25": 0.0085, "lc-0": 0.0085},
+  "note": "0.0085 is the shipped record runs/cleanroom-l4-2026-10-12-r1; the other shipped records, runs/l4-2026-10-12 among them, give 0.0049."
+ }
+}

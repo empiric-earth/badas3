@@ -1,0 +1,30 @@
+# The environment rerender/run.sh's render stage runs in (--carla-python), captured with
+# `pip freeze` on the dev box's CARLA venv. CPython 3.10.12, Ubuntu 22.04, x86_64. The
+# renderer reaches carla, numpy, opencv, pandas and pyarrow; shapely is in the venv and
+# not on this path. No torch: the render stage never loads a model.
+#
+# `carla` is not on PyPI at this version. The wheel ships inside the CARLA 0.9.16
+# release archive (https://github.com/carla-simulator/carla/releases/tag/0.9.16), at
+# PythonAPI/carla/dist/carla-0.9.16-cp310-cp310-manylinux_2_31_x86_64.whl next to the
+# CarlaUE4.sh that run.sh --carla points at. So:
+#
+#   python3.10 -m venv venv
+#   venv/bin/pip install <CARLA_0.9.16>/PythonAPI/carla/dist/carla-0.9.16-cp310-cp310-manylinux_2_31_x86_64.whl
+#   venv/bin/pip install -r carla-venv.lock      (the carla line below then already holds)
+#
+# Expected difference: `pip freeze` in a venv built this way prints the carla line as
+# `carla @ file:///.../carla-0.9.16-cp310-cp310-manylinux_2_31_x86_64.whl`, not
+# `carla==0.9.16`, so a literal diff of the freeze against this file fails on that one
+# line. Compare with that line excluded, e.g.
+#   diff <(venv/bin/pip freeze | grep -v '^carla ') <(grep -v '^\(#\|carla==\)' carla-venv.lock)
+#
+carla==0.9.16
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+pandas==2.3.3
+pyarrow==25.0.1
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+shapely==2.1.2
+six==1.17.0
+tzdata==2026.3

@@ -1,0 +1,184 @@
+{
+ "issue": 117,
+ "shipped": "v1.10-cvpr data/v3/{gold-eval-644,chunk99-eval-100}.manifest.parquet",
+ "upstream": {
+  "repo": "nvidia/PhysicalAI-Autonomous-Vehicles",
+  "revision": "33f9bf447ed3bcb7d545ce13f4226f824214fafb",
+  "files": "recut/<set>.sources.tsv",
+  "same_bytes_at": "every file the two sets read is byte-identical at 33f9bf44 (main), 26.09, 26.03 and 2778e29c; camera zips, online egomotion zips and clip_index.parquet also at 25.10 and back to the 2025-11-29 re-release 39a1cd3d; the offline egomotion label first appears 2026-03-10"
+ },
+ "recipe": {
+  "label": "<uuid>.egomotion.offline.parquet if the clip has one, else <uuid>.egomotion.parquet (online)",
+  "grid": "pose k = 0..83 of window w at t_cam0 + w + 0.1 k s on the label clock; t_cam0 = first row of <uuid>.camera_front_wide_120fov.timestamps.parquet (us, from the camera zip); t_cam0 ranges from -0.164 to +0.033 s over the 744 clips",
+  "clamp": "query times clipped to [label t first, label t last]; only the first poses of w=0 windows are affected",
+  "interpolation": "badas3/eval/windows.py@db626280 interp_poses: np.interp positions, slerp rotations",
+  "rebase": "windows.rebase_se3_to_frame0 (present[0] = identity, xyz + quat xyzw)",
+  "dtype": "float32",
+  "checked_with": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python": "3.12.15"
+  }
+ },
+ "label_per_set": {
+  "chunk99-eval-100": {
+   "offline": 100,
+   "online": 0
+  },
+  "gold-eval-644": {
+   "offline": 473,
+   "online": 171,
+   "note": "the 171 clips have no offline label upstream; they are exactly the 171 clips encoded with Lavf62.3.100 (FFmpeg 8.0) in encoder_fingerprint.json, so gold-eval-644 was built in two batches"
+  }
+ },
+ "provenance_claims_checked": {
+  "EVALUATION.md section 3 and physicalai.py docstring": "say the shipped poses came from NVIDIA's physical_ai_av interpolator on the ONLINE label. Not so: 1,673 of 1,844 windows match the OFFLINE label to float32 rounding, and the other 171 match the online label through linear interpolation, not physical_ai_av",
+  "physical_ai_av": "not used for the shipped poses and not needed to rebuild them. It cannot load the offline label at all (EgomotionState.from_egomotion_df needs vx..az, curvature). Its default interpolator (cubic-spline translation, slerp) on the online label, same grid: 1.4e-4 m max on the 171 online windows, 0.25-0.28 m median on the offline-label windows. No version of it is recorded with the manifests; the Alpamayo baseline environment freeze in the operator mirror's env/ (physical_ai_av==0.2.2) is the Alpamayo baseline environment, not the cut's",
+  "db626280 port as written": "anchor 2.0 + w on the label clock (grid start 0.1 + w) instead of t_cam0 + w, offline label, no clamp. Against the shipped poses: median 0.94 m (chunk99) and 0.82 m (gold, offline windows) max position error per window, up to 7.5 m. The 0.07 to 0.27 s grid shift (0.1 s - t_cam0) is the whole difference"
+ },
+ "recommendation": {
+  "tier_B": "exact to float32 rounding, not bit-identical",
+  "epsilon_pose_m": 0.0001,
+  "basis": "measured max |dx|,|dy|,|dz| over all 1,844 windows is 2.67e-05 m (a few float32 ulps at 100 m); 1e-4 m gives about 4x headroom. Quaternion components agree to 3e-7",
+  "bit_identity": "about 56% of poses (86,659 / 154,896) are bit-identical; the rest differ by a few float32 ulps. The float32 arithmetic order of the original cut is not recorded, so bit identity is not a target"
+ },
+ "measured": {
+  "all_1844": {
+   "windows": 1844,
+   "windows_clamped": 181,
+   "pos_absmax_m": {
+    "max": 2.6702880859375e-05,
+    "p50": 7.450580596923828e-09,
+    "p90": 4.76837158203125e-07,
+    "p99": 7.62939453125e-06
+   },
+   "pos_l2max_m": 3.283000081020712e-05,
+   "quat_absmax": 2.980232238769531e-07,
+   "windows_bit_exact": 24,
+   "poses_bit_exact": 86659,
+   "poses": 154896,
+   "worst_window": {
+    "uuid": "a29cd1fe-23a4-4e1a-887e-2271a2474dcb",
+    "window_idx": 11
+   }
+  },
+  "chunk99-eval-100": {
+   "all": {
+    "windows": 1200,
+    "windows_clamped": 100,
+    "pos_absmax_m": {
+     "max": 2.6702880859375e-05,
+     "p50": 1.4901161193847656e-08,
+     "p90": 1.9073486328125e-06,
+     "p99": 7.62939453125e-06
+    },
+    "pos_l2max_m": 3.283000081020712e-05,
+    "quat_absmax": 2.980232238769531e-07,
+    "windows_bit_exact": 6,
+    "poses_bit_exact": 49436,
+    "poses": 100800,
+    "worst_window": {
+     "uuid": "a29cd1fe-23a4-4e1a-887e-2271a2474dcb",
+     "window_idx": 11
+    }
+   },
+   "egomotion.offline": {
+    "windows": 1200,
+    "windows_clamped": 100,
+    "pos_absmax_m": {
+     "max": 2.6702880859375e-05,
+     "p50": 1.4901161193847656e-08,
+     "p90": 1.9073486328125e-06,
+     "p99": 7.62939453125e-06
+    },
+    "pos_l2max_m": 3.283000081020712e-05,
+    "quat_absmax": 2.980232238769531e-07,
+    "windows_bit_exact": 6,
+    "poses_bit_exact": 49436,
+    "poses": 100800,
+    "worst_window": {
+     "uuid": "a29cd1fe-23a4-4e1a-887e-2271a2474dcb",
+     "window_idx": 11
+    }
+   }
+  },
+  "gold-eval-644": {
+   "all": {
+    "windows": 644,
+    "windows_clamped": 81,
+    "pos_absmax_m": {
+     "max": 9.5367431640625e-06,
+     "p50": 0.0,
+     "p90": 1.1920928955078125e-07,
+     "p99": 3.40461730957036e-06
+    },
+    "pos_l2max_m": 1.225016839853776e-05,
+    "quat_absmax": 2.384185791015625e-07,
+    "windows_bit_exact": 18,
+    "poses_bit_exact": 37223,
+    "poses": 54096,
+    "worst_window": {
+     "uuid": "d65df897-910c-4bf9-a5a6-0cc6caee49b6",
+     "window_idx": 4
+    }
+   },
+   "egomotion": {
+    "windows": 171,
+    "windows_clamped": 0,
+    "pos_absmax_m": {
+     "max": 4.76837158203125e-07,
+     "p50": 0.0,
+     "p90": 0.0,
+     "p99": 5.662441253662211e-08
+    },
+    "pos_l2max_m": 4.76837158203125e-07,
+    "quat_absmax": 9.313225746154785e-10,
+    "windows_bit_exact": 16,
+    "poses_bit_exact": 14165,
+    "poses": 14364,
+    "worst_window": {
+     "uuid": "a6561bdf-df33-4a15-aa72-1e6bc9af3d63",
+     "window_idx": 3
+    }
+   },
+   "egomotion.offline": {
+    "windows": 473,
+    "windows_clamped": 81,
+    "pos_absmax_m": {
+     "max": 9.5367431640625e-06,
+     "p50": 3.725290298461914e-09,
+     "p90": 2.384185791015625e-07,
+     "p99": 5.569458007812422e-06
+    },
+    "pos_l2max_m": 1.225016839853776e-05,
+    "quat_absmax": 2.384185791015625e-07,
+    "windows_bit_exact": 2,
+    "poses_bit_exact": 23058,
+    "poses": 39732,
+    "worst_window": {
+     "uuid": "d65df897-910c-4bf9-a5a6-0cc6caee49b6",
+     "window_idx": 4
+    }
+   }
+  }
+ },
+ "recipe_4cam": {
+  "what": "the t0-anchored 4cam cut of gold-eval-644 (ids with a t0_s column), the window A2S 34B, Alpamayo R1 10B and Alpamayo 1.5 ran at NVIDIA's fixed anchor; recut.py PhysicalAI.window_t0 (3.8.0)",
+  "shipped": "v1.15-cvpr data/4cam/gold-eval-644.manifest.parquet (private mirror)",
+  "label": "<uuid>.egomotion.parquet (online) for every clip, never the offline label",
+  "clock": "the label's own timestamps / 1e6, absolute; t0 = t0_s (5.1) on it",
+  "grid": "16 present poses (t0 - 1.5 s .. t0, last = t0) and 64 future poses (t0 + 0.1 s .. t0 + 6.4 s), 0.1 s apart",
+  "interpolation": "scipy.interpolate.CubicSpline (not-a-knot) on x, y, z and scipy.spatial.transform.Slerp on xyzw quaternions; linear interpolation: max 1.4e-4 m, 9 of 644 above 1e-4 m",
+  "frame": "the frame at t0 (present[-1] = identity): R0^-1 (p - p0), q0^-1 q, w >= 0, float32",
+  "why_not_v3": "the v3 window is the one nearest the NVIDIA event t0 (window_idx 0..10), the shipped 4cam window is at 5.1 s for every clip: 0 of 644 future-pose GTs are equal, 161 uuids share window_idx 0",
+  "check": {
+   "windows": 644,
+   "position_max_abs_m": 0.0,
+   "quat_max_abs": 3.7e-08,
+   "within_1e-4_m": "644/644",
+   "environment": "L4 box, CPython 3.10.12 (python.json recut, python-build-standalone 20230726) with harness/env/recut-venv.lock, scipy 1.15.3; upstream at nvidia/PhysicalAI-Autonomous-Vehicles 33f9bf44, files per recut/gold-eval-644.sources.tsv",
+   "reference": "v1.15-cvpr data/4cam/gold-eval-644.manifest.parquet (private mirror)",
+   "note": "positions are bit-identical after the float32 cast; the same result on a Mac (CPython 3.13, scipy 1.17)"
+  }
+ }
+}

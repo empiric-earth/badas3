@@ -1,0 +1,73 @@
+{
+  "what": "Three of the four identities of this release are hf_tag, hf_dataset_commit and weights_revision, under inputs. The fourth, the badas3 tag, is not recorded here because a file cannot know which tag it ships in: it is the pyproject.toml version, which equals the tag (tests/test_version.py), and `git describe --tags --exact-match`. hf_dataset_commit is what dataset_info(revision=hf_tag).sha returns, not the annotated-tag object id that list_repo_refs returns. The harness reads the `public` block by default: level 1 re-scores the shipped predictions against ground truth the user rebuilt from upstream, with the metric vendored under upstream/. No GPU, no video, no checkout of the internal results repository. Anything that needs the private repo takes --operator and reads the `operator` block; `inputs` is what that operator path pins (the private snapshot's tars, the weights revision and the env locks).",
+  "upstream": {
+    "repo": "Nexar internal results repository (private)",
+    "path": "harness/bench_argmax/bench.py",
+    "commit": "402fdd281721a78d0c009c07717345d4ea31ea56",
+    "date": "2026-09-08",
+    "subject": "benchmarks: golden files point at the HF mirror; harness snapshot",
+    "note": "Not a badas-trajectory file: the metric the rows used is the cluster harness snapshot kept in the results repo, last changed at this commit (badas-trajectory master bec81a2c has only an older evaluation/bench.py without rate_hz). upstream/MANIFEST.json lists the vendored file with its sha256; check_upstream.py and rescore_check.py check it before anything is scored."
+  },
+  "entrypoints": {
+    "level_1": "python -m badas3.eval prepare <adapter> --set <set> --poses-only --raw <upstream> --out <rebuilt> (and, for gold-eval-644, the set gold-eval-644.4cam), then rescore_check.py --hf <snapshot> --rebuilt <rebuilt>",
+    "level_1_operator": "rescore_check.py --operator --hf <snapshot>",
+    "level_2": "python -m badas3.eval prepare <adapter> --set <set> --raw <upstream> --out <cuts> --ffmpeg <pinned>, or recut/recut.py build <set> (the re-cut with clips; the operator's gate is recut_check.py, recut_measure.py)",
+    "level_3": "rerun/run.sh --bench <cuts> --compare hf (the K-way re-run on your cuts, gated by golden means, recut_check.py --tiers ABD)",
+    "operator_rerun": "rerun/run.sh --bench <cuts> --operator --compare operator (the re-run on the prepared cuts, then rescore_check.py --operator --rerun and a byte comparison of the predictions)",
+    "operator_rerun_compare": "rerun_compare.py, rescore_check.py --operator --rerun <dir> --hf <snapshot>",
+    "vendored_under": "upstream/"
+  },
+  "public": {
+    "note": "the public dataset repo: golden.json (aggregates), our predictions for the six public sets, pose-free window ids, a card. No upstream data, no GT poses, no Nexar sets. Tagged by Nexar's internal upload tooling (2026-10-15); the card licence is Apache-2.0. The harness reads this block by default (step 4). v1.17-cvpr (badas3 3.8.0) is the second tag: it adds ids/gold-eval-644.4cam.ids.parquet for the three external planners' t0-anchored windows and leaves the 78 prediction files byte-identical to v1.16-cvpr (bc90b1e0). v1.22-cvpr (badas3 3.11.0) follows v1.19-cvpr: 84 prediction files, byte copies of the operator mirror's at v1.22-cvpr (the eight BADAS-3.0 rows re-run on the lens-matched clips of nuscenes, av2-sensor, av2-tbv and waymo; Alpamayo 2 Edge 2B new; every other file unchanged since v1.19-cvpr). v1.23-cvpr changes golden.json only: rescore.predictions_float16_tolerance_m re-measured for the eight BADAS-3.0 rows on the re-run predictions (v1.22-cvpr had kept the v1.19-cvpr values, and 7 of the 84 public cells re-scored outside them), and one sentence added to recut.tier_d_top1.caveat; predictions and ids are byte-identical to v1.22-cvpr. v1.24-cvpr (badas3 3.12.0) replaces the twelve prediction files of the two few-shot rows (BADAS-3.0 video, few-shot v0 and its K-way row), re-run under the one calibration rule (gated ratio, rule_version 2), with their float16 tolerances re-measured (11.0 mm); every other file is byte-identical to v1.23-cvpr. v1.25-cvpr (badas3 3.13.0) changes the card and golden.json's tags only: every number and every prediction and ids file is byte-identical to v1.24-cvpr. The Hugging Face org nexar-ai is empiricearth since 2026-11-16; the old repo names here redirect.",
+    "hf_repo": "nexar-ai/badas3-bench-future-trajectory",
+    "hf_tag": "v1.26-cvpr",
+    "hf_dataset_commit": "f440b8ba914b4220205af12a729d98986fc30e74",
+    "files_sha256": {
+      "golden.json": "d1ae924d2fe10cc449b763aa20acc53a4f2ed9b401a7c7161de20c20bb453994"
+    }
+  },
+  "inputs": {
+    "hf_tag": "v1.26-cvpr",
+    "hf_dataset_commit": "0c701451e28ae9f3710926a93b4d84b81aed9d7f",
+    "weights_revision": "3.10.0",
+    "weights_sha256": "ef0e12517cbea460e644e8aa6153f52923306b1cc7651fc74ed5551688c011c7",
+    "read_paths": [
+      "golden.json",
+      "results.tar",
+      "predictions.tar",
+      "env/",
+      "data/<cut>/<set>.manifest.parquet (only with --predictions)"
+    ],
+    "files_sha256": {
+      "golden.json": "54236318af51b17968aede47c5bdd8fcc7d448358121ef644918c9edb42a18ba",
+      "results.tar": "6c450b0e7b5413268df89ae55677ea7bc9eca2141af3cfdf4e4606979fbd0521",
+      "predictions.tar": "ff130d72e355b3d5818dba404c7a83d4749dbff6d4f4e8665737a0619306377c"
+    },
+    "note": "The tar digests are the LFS sha256 the Hub reports for v1.26-cvpr, byte-identical to v1.24-cvpr (the few-shot rows re-run under the gated-ratio rule; every other member as at v1.21-cvpr, which added the row Alpamayo 2 Edge 2B). These are the operator path's inputs (--operator reads the operator block for the repo, tag and commit, which equal hf_tag and hf_dataset_commit here): the private snapshot, whose golden.json still names the private repo. The public repo's golden.json is pinned under public.files_sha256."
+  },
+  "outputs": {
+    "cells": 84,
+    "note": "Public level 1 passes when all 84 public cells (14 rows over the six public sets) re-score from the shipped float16 predictions against the rebuilt ground truth, within golden.json rescore.predictions_float16_tolerance_m. A cell is scored against the manifest its own hf.ids names: the v3 window ids, or for the three external planners on gold-eval-644 ids/gold-eval-644.4cam.ids.parquet (t0-anchored 4cam cut, 3.8.0). The operator path (--operator) re-scores the same 84 cells exactly (3 dp) from their ledgers; the two Nexar sets (28 more cells) are internal and out of scope."
+  },
+  "env": {
+    "dir": "env",
+    "files_sha256": {
+      "python.json": "e03cef41ea074060237910aef56cfcf294ee83aa9c1b6a9b35fc797e03af0642",
+      "kway-venv.lock": "cdf45dc1a37870c719deffcdcb0ad3449966d4b3951c00c333468dedfdf9654e",
+      "recut-venv.lock": "b47c53d6ebfc0522e73c401d42cd8fd5c3b39278d1e4887462b3474d92fdbc38",
+      "rescore-venv.lock": "9b97b2a04b650c355d175f43e4dff319730163265984b4cea59c172daeb23dec"
+    },
+    "rescore": {
+      "python": "3.10.19",
+      "lockfile": "env/rescore-venv.lock",
+      "python_pin": "env/python.json"
+    },
+    "equal_to_hf": "tests/test_traj_pins.py checks that these four files are byte-equal to the env/ copy at hf_dataset_commit (skips offline), except the files listed under hf_copy_stale",
+    "hf_copy_stale": {
+      "kway-venv.lock": "8c202b737d2b443daaa257058337377d08671f96548ae72811bb2cef8dc56c50",
+      "recut-venv.lock": "f710d6db31d17098dea00f077a2e8e64189aeee86fcb21d2c3285c452d28ee95"
+    },
+    "hf_copy_stale_note": "The copy on v1.15-cvpr still pins the yanked charset-normalizer 3.4.8 (kway-venv.lock here: 3.4.9, #66) and lacks scipy (recut-venv.lock here: scipy==1.15.3, 3.8.0). The test accepts those two sha256s for those two files and nothing else. badas3 #68 (5d) re-uploads env/ and empties this object; the test then demands byte equality for all four.",
+    "note": "Canonical here; the dataset repo's env/ carries a copy. The nine freezes there (`local_*` and the cluster's) are provenance of the re-score-only rows and are not copied."
+  }
+}

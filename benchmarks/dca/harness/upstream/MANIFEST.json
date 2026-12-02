@@ -1,0 +1,43 @@
+{
+ "what": "Files copied from getnexar/badas-trajectory, at the paths they have there, so that rederive.sh, the dca eval task and the external planners' runner (benchmarks/dca/external/run.sh) run the pinned code without a checkout of that repo. check_upstream.py checks every file against this list before any of them runs.",
+ "upstream": {
+  "repo": "getnexar/badas-trajectory",
+  "commit": "bec81a2c3a025ebe993b4a4bea529bf292ed40ff",
+  "subject": "master after #458, #459 and #461 (DCA-Bench and its external rows)",
+  "date": "2026-10-11"
+ },
+ "note": "src/badas_autonomy/__init__.py inserts the directory two levels above it into sys.path so that upstream's legacy top-level modules import; nothing on the DCA path uses that. scripts/dca_bench_plans.py needs the badas3 package and a GPU and is run only by the dca eval task.",
+ "files": {
+  "scripts/dca_bench_plans.py": "92ef9ae6ae6cdf377bee18dbb28f0cbd00b3c787e0c1f7cef5ab04a5106fffb5",
+  "scripts/dca_bench_sampled_rows.py": "6cfc3f31a68e3b8238f8091809eb2e7c9d7f8cd7f2d7d9a1d40b507e82548137",
+  "scripts/dca_bench_score.py": "9333c92ae3b72cb414b85eac9f3b2ea2eaf025e88fbf99a2d0d3c5cd504d36c8",
+  "scripts/dump_predictions_alpamayo_ncap.py": "7d05f2cc92a36fabe7e62451b035ecc81ebbe313a30f2d3f14b3733e967925d9",
+  "scripts/dump_predictions_qwen_drive_ncap.py": "dac47f8c3977770b2a708dbadecb4fbcd3c3f550ec51f9e3acb5b56efbc97980",
+  "scripts/dump_predictions_simwam_ncap.py": "2f96076193d351f4c17a21bf46b604eeeb407b330364b29b03caeed9ef28be7f",
+  "src/badas_autonomy/__init__.py": "a9a492e47bcf704cbf7b1b4dfa25b9cf5e0f4d3105e96e338fcdc148f6ce4a84",
+  "src/badas_autonomy/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/badas_autonomy/core/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/badas_autonomy/core/models/adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/badas_autonomy/core/models/adapters/alpamayo2_super.py": "9fc849bc31bb2f028200c67ba9616f2296f6186225d6a9d42314766a3b598d71",
+  "src/badas_autonomy/core/models/adapters/alpamayo_r1.py": "fdfc5280086ab576b8c1b459e382b39f83b9166263b62fcca9fc78b4d6898b82",
+  "src/badas_autonomy/core/models/adapters/alpamayo_r15.py": "32ded3114c9e472c89bff1f15396d43cd6127d01f89fc6344e5e4cfeba821b09",
+  "src/badas_autonomy/core/models/adapters/qwen_drive.py": "be1c6dcaa2dc19362bd9fe3d29843a01c49d42e992e8bc9b7d08c4826c10a0dd",
+  "src/badas_autonomy/core/models/adapters/r1_fourcam_loader.py": "379e7674965c5ac03860a27b759db05ed58a581ed9e96eecdb615612b5740366",
+  "src/badas_autonomy/core/models/adapters/r1_ncap_loader.py": "b1db9ef4e9ede914eecc79427b6784db8e24139d8d3fb679f42c3f0252f4853d",
+  "src/badas_autonomy/core/models/adapters/simwam.py": "a4fcb38bc656d8de61e3bb50ccfe21233e21c7fab42a230b3dc81eb59b152ffa",
+  "src/badas_autonomy/core/models/adapters/v3_window_loader.py": "d0f6ebfca5ccbb438fba0824a2fa3d84cb377686d5f962afd429ea1fc2b118d6",
+  "src/badas_autonomy/core/models/registry.py": "4e1b2f368501d941121cebacf125ecedfac77d0016b0278e8b22a569aaf000a1",
+  "src/badas_autonomy/evaluation/__init__.py": "80f6fc66c89f3ac8db8773a3138c7ebe8b19014a74953f193326ee5fe85f8162",
+  "src/badas_autonomy/evaluation/crash/__init__.py": "3e144e32b313b124025def0fb9b47e671f830482f6fd8c86ae394a31e47c1138",
+  "src/badas_autonomy/evaluation/crash/check.py": "045e18c40b563861f2eea6cf96ea3122f3d62af91c6f96490f5a5723ef049b92",
+  "src/badas_autonomy/evaluation/crash/dca_bench.py": "a85d33533d3d74bf960f4bd2db6ee6998baeac84758f9a5ee9d8d1e705734ff5",
+  "src/badas_autonomy/evaluation/crash/roster.py": "b616070b8aacccda3888fb0a1398154c2e45d1cf80608702189234f0509d1f7a",
+  "src/badas_autonomy/evaluation/crash/selftest.py": "02be69814d6962fef0d82c117b2a87726816a0c79f0b9349483e895924ac5713",
+  "src/badas_autonomy/evaluation/crash/tier3.py": "c9e6f4f26a670ae1ad033d777f1d28aae034d06477424b449617eac07f11f8f0",
+  "src/badas_autonomy/viz/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/badas_autonomy/viz/adapters.py": "c12dd4ec8fc5de503f09409ae04181c3d75faaea9b0bf009394ab41af28e19cb",
+  "src/badas_autonomy/viz/canonical.py": "be58225b0ae43844c3cb23182e3b937c4ac888ef3f837c12e03b7d0ada8ebb46"
+ },
+ "modified_from_upstream": "Comment-only edits for the public release: a person's name removed from three comments (ncap_bench_twins.py, ncap_bench_score.py, dca_bench.py), and the badas3 version in the module docstring of scripts/dca_bench_plans.py set to the release tag. No executable line changed; the sha256 values here are of the edited files. 3.14.0: the four package markers above emptied, and a person's name removed from two docstring lines of core/models/adapters/qwen_drive.py; no executable line of a vendored module changed.",
+ "external_planners": "scripts/dump_predictions_{alpamayo,qwen_drive,simwam}_ncap.py with the adapters they load (core/models/adapters/*, core/models/registry.py, viz/adapters.py, viz/canonical.py), added for the DCA-Bench re-runs from the public clips (badas3 3.14.0). The four package markers core/__init__.py, core/models/__init__.py, core/models/adapters/__init__.py and viz/__init__.py are empty here: upstream they import the model factory, the backbones, the heads and the plotting modules, none of which the dump scripts call; with them empty the scripts load 9 to 13 upstream modules. Verified to import in the four planner environments of benchmarks/dca/external/env/."
+}

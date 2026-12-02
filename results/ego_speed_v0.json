@@ -1,0 +1,545 @@
+{
+ "source": {
+  "benchmark": "ego_speed_v0",
+  "version": "2026-11-13",
+  "golden_sha256": "8256e977d5e983d1813d3da95a18dd7f36fe75ce6e2e9b265053a9eb4883efe4"
+ },
+ "sets": {
+  "nuscenes": {
+   "source": "nuScenes v1.0 val",
+   "windows": 272,
+   "ground_truth": "survey-grade localisation"
+  },
+  "av2-sensor": {
+   "source": "Argoverse 2 Sensor",
+   "windows": 150,
+   "ground_truth": "survey-grade localisation"
+  },
+  "av2-tbv": {
+   "source": "Argoverse 2 TbV",
+   "windows": 532,
+   "ground_truth": "survey-grade localisation"
+  },
+  "waymo": {
+   "source": "Waymo Open",
+   "windows": 404,
+   "ground_truth": "survey-grade localisation"
+  },
+  "kitti": {
+   "source": "KITTI odometry",
+   "windows": 112,
+   "ground_truth": "OXTS GPS + IMU"
+  },
+  "nvidia-native": {
+   "source": "NVIDIA PhysicalAI-AV",
+   "windows": 200,
+   "ground_truth": "provider ego tracks"
+  }
+ },
+ "models": {
+  "BADAS-3.0 speed head, zero-shot": {
+   "method": "badas:speed_head",
+   "results": {
+    "av2-sensor": {
+     "n": 150,
+     "mae_mps": 0.831271,
+     "median_ae_mps": 0.723299,
+     "rmse_mps": 1.044445,
+     "bias_mps": 0.801292,
+     "median_rel_err": 0.137576,
+     "within_10pct": 0.358779,
+     "within_20pct": 0.717557,
+     "pearson_r": 0.989076,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 0.839342
+    },
+    "av2-tbv": {
+     "n": 532,
+     "mae_mps": 0.749205,
+     "median_ae_mps": 0.560601,
+     "rmse_mps": 1.050217,
+     "bias_mps": 0.735571,
+     "median_rel_err": 0.150742,
+     "within_10pct": 0.305405,
+     "within_20pct": 0.637838,
+     "pearson_r": 0.990426,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 0.747527
+    },
+    "kitti": {
+     "n": 112,
+     "mae_mps": 3.122609,
+     "median_ae_mps": 2.727006,
+     "rmse_mps": 3.656149,
+     "bias_mps": -3.122609,
+     "median_rel_err": 0.301245,
+     "within_10pct": 0.018018,
+     "within_20pct": 0.027027,
+     "pearson_r": 0.990952,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 3.217892
+    },
+    "nuscenes": {
+     "n": 272,
+     "mae_mps": 0.498731,
+     "median_ae_mps": 0.417615,
+     "rmse_mps": 0.636821,
+     "bias_mps": 0.193768,
+     "median_rel_err": 0.079162,
+     "within_10pct": 0.60251,
+     "within_20pct": 0.912134,
+     "pearson_r": 0.983482,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 0.495027
+    },
+    "nvidia-native": {
+     "n": 200,
+     "mae_mps": 0.564345,
+     "median_ae_mps": 0.282912,
+     "rmse_mps": 0.942653,
+     "bias_mps": -0.463216,
+     "median_rel_err": 0.046039,
+     "within_10pct": 0.83908,
+     "within_20pct": 0.982759,
+     "pearson_r": 0.995746,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 0.549654
+    },
+    "waymo": {
+     "n": 404,
+     "mae_mps": 1.700273,
+     "median_ae_mps": 1.266608,
+     "rmse_mps": 2.411576,
+     "bias_mps": -1.673866,
+     "median_rel_err": 0.247689,
+     "within_10pct": 0.088889,
+     "within_20pct": 0.336508,
+     "pearson_r": 0.985549,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 1.683742
+    }
+   }
+  },
+  "BADAS-3.0 speed head, ten-window calibration": {
+   "method": "badas:speed_fewshot",
+   "results": {
+    "av2-sensor": {
+     "n": 140,
+     "mae_mps": 0.45697,
+     "median_ae_mps": 0.362345,
+     "rmse_mps": 0.602343,
+     "bias_mps": 0.0559,
+     "median_rel_err": 0.062795,
+     "within_10pct": 0.688525,
+     "within_20pct": 0.901639,
+     "pearson_r": 0.988917,
+     "speed_factor": 0.898255,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 0.45697
+    },
+    "av2-tbv": {
+     "n": 522,
+     "mae_mps": 0.408867,
+     "median_ae_mps": 0.241281,
+     "rmse_mps": 0.620452,
+     "bias_mps": 0.265665,
+     "median_rel_err": 0.070978,
+     "within_10pct": 0.627778,
+     "within_20pct": 0.852778,
+     "pearson_r": 0.990548,
+     "speed_factor": 0.913044,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 0.408867
+    },
+    "kitti": {
+     "n": 102,
+     "mae_mps": 0.559554,
+     "median_ae_mps": 0.385705,
+     "rmse_mps": 0.798668,
+     "bias_mps": -0.110428,
+     "median_rel_err": 0.045101,
+     "within_10pct": 0.831683,
+     "within_20pct": 0.970297,
+     "pearson_r": 0.990917,
+     "speed_factor": 1.419726,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 0.559554
+    },
+    "nuscenes": {
+     "n": 262,
+     "mae_mps": 0.495027,
+     "median_ae_mps": 0.417615,
+     "rmse_mps": 0.632111,
+     "bias_mps": 0.204952,
+     "median_rel_err": 0.074591,
+     "within_10pct": 0.614719,
+     "within_20pct": 0.91342,
+     "pearson_r": 0.983999,
+     "speed_factor": 1.0,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 0.495027
+    },
+    "nvidia-native": {
+     "n": 190,
+     "mae_mps": 0.522667,
+     "median_ae_mps": 0.406759,
+     "rmse_mps": 0.721689,
+     "bias_mps": 0.315783,
+     "median_rel_err": 0.051637,
+     "within_10pct": 0.837349,
+     "within_20pct": 0.987952,
+     "pearson_r": 0.995729,
+     "speed_factor": 1.082058,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 0.522667
+    },
+    "waymo": {
+     "n": 394,
+     "mae_mps": 0.698127,
+     "median_ae_mps": 0.38508,
+     "rmse_mps": 1.089747,
+     "bias_mps": -0.182366,
+     "median_rel_err": 0.092062,
+     "within_10pct": 0.526144,
+     "within_20pct": 0.915033,
+     "pearson_r": 0.984955,
+     "speed_factor": 1.279917,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 0.698127
+    }
+   }
+  },
+  "XVO (ICCV 2023)": {
+   "method": "xvo",
+   "results": {
+    "av2-sensor": {
+     "n": 150,
+     "mae_mps": 2.171634,
+     "median_ae_mps": 2.064737,
+     "rmse_mps": 2.7301,
+     "bias_mps": 1.56596,
+     "median_rel_err": 0.334677,
+     "within_10pct": 0.198473,
+     "within_20pct": 0.343511,
+     "pearson_r": 0.837926,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 2.139959
+    },
+    "av2-tbv": {
+     "n": 532,
+     "mae_mps": 1.954067,
+     "median_ae_mps": 1.449376,
+     "rmse_mps": 2.670061,
+     "bias_mps": 1.061292,
+     "median_rel_err": 0.398475,
+     "within_10pct": 0.154054,
+     "within_20pct": 0.281081,
+     "pearson_r": 0.835093,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 1.95166
+    },
+    "kitti": {
+     "n": 112,
+     "mae_mps": 2.233695,
+     "median_ae_mps": 1.45276,
+     "rmse_mps": 3.441348,
+     "bias_mps": -2.136418,
+     "median_rel_err": 0.181231,
+     "within_10pct": 0.153153,
+     "within_20pct": 0.585586,
+     "pearson_r": 0.937654,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 2.315154
+    },
+    "nuscenes": {
+     "n": 272,
+     "mae_mps": 1.006049,
+     "median_ae_mps": 0.761262,
+     "rmse_mps": 1.338142,
+     "bias_mps": 0.594117,
+     "median_rel_err": 0.154171,
+     "within_10pct": 0.393305,
+     "within_20pct": 0.623431,
+     "pearson_r": 0.936745,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 1.024239
+    },
+    "nvidia-native": {
+     "n": 200,
+     "mae_mps": 4.399355,
+     "median_ae_mps": 2.354313,
+     "rmse_mps": 7.312221,
+     "bias_mps": -3.22177,
+     "median_rel_err": 0.332669,
+     "within_10pct": 0.109195,
+     "within_20pct": 0.270115,
+     "pearson_r": 0.399236,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 4.36415
+    },
+    "waymo": {
+     "n": 404,
+     "mae_mps": 2.311069,
+     "median_ae_mps": 1.620063,
+     "rmse_mps": 3.278044,
+     "bias_mps": 0.278821,
+     "median_rel_err": 0.279035,
+     "within_10pct": 0.165079,
+     "within_20pct": 0.349206,
+     "pearson_r": 0.853716,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 2.305584
+    }
+   }
+  },
+  "ZeroVO (CVPR 2025)": {
+   "method": "zerovo",
+   "results": {
+    "av2-sensor": {
+     "n": 150,
+     "mae_mps": 2.739236,
+     "median_ae_mps": 2.286212,
+     "rmse_mps": 3.502507,
+     "bias_mps": 1.363375,
+     "median_rel_err": 0.493653,
+     "within_10pct": 0.137405,
+     "within_20pct": 0.282443,
+     "pearson_r": 0.707538,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 2.761579
+    },
+    "av2-tbv": {
+     "n": 532,
+     "mae_mps": 2.740435,
+     "median_ae_mps": 2.150171,
+     "rmse_mps": 3.878969,
+     "bias_mps": -0.231898,
+     "median_rel_err": 0.635584,
+     "within_10pct": 0.067568,
+     "within_20pct": 0.148649,
+     "pearson_r": 0.58502,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 2.718593
+    },
+    "kitti": {
+     "n": 112,
+     "mae_mps": 3.137079,
+     "median_ae_mps": 2.671237,
+     "rmse_mps": 3.996812,
+     "bias_mps": -3.126266,
+     "median_rel_err": 0.294439,
+     "within_10pct": 0.018018,
+     "within_20pct": 0.171171,
+     "pearson_r": 0.965608,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 3.272243
+    },
+    "nuscenes": {
+     "n": 272,
+     "mae_mps": 1.946559,
+     "median_ae_mps": 1.970637,
+     "rmse_mps": 2.383145,
+     "bias_mps": 1.265822,
+     "median_rel_err": 0.356306,
+     "within_10pct": 0.108787,
+     "within_20pct": 0.209205,
+     "pearson_r": 0.867262,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 1.9368
+    },
+    "nvidia-native": {
+     "n": 200,
+     "mae_mps": 6.741396,
+     "median_ae_mps": 5.133806,
+     "rmse_mps": 9.494115,
+     "bias_mps": -6.540593,
+     "median_rel_err": 0.698926,
+     "within_10pct": 0.051724,
+     "within_20pct": 0.114943,
+     "pearson_r": 0.260757,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 6.665847
+    },
+    "waymo": {
+     "n": 404,
+     "mae_mps": 2.525338,
+     "median_ae_mps": 1.077608,
+     "rmse_mps": 3.960843,
+     "bias_mps": 0.765026,
+     "median_rel_err": 0.278708,
+     "within_10pct": 0.27619,
+     "within_20pct": 0.428571,
+     "pearson_r": 0.802101,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 2.529726
+    }
+   }
+  },
+  "OpenVO (CVPR 2026)": {
+   "method": "openvo",
+   "results": {
+    "av2-sensor": {
+     "n": 150,
+     "mae_mps": 6.987021,
+     "median_ae_mps": 7.221266,
+     "rmse_mps": 8.487247,
+     "bias_mps": 5.669217,
+     "median_rel_err": 1.109405,
+     "within_10pct": 0.015267,
+     "within_20pct": 0.030534,
+     "pearson_r": 0.78384,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 7.04954
+    },
+    "av2-tbv": {
+     "n": 532,
+     "mae_mps": 4.924491,
+     "median_ae_mps": 4.065693,
+     "rmse_mps": 6.818425,
+     "bias_mps": 1.765606,
+     "median_rel_err": 0.975584,
+     "within_10pct": 0.018919,
+     "within_20pct": 0.032432,
+     "pearson_r": 0.596114,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 4.871827
+    },
+    "kitti": {
+     "n": 112,
+     "mae_mps": 3.518724,
+     "median_ae_mps": 3.04081,
+     "rmse_mps": 4.199012,
+     "bias_mps": -3.518724,
+     "median_rel_err": 0.333325,
+     "within_10pct": 0.0,
+     "within_20pct": 0.0,
+     "pearson_r": 0.993158,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 3.635813
+    },
+    "nuscenes": {
+     "n": 272,
+     "mae_mps": 3.501647,
+     "median_ae_mps": 3.508913,
+     "rmse_mps": 4.307819,
+     "bias_mps": 2.989462,
+     "median_rel_err": 0.606272,
+     "within_10pct": 0.025105,
+     "within_20pct": 0.07113,
+     "pearson_r": 0.897323,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 3.517818
+    },
+    "nvidia-native": {
+     "n": 200,
+     "mae_mps": 5.072916,
+     "median_ae_mps": 2.743751,
+     "rmse_mps": 8.1463,
+     "bias_mps": -4.660977,
+     "median_rel_err": 0.450509,
+     "within_10pct": 0.114943,
+     "within_20pct": 0.258621,
+     "pearson_r": 0.375716,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 4.992367
+    },
+    "waymo": {
+     "n": 404,
+     "mae_mps": 3.538109,
+     "median_ae_mps": 1.117096,
+     "rmse_mps": 5.83382,
+     "bias_mps": 2.724795,
+     "median_rel_err": 0.356096,
+     "within_10pct": 0.27619,
+     "within_20pct": 0.403175,
+     "pearson_r": 0.833245,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 3.512422
+    }
+   }
+  },
+  "UniDepth-V2 + PnP": {
+   "method": "unidepth_pnp",
+   "results": {
+    "av2-sensor": {
+     "n": 150,
+     "mae_mps": 5.899329,
+     "median_ae_mps": 4.341106,
+     "rmse_mps": 8.22937,
+     "bias_mps": 2.480708,
+     "median_rel_err": 0.656876,
+     "within_10pct": 0.061069,
+     "within_20pct": 0.145038,
+     "pearson_r": 0.253876,
+     "n_fewshot_windows": 140,
+     "mae_mps_fewshot_windows": 5.931462
+    },
+    "av2-tbv": {
+     "n": 532,
+     "mae_mps": 4.37586,
+     "median_ae_mps": 2.681917,
+     "rmse_mps": 7.118142,
+     "bias_mps": 1.911235,
+     "median_rel_err": 0.587867,
+     "within_10pct": 0.075676,
+     "within_20pct": 0.172973,
+     "pearson_r": 0.387907,
+     "n_fewshot_windows": 522,
+     "mae_mps_fewshot_windows": 4.385681
+    },
+    "kitti": {
+     "n": 112,
+     "mae_mps": 3.641858,
+     "median_ae_mps": 2.424104,
+     "rmse_mps": 5.830599,
+     "bias_mps": -0.497343,
+     "median_rel_err": 0.240402,
+     "within_10pct": 0.207207,
+     "within_20pct": 0.441441,
+     "pearson_r": 0.575159,
+     "n_fewshot_windows": 102,
+     "mae_mps_fewshot_windows": 3.815154
+    },
+    "nuscenes": {
+     "n": 272,
+     "mae_mps": 17.030745,
+     "median_ae_mps": 7.039807,
+     "rmse_mps": 30.509316,
+     "bias_mps": 15.173327,
+     "median_rel_err": 1.296283,
+     "within_10pct": 0.07113,
+     "within_20pct": 0.117155,
+     "pearson_r": 0.204337,
+     "n_fewshot_windows": 262,
+     "mae_mps_fewshot_windows": 17.085726
+    },
+    "nvidia-native": {
+     "n": 200,
+     "mae_mps": 7.202509,
+     "median_ae_mps": 3.634946,
+     "rmse_mps": 13.435008,
+     "bias_mps": 1.083566,
+     "median_rel_err": 0.416361,
+     "within_10pct": 0.126437,
+     "within_20pct": 0.241379,
+     "pearson_r": 0.31059,
+     "n_fewshot_windows": 190,
+     "mae_mps_fewshot_windows": 7.147447
+    },
+    "waymo": {
+     "n": 404,
+     "mae_mps": 65.371688,
+     "median_ae_mps": 16.21314,
+     "rmse_mps": 138.475961,
+     "bias_mps": 64.277046,
+     "median_rel_err": 4.209295,
+     "within_10pct": 0.038095,
+     "within_20pct": 0.060317,
+     "pearson_r": 0.285173,
+     "n_fewshot_windows": 394,
+     "mae_mps_fewshot_windows": 65.896353
+    }
+   }
+  }
+ }
+}
