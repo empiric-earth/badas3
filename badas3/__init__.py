@@ -37,7 +37,7 @@ else:
     except Exception:  # pragma: no cover
         pass
 
-__version__ = "3.14.16"
+__version__ = "3.14.17"
 # The public surface. Model: BADAS3Config, BADAS3Model, BADAS3Output, BADAS3VideoProcessor, KWaySelector (README.md);
 # BADAS31Model, the streamed BADAS-3.1 (badas3.streaming31 its runtime, badas3.motionstream its long-horizon ego pose).
 # A video source: SourceProfile (presentation + calibration factors) and speed_factor_from_examples, the fit of a speed

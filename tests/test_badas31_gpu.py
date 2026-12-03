@@ -137,7 +137,7 @@ def test_real_weights_first_output_and_reference(real):
     assert max(rel(toks[i][0], w[0, i]) for i in range(len(toks))) < 1e-4
 
 
-@pytest.mark.skipif(not B31, reason="set BADAS31_MODEL to a local BADAS-3.1 checkpoint directory")
+@pytest.mark.skipif(not B31, reason="needs a streaming checkpoint, not part of this release (BADAS31_MODEL)")
 @torch.no_grad()
 def test_real_badas31_checkpoint(tmp_path):
     m = BADAS31Model.from_pretrained(B31, dtype=torch.float32).to(DEV).eval()
@@ -239,7 +239,7 @@ def test_frame_ring_pinned_upload_is_bit_identical():
     torch.cuda.synchronize()
 
 
-@pytest.mark.skipif(not B31, reason="set BADAS31_MODEL to a local BADAS-3.1 checkpoint directory")
+@pytest.mark.skipif(not B31, reason="needs a streaming checkpoint, not part of this release (BADAS31_MODEL)")
 def test_real_badas31_automodel_loads_the_checkpoint_encoder():
     """The released checkpoint through AutoModel / BADAS3Model.from_pretrained: a BADAS31Model whose encoder digest equals
     the digest of the checkpoint's model.safetensors (3.13.0 built a BADAS-3.0 model with a random encoder)."""
@@ -450,7 +450,7 @@ print("CAPTURE-GC-OK", flush=True)
 '''
 
 
-@pytest.mark.skipif(not B31, reason="set BADAS31_MODEL to a local BADAS-3.1 checkpoint directory")
+@pytest.mark.skipif(not B31, reason="needs a streaming checkpoint, not part of this release (BADAS31_MODEL)")
 def test_graph_captures_survive_garbage_collection():
     """Regression (3.13.0 and 3.13.1-rc2): a cyclic collection during a CUDA graph capture freed an earlier session's
     objects, whose CUDA teardown invalidated the capture (cudaErrorStreamCaptureInvalidated / "Invalid stream capture
