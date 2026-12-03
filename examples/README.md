@@ -1,6 +1,6 @@
 # Examples
 
-Eight notebooks, in reading order, committed without outputs. Each one runs top to bottom on one GPU in a minute or two,
+Nine notebooks, in reading order, committed without outputs. Each one runs top to bottom on one GPU in a minute or two,
 on Google Colab or in your own environment, against the Nexar sample clip in `data/` or one PhysicalAI-AV clip that the
 notebook downloads with your own access (below).
 
@@ -14,6 +14,7 @@ notebook downloads with your own access (below).
 | [06_evaluation](06_evaluation.ipynb) | rebuild a miniature benchmark set, score it, assemble a golden file | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/empiric-earth/badas3/blob/main/examples/06_evaluation.ipynb) | GPU | 0.5 to 1 min |
 | [07_finetune_a_head](07_finetune_a_head.ipynb) | fine-tune one task head with `badas3.training` and round-trip the result through `from_pretrained` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/empiric-earth/badas3/blob/main/examples/07_finetune_a_head.ipynb) | GPU | 1 to 1.5 min |
 | [08_video_overlay](08_video_overlay.ipynb) | the canonical video overlay: camera next to a heading-up map with the assembled trail, futures, speed and risk; inference session, pure `render_frame`, whole-clip render, the causal streaming form | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/empiric-earth/badas3/blob/main/examples/08_video_overlay.ipynb) | GPU | 1.5 to 2 min |
+| [09_where_the_risk_comes_from](09_where_the_risk_comes_from.ipynb) | where the collision risk comes from: the risk-head heatmap (three methods), the hazardous road user segmented automatically, the drawing and the `python -m badas3.hazard` CLI | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/empiric-earth/badas3/blob/main/examples/09_where_the_risk_comes_from.ipynb) | GPU | about 1 min (the segmenter downloads once, about 180 MB) |
 
 Times are measured 2026-11-13 in a Colab-equivalent environment (Python 3.13, torch 2.14.1+cu130, transformers 5.22.1,
 numpy 2.4, the package installed exactly as the setup cell does) on one shared B200, in bfloat16 and in float32 (the

@@ -1,5 +1,24 @@
 # Changelog
 
+## 3.14.18 (2026-12-03)
+
+**Where the risk comes from: `badas3.hazard`.** Model, weights and every published number unchanged.
+
+- `hazard_map(model, pixel_values_videos | tokens=, method=)`: per window, the risk and a 16 x 16 heatmap of the newest
+  frames read off the risk head. Methods: `attention_x_gradient` (default: the head's attention times the positive
+  gradient x token), `gradient_x_token`, `attention`. The gradient runs through the risk head only.
+- `segment_hazard(frame, hmap, segmenter=)`: the hazardous road user as a mask, box and label: the road user holding
+  the largest share of the map, segmented by torchvision's Mask R-CNN (default; torchvision built for your torch, not a badas3 dependency) or any
+  segmenter passed in; None below `min_risk` (0.5) or when no road user holds `min_share` (5%) of the map.
+- `draw_hazard(frame, hmap, obj)`: the heatmap and the hazard's outline and label in the overlay's palette.
+- `python -m badas3.hazard VIDEO --out OUT.mp4 [--jsonl]`: every window (stride 1), an 8 Hz video and one JSON line per
+  window.
+- Measured on 80 DCA-Bench incidents (risk >= 0.5): the map picks the collision partner 75% of the time with the default
+  segmenter (78% with YOLO11x-seg passed in), against 51% for the nearest detected vehicle (docs/INFERENCE.md, "Where
+  the risk comes from").
+- Notebook 09 (`examples/09_where_the_risk_comes_from.ipynb`), README and INFERENCE sections, `tests/test_hazard.py`,
+  no new dependency (torchvision for the default segmenter is the user's, matched to their torch).
+
 ## 3.14.17 (2026-12-03)
 
 Fixes from a new-user walkthrough of the public release (clean environment, official instructions only: install, the
