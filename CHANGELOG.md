@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.14.19 (2026-12-03)
+
+**`badas3.hazard` gates on the smoothed risk.** Model, weights and every published number unchanged.
+
+- `smooth_risk(maps, smoother)`: runs the production `RiskSmoother` (the one `StreamingSession` uses) over consecutive
+  windows and sets `HazardMap.risk_smoothed`. `segment_hazard` and `draw_hazard` gate on `HazardMap.gate_risk` (the
+  smoothed risk when set, else the raw one), so a single noisy window no longer flashes a hazard on and off.
+- `python -m badas3.hazard` smooths by default (`--no-smoothing` for the raw risk); the JSON lines gain `risk_smoothed`.
+- Notebook 09 plots raw and smoothed risk and gates on the smoothed one; INFERENCE section and tests updated.
+
 ## 3.14.18 (2026-12-03)
 
 **Where the risk comes from: `badas3.hazard`.** Model, weights and every published number unchanged.

@@ -1,7 +1,7 @@
 # Inference: one video, a folder, a camera or a stream
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.18"
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.19"
 python -m badas3 run drive.mp4 --overlay drive_overlay.mp4
 ```
 
@@ -83,6 +83,13 @@ None when the risk is below `min_risk` (0.5; at low risk the attention rests on 
 dashboard) or when no road user holds `min_share` (5%) of the map (the map points at glare, a pole, something the
 segmenter does not see).
 
+**Smoothed risk.** One window's raw risk can flicker from window to window. On a stream of consecutive windows,
+`smooth_risk(maps, RiskSmoother(model.config.risk_smoothing, rate_hz=model.config.fps))` runs the production smoother
+(the one `StreamingSession` and `python -m badas3` use: spike damping, rise/fall EMA, rate limit) and sets each map's
+`risk_smoothed`; `segment_hazard` and `draw_hazard` then gate on it (`HazardMap.gate_risk`, the raw risk when nothing
+was smoothed). Pass the same smoother batch by batch to keep its state. The measurements below gate single windows on
+the raw risk.
+
 The default segmenter is torchvision's Mask R-CNN (ResNet-50 FPN v2, COCO weights, about 180 MB on first use), road
 users scored at least 0.5, duplicate masks suppressed. It needs torchvision built for the installed torch (install it
 from the same index as torch; a mismatched build breaks `import transformers`, so badas3 does not pull it in). Any segmenter can be passed as
@@ -112,9 +119,10 @@ mask by more than half in 68%, the rest being the same vehicle outlined differen
 behaviour on windows without one is not measured. The misses concentrate on strong glare and night lights.
 
 **Whole videos.** `python -m badas3.hazard VIDEO --out OUT.mp4 [--jsonl OUT.jsonl] [--method M] [--min-risk R]
-[--no-segment]` runs every window (stride 1, one per frame at the model rate) and writes an 8 Hz video of the window's
-last frames with the heatmap and the outline, and one JSON line per window: `t`, `risk`, the map's `peak` cell (row,
-col), and `hazard` (`label`, `box` in pixels, `share`) when there is one. Notebook 09 walks through all of it.
+[--no-segment] [--no-smoothing]` runs every window (stride 1, one per frame at the model rate) and writes an 8 Hz video of the window's
+last frames with the heatmap and the outline, and one JSON line per window: `t`, `risk`, `risk_smoothed`, the map's `peak` cell (row,
+col), and `hazard` (`label`, `box` in pixels, `share`) when there is one. The thresholds apply to the smoothed risk
+(`--no-smoothing`: the raw one). Notebook 09 walks through all of it.
 
 ## The source profile: preprocess, calibrate, predict
 
