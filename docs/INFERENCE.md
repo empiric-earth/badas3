@@ -1,7 +1,7 @@
 # Inference: one video, a folder, a camera or a stream
 
 ```bash
-pip install "git+https://github.com/empiric-earth/badas3.git@3.14.17"
+pip install "git+https://github.com/empiric-earth/badas3.git@3.14.18"
 python -m badas3 run drive.mp4 --overlay drive_overlay.mp4
 ```
 
@@ -40,6 +40,81 @@ r.write("drive.jsonl"); session = r.to_overlay_session()    # badas3.overlay.ren
 for row in run_stream(model, "rtsp://camera/stream"):         # causal rows, as they happen
     ...
 ```
+
+## Where the risk comes from: heatmap and hazard
+
+`badas3.hazard` explains the collision risk of a window in the picture: a heatmap of what drives the score, and the
+hazardous road user segmented out of it.
+
+```python
+from badas3 import BADAS3Model, BADAS3VideoProcessor
+from badas3.hazard import hazard_map, segment_hazard, draw_hazard
+
+inputs = processor(frames, return_tensors="pt").to("cuda")      # one or more 16-frame windows
+hmap = hazard_map(model, inputs["pixel_values_videos"])[0]      # HazardMap: risk, cells (16 x 16), all_steps (8 x 16 x 16)
+obj = segment_hazard(frames[-1], hmap)                           # HazardObject (mask, box, label, share) or None
+image = draw_hazard(frames[-1], hmap, obj)                       # RGB, the window's last frame with heatmap and outline
+```
+
+**The map.** The risk head is a single learned query that attends over the window's 2048 backbone tokens (8 tubelets x
+a 16 x 16 grid of patches) before an MLP scores the risk. `hazard_map` reads that head, from the processor's input or
+from the tokens of a forward run (`tokens=`), and returns the map of the newest tubelet (the last 2 frames, which carry
+about half of the head's attention), normalised to sum 1. The gradient it needs runs through the risk head only, so it
+costs milliseconds. Methods:
+
+| `method` | what it is |
+|---|---|
+| `attention_x_gradient` (default) | the head's attention times the positive part of gradient x token: the tokens the head reads **and** that raise the risk |
+| `gradient_x_token` | the positive part of gradient x token alone |
+| `attention` | the head's attention alone (heads averaged), no gradient |
+
+`HazardMap.to_frame(h, w)` upsamples the map over a frame; `share_in(mask)` is the share of the map inside a mask. The
+map is defined on the model input, the whole frame squashed to 256 x 256; with a source profile (`processor(...,
+profile=p)`, a presentation canvas), pass the same `profile=` to `to_frame`, `share_in`, `segment_hazard` and
+`draw_hazard`.
+
+**The hazard.** A heatmap is good at saying which road user is dangerous and poor at drawing its edges: 1 to 2 s before
+contact a hazard covers a few of the 256 cells (a median 2.8% of the frame on DCA-Bench), and every threshold of the map
+(top-k cells, a share of its mass, a fraction of its peak) either spills onto road and sky or cuts the vehicle short:
+the best mean IoU of such a region is 0.17, where the best any set of cells could reach is 0.68. `segment_hazard`
+therefore lets the map choose and a segmentation model outline. It segments the road users in the window's last frame
+(person, bicycle, car, motorcycle, bus, truck) and returns the one holding the largest share of the map. It returns
+None when the risk is below `min_risk` (0.5; at low risk the attention rests on neutral places, a corner or the
+dashboard) or when no road user holds `min_share` (5%) of the map (the map points at glare, a pole, something the
+segmenter does not see).
+
+The default segmenter is torchvision's Mask R-CNN (ResNet-50 FPN v2, COCO weights, about 180 MB on first use), road
+users scored at least 0.5, duplicate masks suppressed. It needs torchvision built for the installed torch (install it
+from the same index as torch; a mismatched build breaks `import transformers`, so badas3 does not pull it in). Any segmenter can be passed as
+`segmenter=`: a callable frame (HxWx3 uint8 RGB) -> list of (mask HxW bool, label, score).
+
+**Measured.** On the 100 DCA-Bench incidents, at the benchmark's own window (1 to 2 s before contact, the
+reconstruction's undistorted 1280 x 720 view): the ground truth is the reconstruction's collision partner (the road user
+that comes closest to the ego), matched to a YOLO11x-seg instance on the window's last frame, whose mask is the hazard.
+80 incidents qualify (in 19 the hazard is not in view yet, 1 is not matched); every mask was reviewed. On the 59 with
+risk >= 0.5:
+
+| | Map peak on the hazard | Within one cell | Picks the hazard |
+|---|---|---|---|
+| `attention_x_gradient` | 71% | 80% | 75% (Mask R-CNN), 78% (YOLO11x-seg passed as `segmenter=`) |
+| `gradient_x_token` | 76% | 85% | 78% (YOLO11x-seg) |
+| `attention` | 47% | 54% | 75% (YOLO11x-seg) |
+| Grad-CAM over the tokens | 41% | 47% | 71% (YOLO11x-seg) |
+| bottom-centre prior | 20% | 51% | 59% |
+| nearest detected vehicle | 41% | 61% | 51% |
+
+A random road user among those detected (median 7 per frame) is the hazard 22% of the time. "Picks the hazard": the
+chosen mask is the collision partner (its mask holds the hazard's centroid, or overlaps it by more than half). Mask
+R-CNN finds the hazard in 98% of these frames (mean best IoU 0.86 against the YOLO mask); its picks overlap the YOLO
+mask by more than half in 68%, the rest being the same vehicle outlined differently.
+
+**Limits.** The map shows what drives the risk score, not proof of cause. Every measured incident contains a hazard;
+behaviour on windows without one is not measured. The misses concentrate on strong glare and night lights.
+
+**Whole videos.** `python -m badas3.hazard VIDEO --out OUT.mp4 [--jsonl OUT.jsonl] [--method M] [--min-risk R]
+[--no-segment]` runs every window (stride 1, one per frame at the model rate) and writes an 8 Hz video of the window's
+last frames with the heatmap and the outline, and one JSON line per window: `t`, `risk`, the map's `peak` cell (row,
+col), and `hazard` (`label`, `box` in pixels, `share`) when there is one. Notebook 09 walks through all of it.
 
 ## The source profile: preprocess, calibrate, predict
 
