@@ -1,5 +1,24 @@
 # Changelog
 
+## 3.14.17 (2026-12-03)
+
+Fixes from a new-user walkthrough of the public release (clean environment, official instructions only: install, the
+README, every CLI, all eight notebooks, a TensorRT engine, the tests and two rescores). Model, weights and every number
+unchanged.
+
+- **DCA rescore works out of the box.** `reproduce dca --level rescore` passed `--kaggle` to `rederive.sh` without
+  downloading anything there, so the twin step failed on a missing `metadata.csv`. `rederive.sh` now copies a label file
+  from `--kaggle` only when it is there and otherwise fetches it at the pinned revision (sha256-checked as before), and it
+  reads the token from `HF_TOKEN_PATH` too.
+- **README.** The `video` extra is installed from GitHub (`badas3` is not on PyPI); the test suite takes about seven
+  minutes; `build_engine.py --compare N` times N random windows. The card no longer declares `pipeline_tag:
+  video-classification`, whose auto-generated Hub snippet (`pipeline("video-classification")`) cannot load this model;
+  the `AutoModel` snippet works.
+- **Notebook 05** no longer compares with a report file that does not ship; it states the release's check instead.
+- **docs/EVALUATION.md** lists the public Nexar Kaggle adapters (`nexar_collision`, `dca`) next to the internal fleet sets.
+- **Streaming checkpoints** (not part of this release): `--phases` is hidden from `python -m badas3 run --help`, and their
+  GPU tests skip with a neutral reason.
+
 ## 3.14.16 (2026-12-02)
 
 The README's link row adds Hugging Face (the model repo), after Code. Nothing else changes.

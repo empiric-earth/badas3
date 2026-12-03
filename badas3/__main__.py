@@ -123,8 +123,7 @@ def main(argv=None) -> int:
     r.add_argument("--batch-size", type=int, default=16)
     r.add_argument("--decode", choices=["auto", "cv2", "torchcodec"], default="auto", help="decoder (torchcodec: GPU)")
     r.add_argument("--max-frames", type=int, help="--stream: stop after this many model frames")
-    r.add_argument("--phases", type=int, choices=[1, 2], help="BADAS-3.1: one-frame-offset stream instances, 2 = 8 Hz "
-                   "outputs (the deployment mode, the default), 1 = one instance, 4 Hz")
+    r.add_argument("--phases", type=int, choices=[1, 2], help=argparse.SUPPRESS)   # streaming checkpoints only (not part of this release)
     r.add_argument("--print-every", type=int, default=8, help="--stream: print every N ticks (0: quiet)")
     r.set_defaults(fn=cmd_run)
     a = ap.parse_args(argv)

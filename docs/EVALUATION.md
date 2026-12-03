@@ -7,8 +7,9 @@ things:
 
 1. **fetch** and **prepare** the evaluation sets from their official sources into the benchmark window format,
    one adapter per upstream dataset (`python -m badas3.eval fetch|prepare <adapter> --set <set> --raw RAW --out OUT`,
-   `badas3/eval/datasets/`: av2, nuscenes, waymo, physicalai, kitti; the Nexar sets are internal and not part of the
-   public package),
+   `badas3/eval/datasets/`: av2, nuscenes, waymo, physicalai, kitti, and the public Nexar Kaggle data through
+   `nexar_collision` and `dca`; the Nexar fleet sets `nexar_3d_recon`, `nexar_manual_gt` and `nexar-long` are internal
+   and not part of the public package),
 2. **run** the packaged model on a set and write result files in the harness schemas
    (`python -m badas3.eval run ...`),
 3. **golden**: assemble a `golden.json` from a directory of result files

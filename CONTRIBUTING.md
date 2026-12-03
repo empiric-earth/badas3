@@ -9,7 +9,7 @@ git clone https://github.com/empiric-earth/badas3.git
 cd badas3
 python -m venv .venv && . .venv/bin/activate
 pip install -e ".[all]"
-python -m pytest tests -q          # CPU, about two minutes, no weights needed
+python -m pytest tests -q          # about seven minutes, no weights needed
 ```
 
 Tests that need a GPU, the model weights or a benchmark snapshot skip with a message that says what they need.

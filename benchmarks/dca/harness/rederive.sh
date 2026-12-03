@@ -24,8 +24,8 @@
 #   --work DIR      scratch for the run tree and the output (~/dca_rederive)
 #   --keep          leave the regenerated files in place after the comparison
 #   --kaggle DIR    the Kaggle download holding test-*/positive/metadata.csv (the
-#                   hazard labels the twin selection reads); without it the two
-#                   files are fetched from nexar-ai/nexar_collision_prediction at
+#                   hazard labels the twin selection reads); a file it lacks (or
+#                   no --kaggle at all) is fetched from nexar-ai/nexar_collision_prediction at
 #                   the pinned revision (gated: accept the Nexar Open Data License)
 #
 # Twins (benchmarks/dca/twins/README.md): when pins.json has a `twins` section the
@@ -88,7 +88,7 @@ if not re.fullmatch(r"[0-9a-f]{40}", want):
     sys.exit(f"pins.json hf_dataset_commit {want!r} is not a 40-hex commit")
 tok = os.environ.get("HF_TOKEN")
 if not tok:
-    for f in (os.path.join(os.environ.get("HF_HOME", ""), "token"), os.path.expanduser("~/.cache/huggingface/token")):
+    for f in (os.environ.get("HF_TOKEN_PATH", ""), os.path.join(os.environ.get("HF_HOME", ""), "token"), os.path.expanduser("~/.cache/huggingface/token")):
         if os.path.isfile(f):
             tok = open(f).read().strip()
             break
@@ -227,13 +227,13 @@ if sha(hf / tw["sums"]) != tw["sums_sha256"]:
     bad.append(f"{tw['sums']}: not the pinned list")
 lab = tw["kaggle_labels"]
 tok = os.environ.get("HF_TOKEN")
-for f in (os.path.join(os.environ.get("HF_HOME", ""), "token"), os.path.expanduser("~/.cache/huggingface/token")):
+for f in (os.environ.get("HF_TOKEN_PATH", ""), os.path.join(os.environ.get("HF_HOME", ""), "token"), os.path.expanduser("~/.cache/huggingface/token")):
     if not tok and os.path.isfile(f):
         tok = open(f).read().strip()
 for rel, want in lab["files_sha256"].items():
     out = dst / rel
     out.parent.mkdir(parents=True, exist_ok=True)
-    if src:
+    if src and (Path(src) / rel).is_file():   # a local Kaggle download that holds the file; otherwise fetch it
         shutil.copyfile(Path(src) / rel, out)
     else:
         req = urllib.request.Request(f"https://huggingface.co/datasets/{lab['repo']}/resolve/{lab['revision']}/{rel}")
