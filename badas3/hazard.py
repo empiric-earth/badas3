@@ -11,6 +11,13 @@ drive the score can be read off the head:
     obj = segment_hazard(frame_rgb, hmap)                              # HazardObject (mask, box, label) or None
     image = draw_hazard(frame_rgb, hmap, obj)                          # heatmap + outline over the picture
 
+On a stream of consecutive windows, smooth the risk first with the production smoother (the one StreamingSession and
+`python -m badas3` use), so a single noisy window does not flash a hazard on and off:
+
+    maps = smooth_risk(maps, RiskSmoother(model.config.risk_smoothing, rate_hz=model.config.fps))
+
+`segment_hazard` and `draw_hazard` then gate on the smoothed risk (`HazardMap.gate_risk`).
+
 `hazard_map` methods (all read the newest of the 8 tubelets, the most recent 2 frames, which carries about half of the
 head's attention):
 
@@ -60,6 +67,12 @@ class HazardMap:
     cells: np.ndarray
     method: str
     all_steps: Optional[np.ndarray] = field(default=None, repr=False)   # (8, 16, 16), oldest first, each step summed to its share
+    risk_smoothed: Optional[float] = None    # set by smooth_risk: the production RiskSmoother over consecutive windows
+
+    @property
+    def gate_risk(self) -> float:
+        """The risk the thresholds compare against: the smoothed risk when smooth_risk set it, else the window's raw risk."""
+        return self.risk if self.risk_smoothed is None else self.risk_smoothed
 
     def peak(self) -> Tuple[int, int]:
         """(row, col) of the strongest cell."""
@@ -89,7 +102,7 @@ class HazardObject:
     label: str
     share: float                # share of the map inside the mask
     segmenter_score: float
-    risk: float
+    risk: float                 # the risk the pick was gated on (HazardMap.gate_risk)
 
 
 def _canvas(height: int, width: int, profile=None):
@@ -205,10 +218,10 @@ def segment_hazard(frame_rgb: np.ndarray, hmap: HazardMap, segmenter: Optional[C
                    min_risk: float = 0.5, labels: Sequence[str] = ROAD_USERS, profile=None,
                    min_area: int = 50, min_share: float = 0.05) -> Optional[HazardObject]:
     """The road user (among `labels`) holding the largest share of the map, or None when the window's risk is below
-    `min_risk` (at low risk the head's attention rests on neutral places and names no hazard), when no road user holds
+    `min_risk` (`hmap.gate_risk`: the smoothed risk after smooth_risk, else the raw one; at low risk the head's attention rests on neutral places and names no hazard), when no road user holds
     at least `min_share` of the map (the map points at something the segmenter does not see), or nothing is found.
     `frame_rgb` is the window's last frame (HxWx3 uint8 RGB), the one `hmap` describes."""
-    if hmap.risk < min_risk:
+    if hmap.gate_risk < min_risk:
         return None
     seg = segmenter if segmenter is not None else torchvision_segmenter()
     best = None
@@ -223,7 +236,16 @@ def segment_hazard(frame_rgb: np.ndarray, hmap: HazardMap, segmenter: Optional[C
     share, mask, label, score = best
     ys, xs = np.nonzero(mask)
     return HazardObject(mask=mask.astype(bool), box=(int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1),
-                        label=label, share=float(share), segmenter_score=float(score), risk=hmap.risk)
+                        label=label, share=float(share), segmenter_score=float(score), risk=hmap.gate_risk)
+
+
+def smooth_risk(maps: Sequence[HazardMap], smoother, start_index: int = 0) -> List[HazardMap]:
+    """Run `smoother` (a badas3.RiskSmoother, stepped at the window rate) over consecutive windows, oldest first, and set
+    each map's `risk_smoothed`. The smoother keeps its state, so a long video can be passed batch by batch with the same
+    smoother; `start_index` is the first map's window index. Returns the same maps."""
+    for i, m in enumerate(maps):
+        m.risk_smoothed = float(smoother.smooth(start_index + i, m.risk))
+    return list(maps)
 
 
 def draw_hazard(frame_rgb: np.ndarray, hmap: HazardMap, obj: Optional[HazardObject] = None, *, profile=None,
@@ -232,7 +254,7 @@ def draw_hazard(frame_rgb: np.ndarray, hmap: HazardMap, obj: Optional[HazardObje
     outline and a short label in Fired Earth. Returns a new RGB image."""
     img = frame_rgb.astype(np.float32).copy()
     h, w = img.shape[:2]
-    if heat and hmap.risk >= min_risk:
+    if heat and hmap.gate_risk >= min_risk:
         m = hmap.to_frame(h, w, profile)
         col = cv2.applyColorMap((m * 255).astype(np.uint8), cv2.COLORMAP_INFERNO)[..., ::-1].astype(np.float32)
         alpha = (np.clip((m - 0.15) / 0.85, 0, 1) ** 0.8 * 0.7)[..., None]
@@ -257,7 +279,7 @@ def draw_hazard(frame_rgb: np.ndarray, hmap: HazardMap, obj: Optional[HazardObje
     return out
 
 
-__all__ = ["HazardMap", "HazardObject", "METHODS", "ROAD_USERS", "hazard_map", "segment_hazard", "draw_hazard",
+__all__ = ["HazardMap", "HazardObject", "METHODS", "ROAD_USERS", "hazard_map", "smooth_risk", "segment_hazard", "draw_hazard",
            "cell_coverage", "torchvision_segmenter", "read_8hz"]
 
 
@@ -286,10 +308,11 @@ def main(argv=None) -> int:
                                              "and the hazardous road user outlined, and one JSON line per window.")
     ap.add_argument("video")
     ap.add_argument("--out", required=True, help="output video (.mp4), 8 Hz, one frame per window")
-    ap.add_argument("--jsonl", help="one line per window: t, risk, map peak, the hazard (label, box, share)")
+    ap.add_argument("--jsonl", help="one line per window: t, risk, risk_smoothed, map peak, the hazard (label, box, share)")
     ap.add_argument("--model", default="empiricearth/badas-3.0")
     ap.add_argument("--method", choices=METHODS, default="attention_x_gradient")
-    ap.add_argument("--min-risk", type=float, default=0.5, help="draw and segment only at or above this risk")
+    ap.add_argument("--min-risk", type=float, default=0.5, help="draw and segment only at or above this (smoothed) risk")
+    ap.add_argument("--no-smoothing", action="store_true", help="gate on each window's raw risk, not the smoothed one")
     ap.add_argument("--no-segment", action="store_true", help="heatmap only (no segmentation model)")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     ap.add_argument("--batch-size", type=int, default=8)
@@ -308,14 +331,19 @@ def main(argv=None) -> int:
     out = cv2.VideoWriter(a.out, cv2.VideoWriter_fourcc(*"mp4v"), float(model.config.fps), (w, h))
     log = open(a.jsonl, "w") if a.jsonl else None
     ends = list(range(n - 1, len(frames)))                      # stride 1: every model frame ends a window
+    from .smoothing import RiskSmoother
+    smoother = None if a.no_smoothing else RiskSmoother(model.config.risk_smoothing, rate_hz=float(model.config.fps))
     for s in range(0, len(ends), a.batch_size):
         chunk = ends[s:s + a.batch_size]
         x = proc([frames[e - n + 1:e + 1] for e in chunk], return_tensors="pt")["pixel_values_videos"].to(a.device, dtype)
-        for e, hm in zip(chunk, hazard_map(model, x, method=a.method)):
+        maps = hazard_map(model, x, method=a.method)
+        if smoother is not None:
+            smooth_risk(maps, smoother, start_index=chunk[0])
+        for e, hm in zip(chunk, maps):
             obj = segment_hazard(frames[e], hm, seg, min_risk=a.min_risk) if seg is not None else None
             out.write(draw_hazard(frames[e], hm, obj, min_risk=a.min_risk)[..., ::-1])
             if log:
-                rec = {"t": round(float(ticks[e]), 3), "risk": round(hm.risk, 4), "peak": list(hm.peak()), "method": hm.method}
+                rec = {"t": round(float(ticks[e]), 3), "risk": round(hm.risk, 4), "risk_smoothed": round(hm.gate_risk, 4), "peak": list(hm.peak()), "method": hm.method}
                 if obj is not None:
                     rec["hazard"] = {"label": obj.label, "box": list(obj.box), "share": round(obj.share, 4)}
                 log.write(json.dumps(rec) + "\n")

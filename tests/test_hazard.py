@@ -109,3 +109,30 @@ def test_draw_hazard_keeps_size_and_only_draws_at_risk():
     obj = H.HazardObject(mask=mask, box=(230, 130, 290, 170), label="car", share=1.0, segmenter_score=0.9, risk=0.9)
     img = H.draw_hazard(frame, hm, obj)
     assert img.shape == frame.shape and not (img == frame).all()
+
+
+def test_smooth_risk_runs_the_production_smoother_and_gates_on_it():
+    """A lone high window after a quiet stretch is damped by the smoother, so the hazard is not flashed on."""
+    from badas3.smoothing import RiskSmoother
+    raw = [0.05, 0.05, 0.05, 0.95, 0.05, 0.9, 0.95, 0.97, 0.98, 0.99]
+    maps = [_onehot(12, 3, risk=r) for r in raw]
+    ref = RiskSmoother(BADAS3Config().risk_smoothing, rate_hz=8.0)
+    expected = [ref.smooth(i, r) for i, r in enumerate(raw)]
+    sm = RiskSmoother(BADAS3Config().risk_smoothing, rate_hz=8.0)
+    out = H.smooth_risk(maps[:5], sm) + H.smooth_risk(maps[5:], sm, start_index=5)     # batch by batch, state kept
+    assert [m.risk_smoothed for m in out] == pytest.approx(expected)
+    assert all(m.gate_risk == m.risk_smoothed for m in out)
+    spike = out[3]
+    assert spike.risk == 0.95 and spike.gate_risk < 0.5
+    near = np.zeros((720, 1280), bool); near[540:585, 240:320] = True
+    seg = lambda frame: [(near, "car", 0.9)]
+    frame = np.zeros((720, 1280, 3), np.uint8)
+    assert H.segment_hazard(frame, spike, seg) is None                       # raw 0.95, smoothed below 0.5
+    assert (H.draw_hazard(frame, spike) == frame).all()
+    obj = H.segment_hazard(frame, out[-1], seg)
+    assert obj is not None and obj.risk == pytest.approx(out[-1].risk_smoothed)
+
+
+def test_without_smoothing_the_gate_is_the_raw_risk():
+    hm = _onehot(12, 3, risk=0.7)
+    assert hm.risk_smoothed is None and hm.gate_risk == 0.7
